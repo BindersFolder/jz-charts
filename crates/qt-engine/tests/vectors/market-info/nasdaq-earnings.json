@@ -1,0 +1,112 @@
+{
+ "data": {
+  "asOf": "Thu, Dec 3, 2026",
+  "headers": {
+   "time": "Time",
+   "symbol": "Symbol",
+   "name": "Company Name",
+   "marketCap": "Market Cap",
+   "fiscalQuarterEnding": "Fiscal Quarter Ending",
+   "epsForecast": "Consensus EPS* Forecast",
+   "noOfEsts": "# of Ests",
+   "lastYearRptDt": "Last Year's Report Date",
+   "lastYearEPS": "Last year's EPS*"
+  },
+  "rows": [
+   {
+    "lastYearRptDt": "12/03/2025",
+    "lastYearEPS": "$2.76",
+    "time": "time-pre-market",
+    "symbol": "RY",
+    "name": "Royal Bank Of Canada",
+    "marketCap": "$256,750,928,000",
+    "fiscalQuarterEnding": "Oct/2026",
+    "epsForecast": "$2.94",
+    "noOfEsts": "4"
+   },
+   {
+    "lastYearRptDt": "12/04/2025",
+    "lastYearEPS": "$1.57",
+    "time": "time-pre-market",
+    "symbol": "TD",
+    "name": "Toronto Dominion Bank (The)",
+    "marketCap": "$188,289,434,000",
+    "fiscalQuarterEnding": "Oct/2026",
+    "epsForecast": "$1.76",
+    "noOfEsts": "3"
+   },
+   {
+    "lastYearRptDt": "12/04/2025",
+    "lastYearEPS": "$1.57",
+    "time": "time-pre-market",
+    "symbol": "CM",
+    "name": "Canadian Imperial Bank of Commerce",
+    "marketCap": "$93,759,799,000",
+    "fiscalQuarterEnding": "Oct/2026",
+    "epsForecast": "$1.73",
+    "noOfEsts": "3"
+   },
+   {
+    "lastYearRptDt": "11/20/2025",
+    "lastYearEPS": "$1.42",
+    "time": "time-after-hours",
+    "symbol": "VEEV",
+    "name": "Veeva Systems Inc.",
+    "marketCap": "$43,020,800,000",
+    "fiscalQuarterEnding": "Oct/2026",
+    "epsForecast": "$1.68",
+    "noOfEsts": "7"
+   },
+   {
+    "lastYearRptDt": "12/04/2025",
+    "lastYearEPS": "$1.05",
+    "time": "time-pre-market",
+    "symbol": "KR",
+    "name": "Kroger Company (The)",
+    "marketCap": "$39,161,938,000",
+    "fiscalQuarterEnding": "Oct/2026",
+    "epsForecast": "$1.17",
+    "noOfEsts": "9"
+   },
+   {
+    "lastYearRptDt": "12/04/2025",
+    "lastYearEPS": "$1.28",
+    "time": "time-pre-market",
+    "symbol": "DG",
+    "name": "Dollar General Corporation",
+    "marketCap": "$29,657,516,000",
+    "fiscalQuarterEnding": "Oct/2026",
+    "epsForecast": "$1.40",
+    "noOfEsts": "13"
+   },
+   {
+    "lastYearRptDt": "12/04/2025",
+    "lastYearEPS": "$5.14",
+    "time": "time-after-hours",
+    "symbol": "ULTA",
+    "name": "Ulta Beauty, Inc.",
+    "marketCap": "$27,563,175,900",
+    "fiscalQuarterEnding": "Oct/2026",
+    "epsForecast": "$5.71",
+    "noOfEsts": "12"
+   },
+   {
+    "lastYearRptDt": "12/04/2025",
+    "lastYearEPS": "$0.01",
+    "time": "time-after-hours",
+    "symbol": "IOT",
+    "name": "Samsara Inc.",
+    "marketCap": "$23,711,154,200",
+    "fiscalQuarterEnding": "Oct/2026",
+    "epsForecast": "$0.03",
+    "noOfEsts": "5"
+   }
+  ]
+ },
+ "message": null,
+ "status": {
+  "rCode": 200,
+  "bCodeMessage": null,
+  "developerMessage": null
+ }
+}

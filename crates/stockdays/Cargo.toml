@@ -1,0 +1,8 @@
+[package]
+name = "stockdays"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "Recorded stock days for replay in JZ Charts: one small file per trading day, 1-second bars. Standard library only."
+
+[dependencies]

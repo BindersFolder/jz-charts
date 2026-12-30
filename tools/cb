@@ -1,0 +1,32 @@
+#!/bin/sh
+# cargo on the build box, for the lead and the builders working side by side:
+#   CARGO_TARGET_DIR=$HOME/qt-target-<name> tools/cb test -p qt-engine --test maths_ta
+# At most two cargo runs at a time across every checkout (two lock slots in ~/qt-target-locks; a
+# third waits its turn), low priority, two build jobs. PTQ_URL points at a closed port, so nothing
+# started from a test can reach the real PTQ on 8787. Each checkout uses its OWN target dir.
+. "$HOME/.cargo/env"
+: "${CARGO_TARGET_DIR:?set CARGO_TARGET_DIR to this checkout's own target dir (~/qt-target-<name>)}"
+export CARGO_TARGET_DIR
+export QT_REFERENCE="${QT_REFERENCE:-$(pwd)/reference}"
+export CARGO_BUILD_JOBS=2
+# Lean debug builds: the disk is small. No debug info, no incremental cache (5 GB -> about 1 GB).
+export CARGO_PROFILE_DEV_DEBUG=0 CARGO_PROFILE_TEST_DEBUG=0 CARGO_INCREMENTAL=0
+# Never fill the disk (other services live on it): wait for room instead.
+FREE_KB="$(df -Pk "$HOME" | awk 'NR==2 {print $4}')"
+if [ "${FREE_KB:-0}" -lt 3000000 ]; then
+  echo "tools/cb: less than 3 GB free on the disk; not starting cargo. Tell the lead." >&2
+  exit 75
+fi
+export PTQ_URL="http://127.0.0.1:9"
+LOCKS="$HOME/qt-target-locks"
+mkdir -p "$LOCKS"
+while :; do
+  for n in 1 2; do
+    exec 9>"$LOCKS/slot$n"
+    if flock -n 9; then
+      nice -n 10 cargo "$@"
+      exit $?
+    fi
+  done
+  sleep 3
+done

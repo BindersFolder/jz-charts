@@ -1,0 +1,1667 @@
+{
+  "seed": {
+    "alerts": [
+      {
+        "id": "legacy-1",
+        "symbol": "BINANCE:BTCUSDT",
+        "tf": "1D",
+        "left": "close",
+        "op": ">",
+        "right": 1,
+        "indicators": {},
+        "trigger": "oncePerBar",
+        "webhook": "",
+        "message": "",
+        "active": true,
+        "createdAt": "2024-01-01T00:00:00.000Z",
+        "lastBar": null,
+        "fired": 0
+      },
+      {
+        "id": "ghost-1",
+        "symbol": "BINANCE:BTCUSDT",
+        "tf": "1D",
+        "left": "ghost",
+        "op": ">",
+        "right": 1,
+        "indicators": {},
+        "trigger": "once",
+        "webhook": "",
+        "message": "",
+        "active": true,
+        "createdAt": "2024-01-01T00:00:00.000Z",
+        "lastBar": null,
+        "fired": 0
+      },
+      {
+        "id": "off-1",
+        "symbol": "BINANCE:ETHUSDT",
+        "tf": "1D",
+        "left": "close",
+        "op": ">",
+        "right": 1,
+        "active": false,
+        "fired": 3,
+        "lastFiredAt": "2024-01-02T00:00:00.000Z"
+      }
+    ],
+    "state": {
+      "watchlists": {
+        "Crypto": [
+          "BINANCE:BTCUSDT",
+          "BINANCE:ETHUSDT",
+          "BINANCE:BTCUSDT"
+        ]
+      }
+    }
+  },
+  "adds": [
+    [
+      "discord",
+      {
+        "symbol": "BINANCE:BTCUSDT",
+        "tf": "1D",
+        "left": "close",
+        "op": ">",
+        "right": 1,
+        "webhook": "http://discord.invalid/api/webhooks/1/x"
+      }
+    ],
+    [
+      "slack",
+      {
+        "symbol": "BINANCE:BTCUSDT",
+        "tf": "1D",
+        "left": "close",
+        "op": ">",
+        "right": 1,
+        "trigger": "oncePerBar",
+        "message": "BTC above 1",
+        "webhook": "http://hooks.slack.com.invalid/services/T/B/X"
+      }
+    ],
+    [
+      "telegram",
+      {
+        "symbol": "BINANCE:BTCUSDT",
+        "tf": "1D",
+        "trigger": "oncePerBarClose",
+        "match": "any",
+        "conditions": [
+          {
+            "left": "close",
+            "op": ">",
+            "right": 1
+          },
+          {
+            "left": "close",
+            "op": "<",
+            "right": 1
+          }
+        ],
+        "webhook": "http://api.telegram.org.invalid/bot1/sendMessage"
+      }
+    ],
+    [
+      "generic",
+      {
+        "watchlist": "Crypto",
+        "tf": "1D",
+        "left": "close",
+        "op": ">",
+        "right": 0,
+        "webhook": "http://example.invalid/hook"
+      }
+    ],
+    [
+      "fail500",
+      {
+        "symbol": "BINANCE:BTCUSDT",
+        "tf": "1D",
+        "left": "close",
+        "op": ">=",
+        "right": "1",
+        "trigger": "oncePerBar",
+        "webhook": "http://fail.invalid/x"
+      }
+    ],
+    [
+      "refused",
+      {
+        "symbol": "BINANCE:BTCUSDT",
+        "tf": "1D",
+        "left": "close",
+        "op": ">",
+        "right": 1,
+        "webhook": "http://refused.invalid/x"
+      }
+    ],
+    [
+      "badurl",
+      {
+        "symbol": "BINANCE:BTCUSDT",
+        "tf": "1D",
+        "left": "close",
+        "op": ">",
+        "right": 1,
+        "webhook": "http://["
+      }
+    ],
+    [
+      "patched",
+      {
+        "symbol": "BINANCE:ETHUSDT",
+        "tf": "1D",
+        "left": "close",
+        "op": ">",
+        "right": 1,
+        "trigger": "oncePerBar"
+      }
+    ],
+    [
+      "never",
+      {
+        "symbol": "BINANCE:BTCUSDT",
+        "tf": "1D",
+        "left": "close",
+        "op": "<",
+        "right": 1
+      }
+    ],
+    [
+      "removed",
+      {
+        "symbol": "BINANCE:BTCUSDT",
+        "tf": "1D",
+        "left": "close",
+        "op": ">",
+        "right": 1
+      }
+    ],
+    [
+      "rsi",
+      {
+        "symbol": "BINANCE:BTCUSDT",
+        "tf": "1D",
+        "left": "rsi",
+        "op": ">",
+        "right": 0,
+        "indicators": {
+          "rsi": {
+            "id": "rsi",
+            "params": {
+              "length": 14
+            }
+          }
+        }
+      }
+    ],
+    [
+      "line",
+      {
+        "symbol": "BINANCE:BTCUSDT",
+        "tf": "1D",
+        "conditions": [
+          {
+            "left": "close",
+            "op": ">",
+            "right": {
+              "line": {
+                "t1": 0,
+                "p1": 1,
+                "t2": 1,
+                "p2": 1,
+                "extend": "right"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    [
+      "defaults",
+      {
+        "symbol": "BTCUSDT",
+        "conditions": [
+          {
+            "left": "open",
+            "op": "crosses",
+            "right": "close"
+          }
+        ],
+        "webhook": ""
+      }
+    ]
+  ],
+  "badAdds": [
+    {
+      "input": "x",
+      "status": 400,
+      "message": "Send the alert as a JSON object"
+    },
+    {
+      "input": null,
+      "status": 400,
+      "message": "Send the alert as a JSON object"
+    },
+    {
+      "input": {},
+      "status": 400,
+      "message": "An alert needs a symbol or a watchlist"
+    },
+    {
+      "input": {
+        "tf": "1D",
+        "left": "close",
+        "op": ">",
+        "right": 0
+      },
+      "status": 400,
+      "message": "An alert needs a symbol or a watchlist"
+    },
+    {
+      "input": {
+        "watchlist": "",
+        "symbol": ""
+      },
+      "status": 400,
+      "message": "An alert needs a symbol or a watchlist"
+    },
+    {
+      "input": {
+        "watchlist": 5
+      },
+      "status": 400,
+      "message": "watchlist must be the name of one of your watchlists"
+    },
+    {
+      "input": {
+        "symbol": "BTCUSDT",
+        "right": 1,
+        "op": "bogus"
+      },
+      "status": 400,
+      "message": "Unknown operator \"bogus\". Use one of >, <, >=, <=, crossesAbove, crossesBelow, crosses"
+    },
+    {
+      "input": {
+        "symbol": "BTCUSDT",
+        "op": ">"
+      },
+      "status": 400,
+      "message": "An alert needs something to compare against"
+    },
+    {
+      "input": {
+        "symbol": "BTCUSDT",
+        "op": ">",
+        "right": ""
+      },
+      "status": 400,
+      "message": "An alert needs something to compare against"
+    },
+    {
+      "input": {
+        "symbol": "BTCUSDT",
+        "op": ">",
+        "right": 1,
+        "left": "nope"
+      },
+      "status": 400,
+      "message": "Unknown operand \"nope\". Define it under indicators or use a price field or number."
+    },
+    {
+      "input": {
+        "symbol": "BTCUSDT",
+        "op": ">",
+        "right": 1,
+        "match": "most"
+      },
+      "status": 400,
+      "message": "match must be \"all\" or \"any\""
+    },
+    {
+      "input": {
+        "symbol": "BTCUSDT",
+        "op": ">",
+        "right": 1,
+        "webhook": "ftp://x"
+      },
+      "status": 400,
+      "message": "Webhook must be an http(s) URL"
+    },
+    {
+      "input": {
+        "symbol": "BTCUSDT",
+        "op": ">",
+        "right": 1,
+        "webhook": "http://a b"
+      },
+      "status": 400,
+      "message": "Webhook must be an http(s) URL"
+    },
+    {
+      "input": {
+        "symbol": "BTCUSDT",
+        "conditions": [
+          {
+            "left": "close",
+            "op": ">",
+            "right": 1
+          },
+          {
+            "left": "close",
+            "op": ">",
+            "right": 1
+          },
+          {
+            "left": "close",
+            "op": ">",
+            "right": 1
+          },
+          {
+            "left": "close",
+            "op": ">",
+            "right": 1
+          },
+          {
+            "left": "close",
+            "op": ">",
+            "right": 1
+          },
+          {
+            "left": "close",
+            "op": ">",
+            "right": 1
+          }
+        ]
+      },
+      "status": 400,
+      "message": "An alert can have up to 5 conditions"
+    },
+    {
+      "input": {
+        "symbol": "BTCUSDT",
+        "conditions": [
+          {
+            "left": "close",
+            "op": ">",
+            "right": 1
+          },
+          {
+            "left": "close",
+            "op": "?",
+            "right": 1
+          }
+        ]
+      },
+      "status": 400,
+      "message": "Unknown operator \"?\". Use one of >, <, >=, <=, crossesAbove, crossesBelow, crosses"
+    },
+    {
+      "input": {
+        "symbol": "BTCUSDT",
+        "left": "x.y",
+        "op": ">",
+        "right": 1,
+        "indicators": {
+          "x": {
+            "id": "rsi"
+          }
+        }
+      },
+      "status": 400,
+      "message": "Indicator \"x\" (rsi) has no output \"y\""
+    },
+    {
+      "input": {
+        "symbol": "BTCUSDT",
+        "conditions": [
+          5
+        ]
+      },
+      "status": 400,
+      "message": "An alert needs something to compare against"
+    }
+  ],
+  "patches": [
+    {
+      "target": "patched",
+      "patch": {
+        "watchlist": "Crypto",
+        "message": "wl"
+      },
+      "ok": {
+        "id": "cd6069d1-d8af-45a7-9d5d-913b36a62484",
+        "symbol": "BINANCE:ETHUSDT",
+        "watchlist": "Crypto",
+        "tf": "1D",
+        "left": "close",
+        "op": ">",
+        "right": 1,
+        "match": "all",
+        "indicators": {},
+        "trigger": "oncePerBar",
+        "webhook": "",
+        "message": "wl",
+        "active": true,
+        "createdAt": "2026-12-03T06:44:53.779Z",
+        "lastBar": null,
+        "fired": 0
+      }
+    },
+    {
+      "target": "legacy-1",
+      "patch": {
+        "message": "legacy patched",
+        "extra": [
+          1,
+          2
+        ]
+      },
+      "ok": {
+        "id": "legacy-1",
+        "symbol": "BINANCE:BTCUSDT",
+        "tf": "1D",
+        "left": "close",
+        "op": ">",
+        "right": 1,
+        "indicators": {},
+        "trigger": "oncePerBar",
+        "webhook": "",
+        "message": "legacy patched",
+        "active": true,
+        "createdAt": "2024-01-01T00:00:00.000Z",
+        "lastBar": null,
+        "fired": 0,
+        "extra": [
+          1,
+          2
+        ]
+      }
+    }
+  ],
+  "badPatches": [
+    {
+      "target": "doesnotexist",
+      "patch": {},
+      "status": 404,
+      "message": "No such alert"
+    },
+    {
+      "target": "legacy-1",
+      "patch": {
+        "op": "nope"
+      },
+      "status": 400,
+      "message": "Unknown operator \"nope\". Use one of >, <, >=, <=, crossesAbove, crossesBelow, crosses"
+    },
+    {
+      "target": "legacy-1",
+      "patch": {
+        "watchlist": null
+      },
+      "status": 400,
+      "message": "watchlist must be the name of one of your watchlists"
+    },
+    {
+      "target": "legacy-1",
+      "patch": {
+        "conditions": [
+          {
+            "left": "close",
+            "op": ">",
+            "right": null
+          }
+        ]
+      },
+      "status": 400,
+      "message": "An alert needs something to compare against"
+    }
+  ],
+  "removed": "removed",
+  "requests": [
+    {
+      "method": "POST",
+      "url": "http://discord.invalid/api/webhooks/1/x",
+      "contentType": "application/json",
+      "body": "{\"content\":\"Alert: BINANCE:BTCUSDT 1D: close is above 1 (price 82748.83)\"}"
+    },
+    {
+      "method": "POST",
+      "url": "http://hooks.slack.com.invalid/services/T/B/X",
+      "contentType": "application/json",
+      "body": "{\"text\":\"Alert: BTC above 1 (price 82748.83)\"}"
+    },
+    {
+      "method": "POST",
+      "url": "http://api.telegram.org.invalid/bot1/sendMessage",
+      "contentType": "application/json",
+      "body": "{\"text\":\"Alert: BINANCE:BTCUSDT 1D: close is above 1 or close is below 1 (price 83773.12)\"}"
+    },
+    {
+      "method": "POST",
+      "url": "http://example.invalid/hook",
+      "contentType": "application/json",
+      "body": "{\"text\":\"Alert: BINANCE:BTCUSDT 1D: close is above 0 (price 82748.83)\",\"content\":\"Alert: BINANCE:BTCUSDT 1D: close is above 0 (price 82748.83)\",\"alert\":{\"id\":\"7afcdee3-f479-4c66-9eac-ba8bd676caab\",\"symbol\":\"\",\"watchlist\":\"Crypto\",\"tf\":\"1D\",\"left\":\"close\",\"op\":\">\",\"right\":0,\"match\":\"all\",\"indicators\":{},\"trigger\":\"once\",\"webhook\":\"http://example.invalid/hook\",\"message\":\"\",\"active\":true,\"createdAt\":\"2026-12-03T06:44:53.778Z\",\"lastBar\":null,\"fired\":1,\"lastBars\":{\"BINANCE:BTCUSDT\":1791763200},\"lastFiredAt\":\"2026-12-03T06:44:53.828Z\"},\"event\":{\"id\":\"3553a217-23d4-4082-aea1-e8ff9b3a557e\",\"alertId\":\"7afcdee3-f479-4c66-9eac-ba8bd676caab\",\"symbol\":\"BINANCE:BTCUSDT\",\"tf\":\"1D\",\"text\":\"Alert: BINANCE:BTCUSDT 1D: close is above 0 (price 82748.83)\",\"price\":82748.83,\"barTime\":1791763200,\"at\":\"2026-12-03T06:44:53.828Z\"}}"
+    },
+    {
+      "method": "POST",
+      "url": "http://fail.invalid/x",
+      "contentType": "application/json",
+      "body": "{\"text\":\"Alert: BINANCE:BTCUSDT 1D: close is at or above 1 (price 82748.83)\",\"content\":\"Alert: BINANCE:BTCUSDT 1D: close is at or above 1 (price 82748.83)\",\"alert\":{\"id\":\"1e9dc98b-2e58-4e20-861b-523a33771c0b\",\"symbol\":\"BINANCE:BTCUSDT\",\"tf\":\"1D\",\"left\":\"close\",\"op\":\">=\",\"right\":\"1\",\"match\":\"all\",\"indicators\":{},\"trigger\":\"oncePerBar\",\"webhook\":\"http://fail.invalid/x\",\"message\":\"\",\"active\":true,\"createdAt\":\"2026-12-03T06:44:53.778Z\",\"lastBar\":1791763200,\"fired\":1,\"lastFiredAt\":\"2026-12-03T06:44:53.830Z\"},\"event\":{\"id\":\"52a6b0d0-1301-4558-8e29-dbc1a36d925b\",\"alertId\":\"1e9dc98b-2e58-4e20-861b-523a33771c0b\",\"symbol\":\"BINANCE:BTCUSDT\",\"tf\":\"1D\",\"text\":\"Alert: BINANCE:BTCUSDT 1D: close is at or above 1 (price 82748.83)\",\"price\":82748.83,\"barTime\":1791763200,\"at\":\"2026-12-03T06:44:53.830Z\"}}"
+    },
+    {
+      "method": "POST",
+      "url": "http://example.invalid/hook",
+      "contentType": "application/json",
+      "body": "{\"text\":\"Alert: BINANCE:ETHUSDT 1D: close is above 0 (price 82748.83)\",\"content\":\"Alert: BINANCE:ETHUSDT 1D: close is above 0 (price 82748.83)\",\"alert\":{\"id\":\"7afcdee3-f479-4c66-9eac-ba8bd676caab\",\"symbol\":\"\",\"watchlist\":\"Crypto\",\"tf\":\"1D\",\"left\":\"close\",\"op\":\">\",\"right\":0,\"match\":\"all\",\"indicators\":{},\"trigger\":\"once\",\"webhook\":\"http://example.invalid/hook\",\"message\":\"\",\"active\":true,\"createdAt\":\"2026-12-03T06:44:53.778Z\",\"lastBar\":null,\"fired\":2,\"lastBars\":{\"BINANCE:BTCUSDT\":1791763200,\"BINANCE:ETHUSDT\":1791763200},\"lastFiredAt\":\"2026-12-03T06:44:53.842Z\"},\"event\":{\"id\":\"9467409a-b223-41f7-9db7-9bb34f2306ff\",\"alertId\":\"7afcdee3-f479-4c66-9eac-ba8bd676caab\",\"symbol\":\"BINANCE:ETHUSDT\",\"tf\":\"1D\",\"text\":\"Alert: BINANCE:ETHUSDT 1D: close is above 0 (price 82748.83)\",\"price\":82748.83,\"barTime\":1791763200,\"at\":\"2026-12-03T06:44:53.842Z\"}}"
+    }
+  ],
+  "events": [
+    {
+      "id": "6243b290-25a7-45cf-8b52-83e75ce014d8",
+      "alertId": "legacy-1",
+      "symbol": "BINANCE:BTCUSDT",
+      "tf": "1D",
+      "text": "Alert: legacy patched (price 82748.83)",
+      "price": 82748.83,
+      "barTime": 1791763200,
+      "at": "2026-12-03T06:44:53.791Z"
+    },
+    {
+      "id": "d644246f-171b-4a4b-9c66-92c36d330cbc",
+      "alertId": "e2cd2b13-1e5e-4ab7-9056-f8d13b3ae24e",
+      "symbol": "BINANCE:BTCUSDT",
+      "tf": "1D",
+      "text": "Alert: BINANCE:BTCUSDT 1D: close is above 1 (price 82748.83)",
+      "price": 82748.83,
+      "barTime": 1791763200,
+      "at": "2026-12-03T06:44:53.792Z",
+      "webhook": "sent"
+    },
+    {
+      "id": "ab3f1614-93e9-459b-91a5-d922f34523aa",
+      "alertId": "0208bb92-b32f-409a-9a01-ebc8bac0a432",
+      "symbol": "BINANCE:BTCUSDT",
+      "tf": "1D",
+      "text": "Alert: BTC above 1 (price 82748.83)",
+      "price": 82748.83,
+      "barTime": 1791763200,
+      "at": "2026-12-03T06:44:53.822Z",
+      "webhook": "sent"
+    },
+    {
+      "id": "8b2e72c5-116d-4452-a984-aba18c816556",
+      "alertId": "9f904688-952c-47dc-a5a6-d0768a0757e6",
+      "symbol": "BINANCE:BTCUSDT",
+      "tf": "1D",
+      "text": "Alert: BINANCE:BTCUSDT 1D: close is above 1 or close is below 1 (price 83773.12)",
+      "price": 83773.12,
+      "barTime": 1791676800,
+      "at": "2026-12-03T06:44:53.825Z",
+      "webhook": "sent"
+    },
+    {
+      "id": "3553a217-23d4-4082-aea1-e8ff9b3a557e",
+      "alertId": "7afcdee3-f479-4c66-9eac-ba8bd676caab",
+      "symbol": "BINANCE:BTCUSDT",
+      "tf": "1D",
+      "text": "Alert: BINANCE:BTCUSDT 1D: close is above 0 (price 82748.83)",
+      "price": 82748.83,
+      "barTime": 1791763200,
+      "at": "2026-12-03T06:44:53.828Z",
+      "webhook": "sent"
+    },
+    {
+      "id": "52a6b0d0-1301-4558-8e29-dbc1a36d925b",
+      "alertId": "1e9dc98b-2e58-4e20-861b-523a33771c0b",
+      "symbol": "BINANCE:BTCUSDT",
+      "tf": "1D",
+      "text": "Alert: BINANCE:BTCUSDT 1D: close is at or above 1 (price 82748.83)",
+      "price": 82748.83,
+      "barTime": 1791763200,
+      "at": "2026-12-03T06:44:53.830Z",
+      "webhook": "failed: Webhook returned HTTP 500"
+    },
+    {
+      "id": "124972d4-f204-4642-bbfc-e2c31d78a239",
+      "alertId": "54bb692b-7bf5-4de9-a226-59d8e1145b92",
+      "symbol": "BINANCE:BTCUSDT",
+      "tf": "1D",
+      "text": "Alert: BINANCE:BTCUSDT 1D: close is above 1 (price 82748.83)",
+      "price": 82748.83,
+      "barTime": 1791763200,
+      "at": "2026-12-03T06:44:53.833Z",
+      "webhook": "failed: fetch failed"
+    },
+    {
+      "id": "402bcd9a-a34e-43f4-bb31-14c6861933e3",
+      "alertId": "7e7ccb0e-d581-490a-a462-7e030ca6c8a4",
+      "symbol": "BINANCE:BTCUSDT",
+      "tf": "1D",
+      "text": "Alert: BINANCE:BTCUSDT 1D: close is above 1 (price 82748.83)",
+      "price": 82748.83,
+      "barTime": 1791763200,
+      "at": "2026-12-03T06:44:53.836Z",
+      "webhook": "failed: Invalid URL"
+    },
+    {
+      "id": "fad63992-47b1-4670-a8eb-efa6190aef57",
+      "alertId": "cd6069d1-d8af-45a7-9d5d-913b36a62484",
+      "symbol": "BINANCE:BTCUSDT",
+      "tf": "1D",
+      "text": "Alert: BINANCE:BTCUSDT: wl (price 82748.83)",
+      "price": 82748.83,
+      "barTime": 1791763200,
+      "at": "2026-12-03T06:44:53.837Z"
+    },
+    {
+      "id": "f0571c83-a7c4-4dbe-bea3-b2866ecf865f",
+      "alertId": "93ced9ba-3d83-4ee3-9df1-cb9d39b17c19",
+      "symbol": "BINANCE:BTCUSDT",
+      "tf": "1D",
+      "text": "Alert: BINANCE:BTCUSDT 1D: rsi is above 0 (price 82748.83)",
+      "price": 82748.83,
+      "barTime": 1791763200,
+      "at": "2026-12-03T06:44:53.839Z"
+    },
+    {
+      "id": "42b471be-82ae-4da1-8cca-4094cc91d20f",
+      "alertId": "6ecd9f9d-dec2-43ad-800b-c8b7d4abc68f",
+      "symbol": "BINANCE:BTCUSDT",
+      "tf": "1D",
+      "text": "Alert: BINANCE:BTCUSDT 1D: close is above your drawn line (price 82748.83)",
+      "price": 82748.83,
+      "barTime": 1791763200,
+      "at": "2026-12-03T06:44:53.839Z"
+    },
+    {
+      "id": "9467409a-b223-41f7-9db7-9bb34f2306ff",
+      "alertId": "7afcdee3-f479-4c66-9eac-ba8bd676caab",
+      "symbol": "BINANCE:ETHUSDT",
+      "tf": "1D",
+      "text": "Alert: BINANCE:ETHUSDT 1D: close is above 0 (price 82748.83)",
+      "price": 82748.83,
+      "barTime": 1791763200,
+      "at": "2026-12-03T06:44:53.842Z",
+      "webhook": "sent"
+    },
+    {
+      "id": "c1641f8d-c248-4b86-b90e-57ad977e366c",
+      "alertId": "cd6069d1-d8af-45a7-9d5d-913b36a62484",
+      "symbol": "BINANCE:ETHUSDT",
+      "tf": "1D",
+      "text": "Alert: BINANCE:ETHUSDT: wl (price 82748.83)",
+      "price": 82748.83,
+      "barTime": 1791763200,
+      "at": "2026-12-03T06:44:53.844Z"
+    },
+    {
+      "id": "94397714-c780-4efa-8058-52f8c6fcccc1",
+      "alertId": "29bebc6b-51b9-4505-96fe-51bb6674f4aa",
+      "symbol": "BTCUSDT",
+      "tf": "1m",
+      "text": "Alert: BTCUSDT 1m: open crosses close (price 82748.83)",
+      "price": 82748.83,
+      "barTime": 1791763200,
+      "at": "2026-12-03T06:44:53.846Z"
+    }
+  ],
+  "afterFirst": {
+    "list": [
+      {
+        "id": "legacy-1",
+        "symbol": "BINANCE:BTCUSDT",
+        "tf": "1D",
+        "left": "close",
+        "op": ">",
+        "right": 1,
+        "indicators": {},
+        "trigger": "oncePerBar",
+        "webhook": "",
+        "message": "legacy patched",
+        "active": true,
+        "createdAt": "2024-01-01T00:00:00.000Z",
+        "lastBar": 1791763200,
+        "fired": 1,
+        "extra": [
+          1,
+          2
+        ],
+        "lastFiredAt": "2026-12-03T06:44:53.791Z"
+      },
+      {
+        "id": "ghost-1",
+        "symbol": "BINANCE:BTCUSDT",
+        "tf": "1D",
+        "left": "ghost",
+        "op": ">",
+        "right": 1,
+        "indicators": {},
+        "trigger": "once",
+        "webhook": "",
+        "message": "",
+        "active": true,
+        "createdAt": "2024-01-01T00:00:00.000Z",
+        "lastBar": null,
+        "fired": 0,
+        "error": "Unknown operand \"ghost\". Define it under indicators or use a price field or number."
+      },
+      {
+        "id": "off-1",
+        "symbol": "BINANCE:ETHUSDT",
+        "tf": "1D",
+        "left": "close",
+        "op": ">",
+        "right": 1,
+        "active": false,
+        "fired": 3,
+        "lastFiredAt": "2024-01-02T00:00:00.000Z"
+      },
+      {
+        "id": "e2cd2b13-1e5e-4ab7-9056-f8d13b3ae24e",
+        "symbol": "BINANCE:BTCUSDT",
+        "tf": "1D",
+        "left": "close",
+        "op": ">",
+        "right": 1,
+        "match": "all",
+        "indicators": {},
+        "trigger": "once",
+        "webhook": "http://discord.invalid/api/webhooks/1/x",
+        "message": "",
+        "active": false,
+        "createdAt": "2026-12-03T06:44:53.775Z",
+        "lastBar": 1791763200,
+        "fired": 1,
+        "lastFiredAt": "2026-12-03T06:44:53.792Z"
+      },
+      {
+        "id": "0208bb92-b32f-409a-9a01-ebc8bac0a432",
+        "symbol": "BINANCE:BTCUSDT",
+        "tf": "1D",
+        "left": "close",
+        "op": ">",
+        "right": 1,
+        "match": "all",
+        "indicators": {},
+        "trigger": "oncePerBar",
+        "webhook": "http://hooks.slack.com.invalid/services/T/B/X",
+        "message": "BTC above 1",
+        "active": true,
+        "createdAt": "2026-12-03T06:44:53.777Z",
+        "lastBar": 1791763200,
+        "fired": 1,
+        "lastFiredAt": "2026-12-03T06:44:53.822Z"
+      },
+      {
+        "id": "9f904688-952c-47dc-a5a6-d0768a0757e6",
+        "symbol": "BINANCE:BTCUSDT",
+        "tf": "1D",
+        "left": "close",
+        "op": ">",
+        "right": 1,
+        "conditions": [
+          {
+            "left": "close",
+            "op": ">",
+            "right": 1
+          },
+          {
+            "left": "close",
+            "op": "<",
+            "right": 1
+          }
+        ],
+        "match": "any",
+        "indicators": {},
+        "trigger": "oncePerBarClose",
+        "webhook": "http://api.telegram.org.invalid/bot1/sendMessage",
+        "message": "",
+        "active": true,
+        "createdAt": "2026-12-03T06:44:53.777Z",
+        "lastBar": 1791676800,
+        "fired": 1,
+        "lastFiredAt": "2026-12-03T06:44:53.825Z"
+      },
+      {
+        "id": "7afcdee3-f479-4c66-9eac-ba8bd676caab",
+        "symbol": "",
+        "watchlist": "Crypto",
+        "tf": "1D",
+        "left": "close",
+        "op": ">",
+        "right": 0,
+        "match": "all",
+        "indicators": {},
+        "trigger": "once",
+        "webhook": "http://example.invalid/hook",
+        "message": "",
+        "active": true,
+        "createdAt": "2026-12-03T06:44:53.778Z",
+        "lastBar": null,
+        "fired": 2,
+        "lastBars": {
+          "BINANCE:BTCUSDT": 1791763200,
+          "BINANCE:ETHUSDT": 1791763200
+        },
+        "lastFiredAt": "2026-12-03T06:44:53.842Z"
+      },
+      {
+        "id": "1e9dc98b-2e58-4e20-861b-523a33771c0b",
+        "symbol": "BINANCE:BTCUSDT",
+        "tf": "1D",
+        "left": "close",
+        "op": ">=",
+        "right": "1",
+        "match": "all",
+        "indicators": {},
+        "trigger": "oncePerBar",
+        "webhook": "http://fail.invalid/x",
+        "message": "",
+        "active": true,
+        "createdAt": "2026-12-03T06:44:53.778Z",
+        "lastBar": 1791763200,
+        "fired": 1,
+        "lastFiredAt": "2026-12-03T06:44:53.830Z"
+      },
+      {
+        "id": "54bb692b-7bf5-4de9-a226-59d8e1145b92",
+        "symbol": "BINANCE:BTCUSDT",
+        "tf": "1D",
+        "left": "close",
+        "op": ">",
+        "right": 1,
+        "match": "all",
+        "indicators": {},
+        "trigger": "once",
+        "webhook": "http://refused.invalid/x",
+        "message": "",
+        "active": false,
+        "createdAt": "2026-12-03T06:44:53.778Z",
+        "lastBar": 1791763200,
+        "fired": 1,
+        "lastFiredAt": "2026-12-03T06:44:53.833Z"
+      },
+      {
+        "id": "7e7ccb0e-d581-490a-a462-7e030ca6c8a4",
+        "symbol": "BINANCE:BTCUSDT",
+        "tf": "1D",
+        "left": "close",
+        "op": ">",
+        "right": 1,
+        "match": "all",
+        "indicators": {},
+        "trigger": "once",
+        "webhook": "http://[",
+        "message": "",
+        "active": false,
+        "createdAt": "2026-12-03T06:44:53.778Z",
+        "lastBar": 1791763200,
+        "fired": 1,
+        "lastFiredAt": "2026-12-03T06:44:53.836Z"
+      },
+      {
+        "id": "cd6069d1-d8af-45a7-9d5d-913b36a62484",
+        "symbol": "BINANCE:ETHUSDT",
+        "watchlist": "Crypto",
+        "tf": "1D",
+        "left": "close",
+        "op": ">",
+        "right": 1,
+        "match": "all",
+        "indicators": {},
+        "trigger": "oncePerBar",
+        "webhook": "",
+        "message": "wl",
+        "active": true,
+        "createdAt": "2026-12-03T06:44:53.779Z",
+        "lastBar": null,
+        "fired": 2,
+        "lastBars": {
+          "BINANCE:BTCUSDT": 1791763200,
+          "BINANCE:ETHUSDT": 1791763200
+        },
+        "lastFiredAt": "2026-12-03T06:44:53.844Z"
+      },
+      {
+        "id": "f236c2a6-a5e2-463a-9216-22dd62a3c3ef",
+        "symbol": "BINANCE:BTCUSDT",
+        "tf": "1D",
+        "left": "close",
+        "op": "<",
+        "right": 1,
+        "match": "all",
+        "indicators": {},
+        "trigger": "once",
+        "webhook": "",
+        "message": "",
+        "active": true,
+        "createdAt": "2026-12-03T06:44:53.779Z",
+        "lastBar": null,
+        "fired": 0
+      },
+      {
+        "id": "93ced9ba-3d83-4ee3-9df1-cb9d39b17c19",
+        "symbol": "BINANCE:BTCUSDT",
+        "tf": "1D",
+        "left": "rsi",
+        "op": ">",
+        "right": 0,
+        "match": "all",
+        "indicators": {
+          "rsi": {
+            "id": "rsi",
+            "params": {
+              "length": 14
+            }
+          }
+        },
+        "trigger": "once",
+        "webhook": "",
+        "message": "",
+        "active": false,
+        "createdAt": "2026-12-03T06:44:53.780Z",
+        "lastBar": 1791763200,
+        "fired": 1,
+        "lastFiredAt": "2026-12-03T06:44:53.839Z"
+      },
+      {
+        "id": "6ecd9f9d-dec2-43ad-800b-c8b7d4abc68f",
+        "symbol": "BINANCE:BTCUSDT",
+        "tf": "1D",
+        "left": "close",
+        "op": ">",
+        "right": {
+          "line": {
+            "t1": 0,
+            "p1": 1,
+            "t2": 1,
+            "p2": 1,
+            "extend": "right"
+          }
+        },
+        "conditions": [
+          {
+            "left": "close",
+            "op": ">",
+            "right": {
+              "line": {
+                "t1": 0,
+                "p1": 1,
+                "t2": 1,
+                "p2": 1,
+                "extend": "right"
+              }
+            }
+          }
+        ],
+        "match": "all",
+        "indicators": {},
+        "trigger": "once",
+        "webhook": "",
+        "message": "",
+        "active": false,
+        "createdAt": "2026-12-03T06:44:53.781Z",
+        "lastBar": 1791763200,
+        "fired": 1,
+        "lastFiredAt": "2026-12-03T06:44:53.839Z"
+      },
+      {
+        "id": "29bebc6b-51b9-4505-96fe-51bb6674f4aa",
+        "symbol": "BTCUSDT",
+        "tf": "1m",
+        "left": "open",
+        "op": "crosses",
+        "right": "close",
+        "conditions": [
+          {
+            "left": "open",
+            "op": "crosses",
+            "right": "close"
+          }
+        ],
+        "match": "all",
+        "indicators": {},
+        "trigger": "once",
+        "webhook": "",
+        "message": "",
+        "active": false,
+        "createdAt": "2026-12-03T06:44:53.782Z",
+        "lastBar": 1791763200,
+        "fired": 1,
+        "lastFiredAt": "2026-12-03T06:44:53.846Z"
+      }
+    ],
+    "log": [
+      {
+        "id": "94397714-c780-4efa-8058-52f8c6fcccc1",
+        "alertId": "29bebc6b-51b9-4505-96fe-51bb6674f4aa",
+        "symbol": "BTCUSDT",
+        "tf": "1m",
+        "text": "Alert: BTCUSDT 1m: open crosses close (price 82748.83)",
+        "price": 82748.83,
+        "barTime": 1791763200,
+        "at": "2026-12-03T06:44:53.846Z"
+      },
+      {
+        "id": "c1641f8d-c248-4b86-b90e-57ad977e366c",
+        "alertId": "cd6069d1-d8af-45a7-9d5d-913b36a62484",
+        "symbol": "BINANCE:ETHUSDT",
+        "tf": "1D",
+        "text": "Alert: BINANCE:ETHUSDT: wl (price 82748.83)",
+        "price": 82748.83,
+        "barTime": 1791763200,
+        "at": "2026-12-03T06:44:53.844Z"
+      },
+      {
+        "id": "9467409a-b223-41f7-9db7-9bb34f2306ff",
+        "alertId": "7afcdee3-f479-4c66-9eac-ba8bd676caab",
+        "symbol": "BINANCE:ETHUSDT",
+        "tf": "1D",
+        "text": "Alert: BINANCE:ETHUSDT 1D: close is above 0 (price 82748.83)",
+        "price": 82748.83,
+        "barTime": 1791763200,
+        "at": "2026-12-03T06:44:53.842Z",
+        "webhook": "sent"
+      },
+      {
+        "id": "42b471be-82ae-4da1-8cca-4094cc91d20f",
+        "alertId": "6ecd9f9d-dec2-43ad-800b-c8b7d4abc68f",
+        "symbol": "BINANCE:BTCUSDT",
+        "tf": "1D",
+        "text": "Alert: BINANCE:BTCUSDT 1D: close is above your drawn line (price 82748.83)",
+        "price": 82748.83,
+        "barTime": 1791763200,
+        "at": "2026-12-03T06:44:53.839Z"
+      },
+      {
+        "id": "f0571c83-a7c4-4dbe-bea3-b2866ecf865f",
+        "alertId": "93ced9ba-3d83-4ee3-9df1-cb9d39b17c19",
+        "symbol": "BINANCE:BTCUSDT",
+        "tf": "1D",
+        "text": "Alert: BINANCE:BTCUSDT 1D: rsi is above 0 (price 82748.83)",
+        "price": 82748.83,
+        "barTime": 1791763200,
+        "at": "2026-12-03T06:44:53.839Z"
+      },
+      {
+        "id": "fad63992-47b1-4670-a8eb-efa6190aef57",
+        "alertId": "cd6069d1-d8af-45a7-9d5d-913b36a62484",
+        "symbol": "BINANCE:BTCUSDT",
+        "tf": "1D",
+        "text": "Alert: BINANCE:BTCUSDT: wl (price 82748.83)",
+        "price": 82748.83,
+        "barTime": 1791763200,
+        "at": "2026-12-03T06:44:53.837Z"
+      },
+      {
+        "id": "402bcd9a-a34e-43f4-bb31-14c6861933e3",
+        "alertId": "7e7ccb0e-d581-490a-a462-7e030ca6c8a4",
+        "symbol": "BINANCE:BTCUSDT",
+        "tf": "1D",
+        "text": "Alert: BINANCE:BTCUSDT 1D: close is above 1 (price 82748.83)",
+        "price": 82748.83,
+        "barTime": 1791763200,
+        "at": "2026-12-03T06:44:53.836Z",
+        "webhook": "failed: Invalid URL"
+      },
+      {
+        "id": "124972d4-f204-4642-bbfc-e2c31d78a239",
+        "alertId": "54bb692b-7bf5-4de9-a226-59d8e1145b92",
+        "symbol": "BINANCE:BTCUSDT",
+        "tf": "1D",
+        "text": "Alert: BINANCE:BTCUSDT 1D: close is above 1 (price 82748.83)",
+        "price": 82748.83,
+        "barTime": 1791763200,
+        "at": "2026-12-03T06:44:53.833Z",
+        "webhook": "failed: fetch failed"
+      },
+      {
+        "id": "52a6b0d0-1301-4558-8e29-dbc1a36d925b",
+        "alertId": "1e9dc98b-2e58-4e20-861b-523a33771c0b",
+        "symbol": "BINANCE:BTCUSDT",
+        "tf": "1D",
+        "text": "Alert: BINANCE:BTCUSDT 1D: close is at or above 1 (price 82748.83)",
+        "price": 82748.83,
+        "barTime": 1791763200,
+        "at": "2026-12-03T06:44:53.830Z",
+        "webhook": "failed: Webhook returned HTTP 500"
+      },
+      {
+        "id": "3553a217-23d4-4082-aea1-e8ff9b3a557e",
+        "alertId": "7afcdee3-f479-4c66-9eac-ba8bd676caab",
+        "symbol": "BINANCE:BTCUSDT",
+        "tf": "1D",
+        "text": "Alert: BINANCE:BTCUSDT 1D: close is above 0 (price 82748.83)",
+        "price": 82748.83,
+        "barTime": 1791763200,
+        "at": "2026-12-03T06:44:53.828Z",
+        "webhook": "sent"
+      },
+      {
+        "id": "8b2e72c5-116d-4452-a984-aba18c816556",
+        "alertId": "9f904688-952c-47dc-a5a6-d0768a0757e6",
+        "symbol": "BINANCE:BTCUSDT",
+        "tf": "1D",
+        "text": "Alert: BINANCE:BTCUSDT 1D: close is above 1 or close is below 1 (price 83773.12)",
+        "price": 83773.12,
+        "barTime": 1791676800,
+        "at": "2026-12-03T06:44:53.825Z",
+        "webhook": "sent"
+      },
+      {
+        "id": "ab3f1614-93e9-459b-91a5-d922f34523aa",
+        "alertId": "0208bb92-b32f-409a-9a01-ebc8bac0a432",
+        "symbol": "BINANCE:BTCUSDT",
+        "tf": "1D",
+        "text": "Alert: BTC above 1 (price 82748.83)",
+        "price": 82748.83,
+        "barTime": 1791763200,
+        "at": "2026-12-03T06:44:53.822Z",
+        "webhook": "sent"
+      },
+      {
+        "id": "d644246f-171b-4a4b-9c66-92c36d330cbc",
+        "alertId": "e2cd2b13-1e5e-4ab7-9056-f8d13b3ae24e",
+        "symbol": "BINANCE:BTCUSDT",
+        "tf": "1D",
+        "text": "Alert: BINANCE:BTCUSDT 1D: close is above 1 (price 82748.83)",
+        "price": 82748.83,
+        "barTime": 1791763200,
+        "at": "2026-12-03T06:44:53.792Z",
+        "webhook": "sent"
+      },
+      {
+        "id": "6243b290-25a7-45cf-8b52-83e75ce014d8",
+        "alertId": "legacy-1",
+        "symbol": "BINANCE:BTCUSDT",
+        "tf": "1D",
+        "text": "Alert: legacy patched (price 82748.83)",
+        "price": 82748.83,
+        "barTime": 1791763200,
+        "at": "2026-12-03T06:44:53.791Z"
+      }
+    ]
+  },
+  "list": [
+    {
+      "id": "legacy-1",
+      "symbol": "BINANCE:BTCUSDT",
+      "tf": "1D",
+      "left": "close",
+      "op": ">",
+      "right": 1,
+      "indicators": {},
+      "trigger": "oncePerBar",
+      "webhook": "",
+      "message": "legacy patched",
+      "active": true,
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "lastBar": 1791763200,
+      "fired": 1,
+      "extra": [
+        1,
+        2
+      ],
+      "lastFiredAt": "2026-12-03T06:44:53.791Z"
+    },
+    {
+      "id": "ghost-1",
+      "symbol": "BINANCE:BTCUSDT",
+      "tf": "1D",
+      "left": "ghost",
+      "op": ">",
+      "right": 1,
+      "indicators": {},
+      "trigger": "once",
+      "webhook": "",
+      "message": "",
+      "active": true,
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "lastBar": null,
+      "fired": 0,
+      "error": "Unknown operand \"ghost\". Define it under indicators or use a price field or number."
+    },
+    {
+      "id": "off-1",
+      "symbol": "BINANCE:ETHUSDT",
+      "tf": "1D",
+      "left": "close",
+      "op": ">",
+      "right": 1,
+      "active": false,
+      "fired": 3,
+      "lastFiredAt": "2024-01-02T00:00:00.000Z"
+    },
+    {
+      "id": "e2cd2b13-1e5e-4ab7-9056-f8d13b3ae24e",
+      "symbol": "BINANCE:BTCUSDT",
+      "tf": "1D",
+      "left": "close",
+      "op": ">",
+      "right": 1,
+      "match": "all",
+      "indicators": {},
+      "trigger": "once",
+      "webhook": "http://discord.invalid/api/webhooks/1/x",
+      "message": "",
+      "active": false,
+      "createdAt": "2026-12-03T06:44:53.775Z",
+      "lastBar": 1791763200,
+      "fired": 1,
+      "lastFiredAt": "2026-12-03T06:44:53.792Z"
+    },
+    {
+      "id": "0208bb92-b32f-409a-9a01-ebc8bac0a432",
+      "symbol": "BINANCE:BTCUSDT",
+      "tf": "1D",
+      "left": "close",
+      "op": ">",
+      "right": 1,
+      "match": "all",
+      "indicators": {},
+      "trigger": "oncePerBar",
+      "webhook": "http://hooks.slack.com.invalid/services/T/B/X",
+      "message": "BTC above 1",
+      "active": true,
+      "createdAt": "2026-12-03T06:44:53.777Z",
+      "lastBar": 1791763200,
+      "fired": 1,
+      "lastFiredAt": "2026-12-03T06:44:53.822Z"
+    },
+    {
+      "id": "9f904688-952c-47dc-a5a6-d0768a0757e6",
+      "symbol": "BINANCE:BTCUSDT",
+      "tf": "1D",
+      "left": "close",
+      "op": ">",
+      "right": 1,
+      "conditions": [
+        {
+          "left": "close",
+          "op": ">",
+          "right": 1
+        },
+        {
+          "left": "close",
+          "op": "<",
+          "right": 1
+        }
+      ],
+      "match": "any",
+      "indicators": {},
+      "trigger": "oncePerBarClose",
+      "webhook": "http://api.telegram.org.invalid/bot1/sendMessage",
+      "message": "",
+      "active": true,
+      "createdAt": "2026-12-03T06:44:53.777Z",
+      "lastBar": 1791676800,
+      "fired": 1,
+      "lastFiredAt": "2026-12-03T06:44:53.825Z"
+    },
+    {
+      "id": "7afcdee3-f479-4c66-9eac-ba8bd676caab",
+      "symbol": "",
+      "watchlist": "Crypto",
+      "tf": "1D",
+      "left": "close",
+      "op": ">",
+      "right": 0,
+      "match": "all",
+      "indicators": {},
+      "trigger": "once",
+      "webhook": "http://example.invalid/hook",
+      "message": "",
+      "active": true,
+      "createdAt": "2026-12-03T06:44:53.778Z",
+      "lastBar": null,
+      "fired": 2,
+      "lastBars": {
+        "BINANCE:BTCUSDT": 1791763200,
+        "BINANCE:ETHUSDT": 1791763200
+      },
+      "lastFiredAt": "2026-12-03T06:44:53.842Z"
+    },
+    {
+      "id": "1e9dc98b-2e58-4e20-861b-523a33771c0b",
+      "symbol": "BINANCE:BTCUSDT",
+      "tf": "1D",
+      "left": "close",
+      "op": ">=",
+      "right": "1",
+      "match": "all",
+      "indicators": {},
+      "trigger": "oncePerBar",
+      "webhook": "http://fail.invalid/x",
+      "message": "",
+      "active": true,
+      "createdAt": "2026-12-03T06:44:53.778Z",
+      "lastBar": 1791763200,
+      "fired": 1,
+      "lastFiredAt": "2026-12-03T06:44:53.830Z"
+    },
+    {
+      "id": "54bb692b-7bf5-4de9-a226-59d8e1145b92",
+      "symbol": "BINANCE:BTCUSDT",
+      "tf": "1D",
+      "left": "close",
+      "op": ">",
+      "right": 1,
+      "match": "all",
+      "indicators": {},
+      "trigger": "once",
+      "webhook": "http://refused.invalid/x",
+      "message": "",
+      "active": false,
+      "createdAt": "2026-12-03T06:44:53.778Z",
+      "lastBar": 1791763200,
+      "fired": 1,
+      "lastFiredAt": "2026-12-03T06:44:53.833Z"
+    },
+    {
+      "id": "7e7ccb0e-d581-490a-a462-7e030ca6c8a4",
+      "symbol": "BINANCE:BTCUSDT",
+      "tf": "1D",
+      "left": "close",
+      "op": ">",
+      "right": 1,
+      "match": "all",
+      "indicators": {},
+      "trigger": "once",
+      "webhook": "http://[",
+      "message": "",
+      "active": false,
+      "createdAt": "2026-12-03T06:44:53.778Z",
+      "lastBar": 1791763200,
+      "fired": 1,
+      "lastFiredAt": "2026-12-03T06:44:53.836Z"
+    },
+    {
+      "id": "cd6069d1-d8af-45a7-9d5d-913b36a62484",
+      "symbol": "BINANCE:ETHUSDT",
+      "watchlist": "Crypto",
+      "tf": "1D",
+      "left": "close",
+      "op": ">",
+      "right": 1,
+      "match": "all",
+      "indicators": {},
+      "trigger": "oncePerBar",
+      "webhook": "",
+      "message": "wl",
+      "active": true,
+      "createdAt": "2026-12-03T06:44:53.779Z",
+      "lastBar": null,
+      "fired": 2,
+      "lastBars": {
+        "BINANCE:BTCUSDT": 1791763200,
+        "BINANCE:ETHUSDT": 1791763200
+      },
+      "lastFiredAt": "2026-12-03T06:44:53.844Z"
+    },
+    {
+      "id": "f236c2a6-a5e2-463a-9216-22dd62a3c3ef",
+      "symbol": "BINANCE:BTCUSDT",
+      "tf": "1D",
+      "left": "close",
+      "op": "<",
+      "right": 1,
+      "match": "all",
+      "indicators": {},
+      "trigger": "once",
+      "webhook": "",
+      "message": "",
+      "active": true,
+      "createdAt": "2026-12-03T06:44:53.779Z",
+      "lastBar": null,
+      "fired": 0
+    },
+    {
+      "id": "93ced9ba-3d83-4ee3-9df1-cb9d39b17c19",
+      "symbol": "BINANCE:BTCUSDT",
+      "tf": "1D",
+      "left": "rsi",
+      "op": ">",
+      "right": 0,
+      "match": "all",
+      "indicators": {
+        "rsi": {
+          "id": "rsi",
+          "params": {
+            "length": 14
+          }
+        }
+      },
+      "trigger": "once",
+      "webhook": "",
+      "message": "",
+      "active": false,
+      "createdAt": "2026-12-03T06:44:53.780Z",
+      "lastBar": 1791763200,
+      "fired": 1,
+      "lastFiredAt": "2026-12-03T06:44:53.839Z"
+    },
+    {
+      "id": "6ecd9f9d-dec2-43ad-800b-c8b7d4abc68f",
+      "symbol": "BINANCE:BTCUSDT",
+      "tf": "1D",
+      "left": "close",
+      "op": ">",
+      "right": {
+        "line": {
+          "t1": 0,
+          "p1": 1,
+          "t2": 1,
+          "p2": 1,
+          "extend": "right"
+        }
+      },
+      "conditions": [
+        {
+          "left": "close",
+          "op": ">",
+          "right": {
+            "line": {
+              "t1": 0,
+              "p1": 1,
+              "t2": 1,
+              "p2": 1,
+              "extend": "right"
+            }
+          }
+        }
+      ],
+      "match": "all",
+      "indicators": {},
+      "trigger": "once",
+      "webhook": "",
+      "message": "",
+      "active": false,
+      "createdAt": "2026-12-03T06:44:53.781Z",
+      "lastBar": 1791763200,
+      "fired": 1,
+      "lastFiredAt": "2026-12-03T06:44:53.839Z"
+    },
+    {
+      "id": "29bebc6b-51b9-4505-96fe-51bb6674f4aa",
+      "symbol": "BTCUSDT",
+      "tf": "1m",
+      "left": "open",
+      "op": "crosses",
+      "right": "close",
+      "conditions": [
+        {
+          "left": "open",
+          "op": "crosses",
+          "right": "close"
+        }
+      ],
+      "match": "all",
+      "indicators": {},
+      "trigger": "once",
+      "webhook": "",
+      "message": "",
+      "active": false,
+      "createdAt": "2026-12-03T06:44:53.782Z",
+      "lastBar": 1791763200,
+      "fired": 1,
+      "lastFiredAt": "2026-12-03T06:44:53.846Z"
+    }
+  ],
+  "log": [
+    {
+      "id": "94397714-c780-4efa-8058-52f8c6fcccc1",
+      "alertId": "29bebc6b-51b9-4505-96fe-51bb6674f4aa",
+      "symbol": "BTCUSDT",
+      "tf": "1m",
+      "text": "Alert: BTCUSDT 1m: open crosses close (price 82748.83)",
+      "price": 82748.83,
+      "barTime": 1791763200,
+      "at": "2026-12-03T06:44:53.846Z"
+    },
+    {
+      "id": "c1641f8d-c248-4b86-b90e-57ad977e366c",
+      "alertId": "cd6069d1-d8af-45a7-9d5d-913b36a62484",
+      "symbol": "BINANCE:ETHUSDT",
+      "tf": "1D",
+      "text": "Alert: BINANCE:ETHUSDT: wl (price 82748.83)",
+      "price": 82748.83,
+      "barTime": 1791763200,
+      "at": "2026-12-03T06:44:53.844Z"
+    },
+    {
+      "id": "9467409a-b223-41f7-9db7-9bb34f2306ff",
+      "alertId": "7afcdee3-f479-4c66-9eac-ba8bd676caab",
+      "symbol": "BINANCE:ETHUSDT",
+      "tf": "1D",
+      "text": "Alert: BINANCE:ETHUSDT 1D: close is above 0 (price 82748.83)",
+      "price": 82748.83,
+      "barTime": 1791763200,
+      "at": "2026-12-03T06:44:53.842Z",
+      "webhook": "sent"
+    },
+    {
+      "id": "42b471be-82ae-4da1-8cca-4094cc91d20f",
+      "alertId": "6ecd9f9d-dec2-43ad-800b-c8b7d4abc68f",
+      "symbol": "BINANCE:BTCUSDT",
+      "tf": "1D",
+      "text": "Alert: BINANCE:BTCUSDT 1D: close is above your drawn line (price 82748.83)",
+      "price": 82748.83,
+      "barTime": 1791763200,
+      "at": "2026-12-03T06:44:53.839Z"
+    },
+    {
+      "id": "f0571c83-a7c4-4dbe-bea3-b2866ecf865f",
+      "alertId": "93ced9ba-3d83-4ee3-9df1-cb9d39b17c19",
+      "symbol": "BINANCE:BTCUSDT",
+      "tf": "1D",
+      "text": "Alert: BINANCE:BTCUSDT 1D: rsi is above 0 (price 82748.83)",
+      "price": 82748.83,
+      "barTime": 1791763200,
+      "at": "2026-12-03T06:44:53.839Z"
+    },
+    {
+      "id": "fad63992-47b1-4670-a8eb-efa6190aef57",
+      "alertId": "cd6069d1-d8af-45a7-9d5d-913b36a62484",
+      "symbol": "BINANCE:BTCUSDT",
+      "tf": "1D",
+      "text": "Alert: BINANCE:BTCUSDT: wl (price 82748.83)",
+      "price": 82748.83,
+      "barTime": 1791763200,
+      "at": "2026-12-03T06:44:53.837Z"
+    },
+    {
+      "id": "402bcd9a-a34e-43f4-bb31-14c6861933e3",
+      "alertId": "7e7ccb0e-d581-490a-a462-7e030ca6c8a4",
+      "symbol": "BINANCE:BTCUSDT",
+      "tf": "1D",
+      "text": "Alert: BINANCE:BTCUSDT 1D: close is above 1 (price 82748.83)",
+      "price": 82748.83,
+      "barTime": 1791763200,
+      "at": "2026-12-03T06:44:53.836Z",
+      "webhook": "failed: Invalid URL"
+    },
+    {
+      "id": "124972d4-f204-4642-bbfc-e2c31d78a239",
+      "alertId": "54bb692b-7bf5-4de9-a226-59d8e1145b92",
+      "symbol": "BINANCE:BTCUSDT",
+      "tf": "1D",
+      "text": "Alert: BINANCE:BTCUSDT 1D: close is above 1 (price 82748.83)",
+      "price": 82748.83,
+      "barTime": 1791763200,
+      "at": "2026-12-03T06:44:53.833Z",
+      "webhook": "failed: fetch failed"
+    },
+    {
+      "id": "52a6b0d0-1301-4558-8e29-dbc1a36d925b",
+      "alertId": "1e9dc98b-2e58-4e20-861b-523a33771c0b",
+      "symbol": "BINANCE:BTCUSDT",
+      "tf": "1D",
+      "text": "Alert: BINANCE:BTCUSDT 1D: close is at or above 1 (price 82748.83)",
+      "price": 82748.83,
+      "barTime": 1791763200,
+      "at": "2026-12-03T06:44:53.830Z",
+      "webhook": "failed: Webhook returned HTTP 500"
+    },
+    {
+      "id": "3553a217-23d4-4082-aea1-e8ff9b3a557e",
+      "alertId": "7afcdee3-f479-4c66-9eac-ba8bd676caab",
+      "symbol": "BINANCE:BTCUSDT",
+      "tf": "1D",
+      "text": "Alert: BINANCE:BTCUSDT 1D: close is above 0 (price 82748.83)",
+      "price": 82748.83,
+      "barTime": 1791763200,
+      "at": "2026-12-03T06:44:53.828Z",
+      "webhook": "sent"
+    },
+    {
+      "id": "8b2e72c5-116d-4452-a984-aba18c816556",
+      "alertId": "9f904688-952c-47dc-a5a6-d0768a0757e6",
+      "symbol": "BINANCE:BTCUSDT",
+      "tf": "1D",
+      "text": "Alert: BINANCE:BTCUSDT 1D: close is above 1 or close is below 1 (price 83773.12)",
+      "price": 83773.12,
+      "barTime": 1791676800,
+      "at": "2026-12-03T06:44:53.825Z",
+      "webhook": "sent"
+    },
+    {
+      "id": "ab3f1614-93e9-459b-91a5-d922f34523aa",
+      "alertId": "0208bb92-b32f-409a-9a01-ebc8bac0a432",
+      "symbol": "BINANCE:BTCUSDT",
+      "tf": "1D",
+      "text": "Alert: BTC above 1 (price 82748.83)",
+      "price": 82748.83,
+      "barTime": 1791763200,
+      "at": "2026-12-03T06:44:53.822Z",
+      "webhook": "sent"
+    },
+    {
+      "id": "d644246f-171b-4a4b-9c66-92c36d330cbc",
+      "alertId": "e2cd2b13-1e5e-4ab7-9056-f8d13b3ae24e",
+      "symbol": "BINANCE:BTCUSDT",
+      "tf": "1D",
+      "text": "Alert: BINANCE:BTCUSDT 1D: close is above 1 (price 82748.83)",
+      "price": 82748.83,
+      "barTime": 1791763200,
+      "at": "2026-12-03T06:44:53.792Z",
+      "webhook": "sent"
+    },
+    {
+      "id": "6243b290-25a7-45cf-8b52-83e75ce014d8",
+      "alertId": "legacy-1",
+      "symbol": "BINANCE:BTCUSDT",
+      "tf": "1D",
+      "text": "Alert: legacy patched (price 82748.83)",
+      "price": 82748.83,
+      "barTime": 1791763200,
+      "at": "2026-12-03T06:44:53.791Z"
+    }
+  ],
+  "files": {
+    "alerts": "[\n  {\n    \"id\": \"legacy-1\",\n    \"symbol\": \"BINANCE:BTCUSDT\",\n    \"tf\": \"1D\",\n    \"left\": \"close\",\n    \"op\": \">\",\n    \"right\": 1,\n    \"indicators\": {},\n    \"trigger\": \"oncePerBar\",\n    \"webhook\": \"\",\n    \"message\": \"legacy patched\",\n    \"active\": true,\n    \"createdAt\": \"2024-01-01T00:00:00.000Z\",\n    \"lastBar\": 1791763200,\n    \"fired\": 1,\n    \"extra\": [\n      1,\n      2\n    ],\n    \"lastFiredAt\": \"2026-12-03T06:44:53.791Z\"\n  },\n  {\n    \"id\": \"ghost-1\",\n    \"symbol\": \"BINANCE:BTCUSDT\",\n    \"tf\": \"1D\",\n    \"left\": \"ghost\",\n    \"op\": \">\",\n    \"right\": 1,\n    \"indicators\": {},\n    \"trigger\": \"once\",\n    \"webhook\": \"\",\n    \"message\": \"\",\n    \"active\": true,\n    \"createdAt\": \"2024-01-01T00:00:00.000Z\",\n    \"lastBar\": null,\n    \"fired\": 0,\n    \"error\": \"Unknown operand \\\"ghost\\\". Define it under indicators or use a price field or number.\"\n  },\n  {\n    \"id\": \"off-1\",\n    \"symbol\": \"BINANCE:ETHUSDT\",\n    \"tf\": \"1D\",\n    \"left\": \"close\",\n    \"op\": \">\",\n    \"right\": 1,\n    \"active\": false,\n    \"fired\": 3,\n    \"lastFiredAt\": \"2024-01-02T00:00:00.000Z\"\n  },\n  {\n    \"id\": \"e2cd2b13-1e5e-4ab7-9056-f8d13b3ae24e\",\n    \"symbol\": \"BINANCE:BTCUSDT\",\n    \"tf\": \"1D\",\n    \"left\": \"close\",\n    \"op\": \">\",\n    \"right\": 1,\n    \"match\": \"all\",\n    \"indicators\": {},\n    \"trigger\": \"once\",\n    \"webhook\": \"http://discord.invalid/api/webhooks/1/x\",\n    \"message\": \"\",\n    \"active\": false,\n    \"createdAt\": \"2026-12-03T06:44:53.775Z\",\n    \"lastBar\": 1791763200,\n    \"fired\": 1,\n    \"lastFiredAt\": \"2026-12-03T06:44:53.792Z\"\n  },\n  {\n    \"id\": \"0208bb92-b32f-409a-9a01-ebc8bac0a432\",\n    \"symbol\": \"BINANCE:BTCUSDT\",\n    \"tf\": \"1D\",\n    \"left\": \"close\",\n    \"op\": \">\",\n    \"right\": 1,\n    \"match\": \"all\",\n    \"indicators\": {},\n    \"trigger\": \"oncePerBar\",\n    \"webhook\": \"http://hooks.slack.com.invalid/services/T/B/X\",\n    \"message\": \"BTC above 1\",\n    \"active\": true,\n    \"createdAt\": \"2026-12-03T06:44:53.777Z\",\n    \"lastBar\": 1791763200,\n    \"fired\": 1,\n    \"lastFiredAt\": \"2026-12-03T06:44:53.822Z\"\n  },\n  {\n    \"id\": \"9f904688-952c-47dc-a5a6-d0768a0757e6\",\n    \"symbol\": \"BINANCE:BTCUSDT\",\n    \"tf\": \"1D\",\n    \"left\": \"close\",\n    \"op\": \">\",\n    \"right\": 1,\n    \"conditions\": [\n      {\n        \"left\": \"close\",\n        \"op\": \">\",\n        \"right\": 1\n      },\n      {\n        \"left\": \"close\",\n        \"op\": \"<\",\n        \"right\": 1\n      }\n    ],\n    \"match\": \"any\",\n    \"indicators\": {},\n    \"trigger\": \"oncePerBarClose\",\n    \"webhook\": \"http://api.telegram.org.invalid/bot1/sendMessage\",\n    \"message\": \"\",\n    \"active\": true,\n    \"createdAt\": \"2026-12-03T06:44:53.777Z\",\n    \"lastBar\": 1791676800,\n    \"fired\": 1,\n    \"lastFiredAt\": \"2026-12-03T06:44:53.825Z\"\n  },\n  {\n    \"id\": \"7afcdee3-f479-4c66-9eac-ba8bd676caab\",\n    \"symbol\": \"\",\n    \"watchlist\": \"Crypto\",\n    \"tf\": \"1D\",\n    \"left\": \"close\",\n    \"op\": \">\",\n    \"right\": 0,\n    \"match\": \"all\",\n    \"indicators\": {},\n    \"trigger\": \"once\",\n    \"webhook\": \"http://example.invalid/hook\",\n    \"message\": \"\",\n    \"active\": true,\n    \"createdAt\": \"2026-12-03T06:44:53.778Z\",\n    \"lastBar\": null,\n    \"fired\": 2,\n    \"lastBars\": {\n      \"BINANCE:BTCUSDT\": 1791763200,\n      \"BINANCE:ETHUSDT\": 1791763200\n    },\n    \"lastFiredAt\": \"2026-12-03T06:44:53.842Z\"\n  },\n  {\n    \"id\": \"1e9dc98b-2e58-4e20-861b-523a33771c0b\",\n    \"symbol\": \"BINANCE:BTCUSDT\",\n    \"tf\": \"1D\",\n    \"left\": \"close\",\n    \"op\": \">=\",\n    \"right\": \"1\",\n    \"match\": \"all\",\n    \"indicators\": {},\n    \"trigger\": \"oncePerBar\",\n    \"webhook\": \"http://fail.invalid/x\",\n    \"message\": \"\",\n    \"active\": true,\n    \"createdAt\": \"2026-12-03T06:44:53.778Z\",\n    \"lastBar\": 1791763200,\n    \"fired\": 1,\n    \"lastFiredAt\": \"2026-12-03T06:44:53.830Z\"\n  },\n  {\n    \"id\": \"54bb692b-7bf5-4de9-a226-59d8e1145b92\",\n    \"symbol\": \"BINANCE:BTCUSDT\",\n    \"tf\": \"1D\",\n    \"left\": \"close\",\n    \"op\": \">\",\n    \"right\": 1,\n    \"match\": \"all\",\n    \"indicators\": {},\n    \"trigger\": \"once\",\n    \"webhook\": \"http://refused.invalid/x\",\n    \"message\": \"\",\n    \"active\": false,\n    \"createdAt\": \"2026-12-03T06:44:53.778Z\",\n    \"lastBar\": 1791763200,\n    \"fired\": 1,\n    \"lastFiredAt\": \"2026-12-03T06:44:53.833Z\"\n  },\n  {\n    \"id\": \"7e7ccb0e-d581-490a-a462-7e030ca6c8a4\",\n    \"symbol\": \"BINANCE:BTCUSDT\",\n    \"tf\": \"1D\",\n    \"left\": \"close\",\n    \"op\": \">\",\n    \"right\": 1,\n    \"match\": \"all\",\n    \"indicators\": {},\n    \"trigger\": \"once\",\n    \"webhook\": \"http://[\",\n    \"message\": \"\",\n    \"active\": false,\n    \"createdAt\": \"2026-12-03T06:44:53.778Z\",\n    \"lastBar\": 1791763200,\n    \"fired\": 1,\n    \"lastFiredAt\": \"2026-12-03T06:44:53.836Z\"\n  },\n  {\n    \"id\": \"cd6069d1-d8af-45a7-9d5d-913b36a62484\",\n    \"symbol\": \"BINANCE:ETHUSDT\",\n    \"watchlist\": \"Crypto\",\n    \"tf\": \"1D\",\n    \"left\": \"close\",\n    \"op\": \">\",\n    \"right\": 1,\n    \"match\": \"all\",\n    \"indicators\": {},\n    \"trigger\": \"oncePerBar\",\n    \"webhook\": \"\",\n    \"message\": \"wl\",\n    \"active\": true,\n    \"createdAt\": \"2026-12-03T06:44:53.779Z\",\n    \"lastBar\": null,\n    \"fired\": 2,\n    \"lastBars\": {\n      \"BINANCE:BTCUSDT\": 1791763200,\n      \"BINANCE:ETHUSDT\": 1791763200\n    },\n    \"lastFiredAt\": \"2026-12-03T06:44:53.844Z\"\n  },\n  {\n    \"id\": \"f236c2a6-a5e2-463a-9216-22dd62a3c3ef\",\n    \"symbol\": \"BINANCE:BTCUSDT\",\n    \"tf\": \"1D\",\n    \"left\": \"close\",\n    \"op\": \"<\",\n    \"right\": 1,\n    \"match\": \"all\",\n    \"indicators\": {},\n    \"trigger\": \"once\",\n    \"webhook\": \"\",\n    \"message\": \"\",\n    \"active\": true,\n    \"createdAt\": \"2026-12-03T06:44:53.779Z\",\n    \"lastBar\": null,\n    \"fired\": 0\n  },\n  {\n    \"id\": \"93ced9ba-3d83-4ee3-9df1-cb9d39b17c19\",\n    \"symbol\": \"BINANCE:BTCUSDT\",\n    \"tf\": \"1D\",\n    \"left\": \"rsi\",\n    \"op\": \">\",\n    \"right\": 0,\n    \"match\": \"all\",\n    \"indicators\": {\n      \"rsi\": {\n        \"id\": \"rsi\",\n        \"params\": {\n          \"length\": 14\n        }\n      }\n    },\n    \"trigger\": \"once\",\n    \"webhook\": \"\",\n    \"message\": \"\",\n    \"active\": false,\n    \"createdAt\": \"2026-12-03T06:44:53.780Z\",\n    \"lastBar\": 1791763200,\n    \"fired\": 1,\n    \"lastFiredAt\": \"2026-12-03T06:44:53.839Z\"\n  },\n  {\n    \"id\": \"6ecd9f9d-dec2-43ad-800b-c8b7d4abc68f\",\n    \"symbol\": \"BINANCE:BTCUSDT\",\n    \"tf\": \"1D\",\n    \"left\": \"close\",\n    \"op\": \">\",\n    \"right\": {\n      \"line\": {\n        \"t1\": 0,\n        \"p1\": 1,\n        \"t2\": 1,\n        \"p2\": 1,\n        \"extend\": \"right\"\n      }\n    },\n    \"conditions\": [\n      {\n        \"left\": \"close\",\n        \"op\": \">\",\n        \"right\": {\n          \"line\": {\n            \"t1\": 0,\n            \"p1\": 1,\n            \"t2\": 1,\n            \"p2\": 1,\n            \"extend\": \"right\"\n          }\n        }\n      }\n    ],\n    \"match\": \"all\",\n    \"indicators\": {},\n    \"trigger\": \"once\",\n    \"webhook\": \"\",\n    \"message\": \"\",\n    \"active\": false,\n    \"createdAt\": \"2026-12-03T06:44:53.781Z\",\n    \"lastBar\": 1791763200,\n    \"fired\": 1,\n    \"lastFiredAt\": \"2026-12-03T06:44:53.839Z\"\n  },\n  {\n    \"id\": \"29bebc6b-51b9-4505-96fe-51bb6674f4aa\",\n    \"symbol\": \"BTCUSDT\",\n    \"tf\": \"1m\",\n    \"left\": \"open\",\n    \"op\": \"crosses\",\n    \"right\": \"close\",\n    \"conditions\": [\n      {\n        \"left\": \"open\",\n        \"op\": \"crosses\",\n        \"right\": \"close\"\n      }\n    ],\n    \"match\": \"all\",\n    \"indicators\": {},\n    \"trigger\": \"once\",\n    \"webhook\": \"\",\n    \"message\": \"\",\n    \"active\": false,\n    \"createdAt\": \"2026-12-03T06:44:53.782Z\",\n    \"lastBar\": 1791763200,\n    \"fired\": 1,\n    \"lastFiredAt\": \"2026-12-03T06:44:53.846Z\"\n  }\n]",
+    "alert-log": "[\n  {\n    \"id\": \"94397714-c780-4efa-8058-52f8c6fcccc1\",\n    \"alertId\": \"29bebc6b-51b9-4505-96fe-51bb6674f4aa\",\n    \"symbol\": \"BTCUSDT\",\n    \"tf\": \"1m\",\n    \"text\": \"Alert: BTCUSDT 1m: open crosses close (price 82748.83)\",\n    \"price\": 82748.83,\n    \"barTime\": 1791763200,\n    \"at\": \"2026-12-03T06:44:53.846Z\"\n  },\n  {\n    \"id\": \"c1641f8d-c248-4b86-b90e-57ad977e366c\",\n    \"alertId\": \"cd6069d1-d8af-45a7-9d5d-913b36a62484\",\n    \"symbol\": \"BINANCE:ETHUSDT\",\n    \"tf\": \"1D\",\n    \"text\": \"Alert: BINANCE:ETHUSDT: wl (price 82748.83)\",\n    \"price\": 82748.83,\n    \"barTime\": 1791763200,\n    \"at\": \"2026-12-03T06:44:53.844Z\"\n  },\n  {\n    \"id\": \"9467409a-b223-41f7-9db7-9bb34f2306ff\",\n    \"alertId\": \"7afcdee3-f479-4c66-9eac-ba8bd676caab\",\n    \"symbol\": \"BINANCE:ETHUSDT\",\n    \"tf\": \"1D\",\n    \"text\": \"Alert: BINANCE:ETHUSDT 1D: close is above 0 (price 82748.83)\",\n    \"price\": 82748.83,\n    \"barTime\": 1791763200,\n    \"at\": \"2026-12-03T06:44:53.842Z\",\n    \"webhook\": \"sent\"\n  },\n  {\n    \"id\": \"42b471be-82ae-4da1-8cca-4094cc91d20f\",\n    \"alertId\": \"6ecd9f9d-dec2-43ad-800b-c8b7d4abc68f\",\n    \"symbol\": \"BINANCE:BTCUSDT\",\n    \"tf\": \"1D\",\n    \"text\": \"Alert: BINANCE:BTCUSDT 1D: close is above your drawn line (price 82748.83)\",\n    \"price\": 82748.83,\n    \"barTime\": 1791763200,\n    \"at\": \"2026-12-03T06:44:53.839Z\"\n  },\n  {\n    \"id\": \"f0571c83-a7c4-4dbe-bea3-b2866ecf865f\",\n    \"alertId\": \"93ced9ba-3d83-4ee3-9df1-cb9d39b17c19\",\n    \"symbol\": \"BINANCE:BTCUSDT\",\n    \"tf\": \"1D\",\n    \"text\": \"Alert: BINANCE:BTCUSDT 1D: rsi is above 0 (price 82748.83)\",\n    \"price\": 82748.83,\n    \"barTime\": 1791763200,\n    \"at\": \"2026-12-03T06:44:53.839Z\"\n  },\n  {\n    \"id\": \"fad63992-47b1-4670-a8eb-efa6190aef57\",\n    \"alertId\": \"cd6069d1-d8af-45a7-9d5d-913b36a62484\",\n    \"symbol\": \"BINANCE:BTCUSDT\",\n    \"tf\": \"1D\",\n    \"text\": \"Alert: BINANCE:BTCUSDT: wl (price 82748.83)\",\n    \"price\": 82748.83,\n    \"barTime\": 1791763200,\n    \"at\": \"2026-12-03T06:44:53.837Z\"\n  },\n  {\n    \"id\": \"402bcd9a-a34e-43f4-bb31-14c6861933e3\",\n    \"alertId\": \"7e7ccb0e-d581-490a-a462-7e030ca6c8a4\",\n    \"symbol\": \"BINANCE:BTCUSDT\",\n    \"tf\": \"1D\",\n    \"text\": \"Alert: BINANCE:BTCUSDT 1D: close is above 1 (price 82748.83)\",\n    \"price\": 82748.83,\n    \"barTime\": 1791763200,\n    \"at\": \"2026-12-03T06:44:53.836Z\",\n    \"webhook\": \"failed: Invalid URL\"\n  },\n  {\n    \"id\": \"124972d4-f204-4642-bbfc-e2c31d78a239\",\n    \"alertId\": \"54bb692b-7bf5-4de9-a226-59d8e1145b92\",\n    \"symbol\": \"BINANCE:BTCUSDT\",\n    \"tf\": \"1D\",\n    \"text\": \"Alert: BINANCE:BTCUSDT 1D: close is above 1 (price 82748.83)\",\n    \"price\": 82748.83,\n    \"barTime\": 1791763200,\n    \"at\": \"2026-12-03T06:44:53.833Z\",\n    \"webhook\": \"failed: fetch failed\"\n  },\n  {\n    \"id\": \"52a6b0d0-1301-4558-8e29-dbc1a36d925b\",\n    \"alertId\": \"1e9dc98b-2e58-4e20-861b-523a33771c0b\",\n    \"symbol\": \"BINANCE:BTCUSDT\",\n    \"tf\": \"1D\",\n    \"text\": \"Alert: BINANCE:BTCUSDT 1D: close is at or above 1 (price 82748.83)\",\n    \"price\": 82748.83,\n    \"barTime\": 1791763200,\n    \"at\": \"2026-12-03T06:44:53.830Z\",\n    \"webhook\": \"failed: Webhook returned HTTP 500\"\n  },\n  {\n    \"id\": \"3553a217-23d4-4082-aea1-e8ff9b3a557e\",\n    \"alertId\": \"7afcdee3-f479-4c66-9eac-ba8bd676caab\",\n    \"symbol\": \"BINANCE:BTCUSDT\",\n    \"tf\": \"1D\",\n    \"text\": \"Alert: BINANCE:BTCUSDT 1D: close is above 0 (price 82748.83)\",\n    \"price\": 82748.83,\n    \"barTime\": 1791763200,\n    \"at\": \"2026-12-03T06:44:53.828Z\",\n    \"webhook\": \"sent\"\n  },\n  {\n    \"id\": \"8b2e72c5-116d-4452-a984-aba18c816556\",\n    \"alertId\": \"9f904688-952c-47dc-a5a6-d0768a0757e6\",\n    \"symbol\": \"BINANCE:BTCUSDT\",\n    \"tf\": \"1D\",\n    \"text\": \"Alert: BINANCE:BTCUSDT 1D: close is above 1 or close is below 1 (price 83773.12)\",\n    \"price\": 83773.12,\n    \"barTime\": 1791676800,\n    \"at\": \"2026-12-03T06:44:53.825Z\",\n    \"webhook\": \"sent\"\n  },\n  {\n    \"id\": \"ab3f1614-93e9-459b-91a5-d922f34523aa\",\n    \"alertId\": \"0208bb92-b32f-409a-9a01-ebc8bac0a432\",\n    \"symbol\": \"BINANCE:BTCUSDT\",\n    \"tf\": \"1D\",\n    \"text\": \"Alert: BTC above 1 (price 82748.83)\",\n    \"price\": 82748.83,\n    \"barTime\": 1791763200,\n    \"at\": \"2026-12-03T06:44:53.822Z\",\n    \"webhook\": \"sent\"\n  },\n  {\n    \"id\": \"d644246f-171b-4a4b-9c66-92c36d330cbc\",\n    \"alertId\": \"e2cd2b13-1e5e-4ab7-9056-f8d13b3ae24e\",\n    \"symbol\": \"BINANCE:BTCUSDT\",\n    \"tf\": \"1D\",\n    \"text\": \"Alert: BINANCE:BTCUSDT 1D: close is above 1 (price 82748.83)\",\n    \"price\": 82748.83,\n    \"barTime\": 1791763200,\n    \"at\": \"2026-12-03T06:44:53.792Z\",\n    \"webhook\": \"sent\"\n  },\n  {\n    \"id\": \"6243b290-25a7-45cf-8b52-83e75ce014d8\",\n    \"alertId\": \"legacy-1\",\n    \"symbol\": \"BINANCE:BTCUSDT\",\n    \"tf\": \"1D\",\n    \"text\": \"Alert: legacy patched (price 82748.83)\",\n    \"price\": 82748.83,\n    \"barTime\": 1791763200,\n    \"at\": \"2026-12-03T06:44:53.791Z\"\n  }\n]"
+  }
+}

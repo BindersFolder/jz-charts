@@ -1,0 +1,102 @@
+{
+  "about": "market-info vectors. tests/gen/market-info-vectors.mjs runs the ORIGINAL reference/lib/market-info.js on each case with fetch stubbed and the clock pinned to `now` (in the zone TZ names; one node.<zone>.json per zone), and prints what each returned and requested; tests/market_info_vectors.rs serves the same payloads from a local fake and requires the same. serve: \"host/path?query\" (tried first) or \"host/path\" -> { file | inline | json | text, status=200 }; anything else answers 451 \"blocked\". keepCache: same clock as the case before and its cache kept (the answer must come from the cache, with no request). dates: Date.parse checks.",
+  "dates": [
+    "Thu, 03 Dec 2026 06:00:00 +0000", "Wed, 02 Dec 2026 22:46:05 GMT", "Wed, 2 Dec 2026 22:46:05 EST", "Tue, 07 Jul 2026 10:00:00 -0400",
+    "Tue, 07 Jul 2026 10:00:00 PDT", "Thu, 03 Dec 2026 06:00 +05:30", "03 Dec 2026 06:00:00 UTC", "Dec 2, 2026", "Jul 4, 2026", "Jul 4, 2026 9:30 AM",
+    "Jul 4, 2026 12:30 PM", "Dec 2, 2026 12:00 AM", "December 25, 2026 23:59:59", "Dec 2", "12/02/2026", "2026/12/02", "2026-12-02",
+    "2026-12-02T10:00:00", "2026-12-02T10:00:00Z", "2026-12-02T10:00:00.5+01:00", "2026-12-02T10:00:00.123456Z", "2026-12-02 10:00",
+    "2026-12-02T24:00:00Z", "2026-13-02", "2026-02-30", "Feb 30, 2026", "+002026-12-02T00:00:00Z", "-000001-01-01T00:00:00Z", "2026",
+    "2026-07", "Sun, 08 Mar 2026 02:30:00", "Sun, 01 Nov 2026 01:30:00", "Mon, 14 Dec 26 08:00:00 GMT", "Mon, 14 Dec 99 08:00:00 GMT",
+    "Thu Dec 03 2026 06:00:00 GMT+0000 (Coordinated Universal Time)", "Thu Dec 03 2026 01:00:00 GMT-0500 (Eastern Standard Time)",
+    "Dec 3 2026 1:2:3", "3 Dec 2026", "garbage", "", "undefined", "null", "1700000000000", "12", "Dec 32, 2026", "25:00 Dec 2 2026",
+    "Thursday, December 3, 2026 6:00:00 AM", "2026-12-02T10:00", "2026-12-02T10:00:00+0530", "2026-12-02Tfoo", "Dec 2, 2026 13:00 PM",
+    "2026-1-4", "2026-1-4 9:30", "2026/1/4", "Jan 4 2026 9:30 PM", "Sun, 08 Mar 2026 02:30:00 GMT", "Sun, 08 Mar 2026 02:30", "Nov 1, 2026 1:30 AM",
+    "Nov 1, 2026 1:59:59 AM", "Nov 1, 2026 2:00 AM", "Mar 8, 2026 3:00 AM", "Mar 8, 2026 1:59 AM", "2026-03-08T02:30:00", "2026-11-01T01:30:00",
+    "1880-06-01T00:00:00", "Jun 1, 1942", "Aug 14, 1945 7:00 PM", "Jul 1, 2100 12:00", "+010000-07-01T00:00:00", "-010000-07-01T00:00:00",
+    "+275760-09-12T12:00:00", "-271821-04-20T12:00:00"
+  ],
+  "inline": {
+    "earnings-edge": { "data": { "rows": [
+      { "symbol": "AAA", "name": "A Co", "time": "time-after-hours", "marketCap": "$1,234.5", "epsForecast": "$0.10", "fiscalQuarterEnding": "Dec/2026", "lastYearEPS": "($0.05)" },
+      { "symbol": "BBB", "time": "time-not-supplied", "marketCap": "N/A", "epsForecast": "", "lastYearEPS": null },
+      { "symbol": "CCC", "time": null, "marketCap": 12345, "epsForecast": 0, "fiscalQuarterEnding": "x" },
+      { "symbol": "DDD", "marketCap": "1.5e3%", "name": null },
+      { "symbol": "EEE", "marketCap": " -7 ", "time": "time-pre-market" },
+      { "symbol": "FFF", "marketCap": "Infinity" },
+      { "marketCap": ".5" }
+    ] } },
+    "dividends-edge": { "data": { "calendar": { "rows": [
+      { "companyName": "X Corp", "symbol": "XC", "dividend_Ex_Date": "12/03/2026", "payment_Date": "12/17/2026", "record_Date": null, "dividend_Rate": 0.24, "indicated_Annual_Dividend": 0.96 },
+      { "symbol": "YY" },
+      { "symbol": 7, "dividend_Rate": "0.1" }
+    ] } } },
+    "news-spy-etf": { "data": { "rows": [
+      { "title": "Absolute", "url": "https://example.com/a", "publisher": "P", "created": "Dec 2, 2026", "ago": "1 hour ago", "description": "d" },
+      { "title": "Relative", "url": "/articles/x", "created": "2026-12-01T10:00:00", "description": "" },
+      { "title": "No url", "created": "Jul 4, 2026 9:30 AM" },
+      { "url": null, "created": "garbage" },
+      { "title": "Zoned", "url": "ftp://x", "created": "Thu, 03 Dec 2026 06:00:00 EST", "publisher": null }
+    ] } },
+    "rss-edge": "<?xml version=\"1.0\"?><rss><channel><title>Feed</title>\n<item><title><![CDATA[Bitcoin &amp; friends: <b>BTC</b> rallies]]></title><link>https://ex.com/1</link><pubDate>Wed, 02 Dec 2026 22:46:05 GMT</pubDate><description><![CDATA[<p>Big &quot;news&quot; for &#039;btc&#39; &amp;amp; more</p>]]></description></item>\n<item><title>No date here</title><link>https://ex.com/2</link><description>plain &lt;i&gt;text&lt;/i&gt;</description></item>\n<item><title></title><link>https://ex.com/3</link></item>\n<item class=\"x\"><title>Attributed item is skipped</title></item>\n<item><title type=\"html\">Typed title about ethereum</title><link rel=\"x\">https://ex.com/4</link><pubDate>2026-12-02T10:00:00Z</pubDate><description>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident.</description></item>\n<item><title>Same time A</title><pubDate>Dec 1, 2026</pubDate></item>\n<item><title>Same time B</title><pubDate>Dec 1, 2026</pubDate></item>\n<item><title>Bitcoiners say hi</title><pubDate>garbage</pubDate></item>\n</channel></rss>",
+    "rss-edge-2": "<rss><item><title>Decrypt: XBT is old BTC</title><pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate><description>  spaced   </description></item><item><title>newcoin listed</title><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate></item></rss>",
+    "fin-edge": { "data": {
+      "incomeStatementTable": { "headers": { "value1": "Period Ending:", "value3": "Q2", "value2": "Q1", "10": "ten" }, "rows": [ { "value1": "Revenue", "value2": "1,000", "value3": null, "10": 5 }, { "value2": "2" } ] },
+      "balanceSheetTable": { "headers": null, "rows": [] },
+      "cashFlowTable": { "headers": { "value1": "a" }, "rows": [] },
+      "financialRatiosTable": null
+    } },
+    "summary-edge": { "data": { "summaryData": { "B": { "label": "b", "value": "N/A" }, "A": { "label": "a", "value": "1" }, "7": { "label": "seven", "value": 7 }, "Z": { "label": "z", "value": "" }, "Q": { "value": "no label" } } } },
+    "ed-edge": { "data": { "reportText": "  Earnings \n  on   Jan 1 " } },
+    "fin-rows-object": { "data": { "incomeStatementTable": { "headers": { "value1": "x" }, "rows": { "a": 1 } } } },
+    "cg-btc": [ { "id": "bitcoin", "symbol": "btc", "name": "Bitcoin", "market_cap_rank": 1, "market_cap": 2100000000000, "fully_diluted_valuation": 2.1e12, "total_volume": 45000000000, "current_price": 105234.5678, "price_change_percentage_24h": 0.25, "circulating_supply": 19876543.21, "total_supply": 21000000, "max_supply": 21000000, "ath": 126080, "ath_date": "2025-10-06T18:57:42.558Z", "ath_change_percentage": -16.66, "atl": 67.81, "atl_date": "2013-07-06T00:00:00.000Z" } ],
+    "cg-pepe": [ { "symbol": "pepe", "name": "Pepe", "market_cap_rank": 30, "market_cap": 5123456789.5, "fully_diluted_valuation": null, "total_volume": 999999.5, "current_price": 0.000012345678, "price_change_percentage_24h": -0.05, "circulating_supply": 420689899653542.6, "total_supply": 420690000000000, "max_supply": 420690000000000, "ath": 0.00002803, "ath_date": "2024-12-09T07:16:03.000Z", "ath_change_percentage": -55.5, "atl": 5.5142e-8, "atl_date": null } ],
+    "cg-doge": [ { "symbol": "doge", "name": "Doge Small", "market_cap": "100" }, { "symbol": "doge", "name": "", "market_cap": 999, "market_cap_rank": 0, "max_supply": 0, "ath": "1.5", "current_price": 1234567.5, "total_supply": 0.5, "circulating_supply": -0.4, "total_volume": 12.5, "fully_diluted_valuation": 999999999999.995, "ath_change_percentage": 1.25, "price_change_percentage_24h": 1.005 }, { "symbol": "doge" } ],
+    "cg-pct-string": [ { "symbol": "pct", "name": "Pct", "market_cap": 1, "price_change_percentage_24h": "5" } ]
+  },
+  "cases": [
+    { "name": "earnings: live sample, 3 days", "now": "2026-12-03T15:00:00Z", "fn": "earnings", "days": 3, "serve": { "api.nasdaq.com/api/calendar/earnings": { "file": "nasdaq-earnings.json" } } },
+    { "name": "earnings: again within the cache lifetime", "now": "2026-12-03T15:00:00Z", "keepCache": true, "fn": "earnings", "days": 2, "serve": {} },
+    { "name": "earnings: edge rows, failing days", "now": "2026-12-04T15:00:00Z", "fn": "earnings", "days": 4.5, "serve": {
+      "api.nasdaq.com/api/calendar/earnings": { "inline": "earnings-edge" },
+      "api.nasdaq.com/api/calendar/earnings?date=2026-12-07": { "json": { "data": { "rows": { "a": 1 } } } },
+      "api.nasdaq.com/api/calendar/earnings?date=2026-12-08": { "status": 500, "text": "oops" },
+      "api.nasdaq.com/api/calendar/earnings?date=2026-12-09": { "json": { "data": { "rows": [ null ] } } } } },
+    { "name": "earnings: more than ten days, Saturday start", "now": "2026-12-05T23:59:59Z", "fn": "earnings", "days": 40, "serve": { "api.nasdaq.com/api/calendar/earnings": { "json": { "data": { "rows": [] } } }, "api.nasdaq.com/api/calendar/earnings?date=2026-12-18": { "json": { "data": null } } } },
+    { "name": "earnings: less than one day", "now": "2026-12-08T01:00:00Z", "fn": "earnings", "days": -3, "serve": { "api.nasdaq.com/api/calendar/earnings": { "file": "nasdaq-earnings.json" } } },
+    { "name": "dividends: live sample", "now": "2026-12-09T15:00:00Z", "fn": "dividends", "days": 2, "serve": { "api.nasdaq.com/api/calendar/dividends": { "file": "nasdaq-dividends.json" } } },
+    { "name": "dividends: edge rows", "now": "2026-12-10T15:00:00Z", "fn": "dividends", "days": 2, "serve": { "api.nasdaq.com/api/calendar/dividends": { "inline": "dividends-edge" }, "api.nasdaq.com/api/calendar/dividends?date=2026-12-11": { "text": "not json" } } },
+
+    { "name": "news: AAPL live sample", "now": "2026-12-11T15:00:00Z", "fn": "news", "symbol": "US:AAPL", "serve": { "api.nasdaq.com/api/news/topic/articlebysymbol?q=aapl%7Cstocks&offset=0&limit=30&fallback=true": { "file": "nasdaq-news-aapl.json" } } },
+    { "name": "news: SPY found under etf", "now": "2026-12-12T15:00:00Z", "fn": "news", "symbol": "US:SPY", "serve": {
+      "api.nasdaq.com/api/news/topic/articlebysymbol?q=spy%7Cstocks&offset=0&limit=30&fallback=true": { "json": { "data": { "rows": [] } } },
+      "api.nasdaq.com/api/news/topic/articlebysymbol?q=spy%7Cetf&offset=0&limit=30&fallback=true": { "inline": "news-spy-etf" } } },
+    { "name": "news: nothing anywhere", "now": "2026-12-13T15:00:00Z", "fn": "news", "symbol": "US:ZZZZ", "serve": {} },
+    { "name": "news: rows is a string", "now": "2026-12-14T15:00:00Z", "fn": "news", "symbol": "US:QQQ", "serve": { "api.nasdaq.com/api/news/topic/articlebysymbol?q=qqq%7Cstocks&offset=0&limit=30&fallback=true": { "json": { "data": { "rows": "abc" } } } } },
+    { "name": "news: SOL from the live feeds", "now": "2026-12-15T15:00:00Z", "fn": "news", "symbol": "BINANCE:SOLUSDT", "serve": { "cointelegraph.com/rss": { "file": "cointelegraph-rss.xml", "contentType": "application/rss+xml" }, "decrypt.co/feed": { "file": "decrypt-feed.xml", "contentType": "application/rss+xml" } } },
+    { "name": "news: BTC from hand-made feeds", "now": "2026-12-16T15:00:00Z", "fn": "news", "symbol": "KRAKEN:XBTUSD", "serve": { "cointelegraph.com/rss": { "inline": "rss-edge" }, "decrypt.co/feed": { "inline": "rss-edge-2" } } },
+    { "name": "news: an unknown coin, one feed down", "now": "2026-12-17T15:00:00Z", "fn": "news", "symbol": "BINANCE:NEWCOINUSDT", "serve": { "cointelegraph.com/rss": { "status": 500, "inline": "rss-edge" }, "decrypt.co/feed": { "inline": "rss-edge-2" } } },
+    { "name": "news: forex", "now": "2026-12-18T15:00:00Z", "fn": "news", "symbol": "FX:EURUSD", "serve": {} },
+
+    { "name": "financials: AAPL annual live sample", "now": "2026-12-19T15:00:00Z", "fn": "financials", "symbol": "US:AAPL", "serve": {
+      "api.nasdaq.com/api/company/AAPL/financials": { "file": "nasdaq-financials-aapl.json" },
+      "api.nasdaq.com/api/quote/AAPL/summary": { "file": "nasdaq-summary-aapl.json" },
+      "api.nasdaq.com/api/analyst/AAPL/earnings-date": { "file": "nasdaq-earnings-date-aapl.json" } } },
+    { "name": "financials: AAPL again within the cache lifetime, other frequency", "now": "2026-12-19T15:00:00Z", "keepCache": true, "fn": "financials", "symbol": "US:AAPL", "frequency": "weekly", "serve": {} },
+    { "name": "financials: AAPL quarterly", "now": "2026-12-20T15:00:00Z", "fn": "financials", "symbol": "US:AAPL", "frequency": "quarterly", "serve": {
+      "api.nasdaq.com/api/company/AAPL/financials": { "file": "nasdaq-financials-aapl.json" } } },
+    { "name": "financials: edge tables", "now": "2026-12-21T15:00:00Z", "fn": "financials", "symbol": "US:EDGE", "frequency": "", "serve": {
+      "api.nasdaq.com/api/company/EDGE/financials": { "inline": "fin-edge" },
+      "api.nasdaq.com/api/quote/EDGE/summary": { "inline": "summary-edge" },
+      "api.nasdaq.com/api/analyst/EDGE/earnings-date": { "inline": "ed-edge" } } },
+    { "name": "financials: an ETF has none", "now": "2026-12-22T15:00:00Z", "fn": "financials", "symbol": "US:SPY", "serve": {} },
+    { "name": "financials: rows is an object", "now": "2026-12-23T15:00:00Z", "fn": "financials", "symbol": "US:ROWS", "serve": { "api.nasdaq.com/api/company/ROWS/financials": { "inline": "fin-rows-object" } } },
+    { "name": "financials: SOL live sample", "now": "2026-12-24T15:00:00Z", "fn": "financials", "symbol": "BINANCE:SOLUSDT", "serve": { "api.coingecko.com/api/v3/coins/markets": { "file": "coingecko-sol.json" } } },
+    { "name": "financials: BTC big numbers", "now": "2026-12-25T15:00:00Z", "fn": "financials", "symbol": "BINANCE:BTCUSDT", "frequency": "quarterly", "serve": { "api.coingecko.com/api/v3/coins/markets": { "inline": "cg-btc" } } },
+    { "name": "financials: PEPE tiny numbers", "now": "2026-12-26T15:00:00Z", "fn": "financials", "symbol": "BINANCE:PEPEUSDT", "serve": { "api.coingecko.com/api/v3/coins/markets": { "inline": "cg-pepe" } } },
+    { "name": "financials: DOGE odd values", "now": "2026-12-27T15:00:00Z", "fn": "financials", "symbol": "BINANCE:DOGEUSDT", "serve": { "api.coingecko.com/api/v3/coins/markets": { "inline": "cg-doge" } } },
+    { "name": "financials: percent as text", "now": "2026-12-28T15:00:00Z", "fn": "financials", "symbol": "BINANCE:PCTUSDT", "serve": { "api.coingecko.com/api/v3/coins/markets": { "inline": "cg-pct-string" } } },
+    { "name": "financials: coin unknown to CoinGecko", "now": "2026-12-29T15:00:00Z", "fn": "financials", "symbol": "BINANCE:ZZZUSDT", "serve": { "api.coingecko.com/api/v3/coins/markets": { "json": [] } } },
+    { "name": "financials: CoinGecko down", "now": "2026-12-30T15:00:00Z", "fn": "financials", "symbol": "BINANCE:XYZUSDT", "serve": { "api.coingecko.com/api/v3/coins/markets": { "status": 500, "text": "down" } } },
+    { "name": "financials: forex", "now": "2026-12-31T15:00:00Z", "fn": "financials", "symbol": "FX:EURUSD", "serve": {} }
+  ]
+}

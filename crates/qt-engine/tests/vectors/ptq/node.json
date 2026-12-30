@@ -1,0 +1,1636 @@
+[
+ {
+  "name": "status: healthy, lease from PTQ_HOME",
+  "result": "{\"url\":\"PTQ_URL\",\"site\":\"https://www.part-timequant.com/?utm_source=quant-terminal&utm_medium=app&utm_campaign=ptq-connector\",\"licensed\":true,\"leaseExpires\":1893456000000,\"connected\":true,\"version\":\"9.9.9\",\"engine\":\"real\"}",
+  "requests": [
+   {
+    "method": "GET",
+    "target": "/api/health",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   }
+  ]
+ },
+ {
+  "name": "status: no licence anywhere",
+  "result": "{\"url\":\"PTQ_URL\",\"site\":\"https://www.part-timequant.com/?utm_source=quant-terminal&utm_medium=app&utm_campaign=ptq-connector\",\"licensed\":false,\"leaseExpires\":null,\"connected\":true,\"version\":\"9.9.9\",\"engine\":\"real\"}",
+  "requests": [
+   {
+    "method": "GET",
+    "target": "/api/health",
+    "authorization": null,
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   }
+  ]
+ },
+ {
+  "name": "status: malformed licence falls through to ~/.ptq",
+  "result": "{\"url\":\"PTQ_URL\",\"site\":\"https://www.part-timequant.com/?utm_source=quant-terminal&utm_medium=app&utm_campaign=ptq-connector\",\"licensed\":true,\"leaseExpires\":1893456000000,\"connected\":true,\"version\":\"9.9.9\",\"engine\":\"real\"}",
+  "requests": [
+   {
+    "method": "GET",
+    "target": "/api/health",
+    "authorization": "Bearer from-dot-ptq",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   }
+  ]
+ },
+ {
+  "name": "status: null licence falls through to ~/.trading-os",
+  "result": "{\"url\":\"PTQ_URL\",\"site\":\"https://www.part-timequant.com/?utm_source=quant-terminal&utm_medium=app&utm_campaign=ptq-connector\",\"licensed\":true,\"leaseExpires\":null,\"connected\":true,\"version\":\"9.9.9\",\"engine\":\"real\"}",
+  "requests": [
+   {
+    "method": "GET",
+    "target": "/api/health",
+    "authorization": "Bearer from-trading-os",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   }
+  ]
+ },
+ {
+  "name": "status: an array licence stops the search",
+  "result": "{\"url\":\"PTQ_URL\",\"site\":\"https://www.part-timequant.com/?utm_source=quant-terminal&utm_medium=app&utm_campaign=ptq-connector\",\"licensed\":false,\"leaseExpires\":null,\"connected\":true,\"version\":\"9.9.9\",\"engine\":\"real\"}",
+  "requests": [
+   {
+    "method": "GET",
+    "target": "/api/health",
+    "authorization": null,
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   }
+  ]
+ },
+ {
+  "name": "status: empty lease, string exp",
+  "result": "{\"url\":\"PTQ_URL\",\"site\":\"https://www.part-timequant.com/?utm_source=quant-terminal&utm_medium=app&utm_campaign=ptq-connector\",\"licensed\":false,\"leaseExpires\":123,\"connected\":true,\"version\":\"9.9.9\",\"engine\":\"real\"}",
+  "requests": [
+   {
+    "method": "GET",
+    "target": "/api/health",
+    "authorization": null,
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   }
+  ]
+ },
+ {
+  "name": "status: numeric lease, zero exp",
+  "result": "{\"url\":\"PTQ_URL\",\"site\":\"https://www.part-timequant.com/?utm_source=quant-terminal&utm_medium=app&utm_campaign=ptq-connector\",\"licensed\":false,\"leaseExpires\":null,\"connected\":true,\"version\":\"9.9.9\",\"engine\":\"real\"}",
+  "requests": [
+   {
+    "method": "GET",
+    "target": "/api/health",
+    "authorization": null,
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   }
+  ]
+ },
+ {
+  "name": "status: licence with a BOM doesn't parse",
+  "result": "{\"url\":\"PTQ_URL\",\"site\":\"https://www.part-timequant.com/?utm_source=quant-terminal&utm_medium=app&utm_campaign=ptq-connector\",\"licensed\":false,\"leaseExpires\":null,\"connected\":true,\"version\":\"9.9.9\",\"engine\":\"real\"}",
+  "requests": [
+   {
+    "method": "GET",
+    "target": "/api/health",
+    "authorization": null,
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   }
+  ]
+ },
+ {
+  "name": "status: lease with surrounding white space",
+  "result": "{\"url\":\"PTQ_URL\",\"site\":\"https://www.part-timequant.com/?utm_source=quant-terminal&utm_medium=app&utm_campaign=ptq-connector\",\"licensed\":true,\"leaseExpires\":null,\"connected\":true,\"version\":\"9.9.9\",\"engine\":\"real\"}",
+  "requests": [
+   {
+    "method": "GET",
+    "target": "/api/health",
+    "authorization": "Bearer  tok",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   }
+  ]
+ },
+ {
+  "name": "status: lease with a Latin-1 character",
+  "result": "{\"url\":\"PTQ_URL\",\"site\":\"https://www.part-timequant.com/?utm_source=quant-terminal&utm_medium=app&utm_campaign=ptq-connector\",\"licensed\":true,\"leaseExpires\":null,\"connected\":true,\"version\":\"9.9.9\",\"engine\":\"real\"}",
+  "requests": [
+   {
+    "method": "GET",
+    "target": "/api/health",
+    "authorization": "Bearer té",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   }
+  ]
+ },
+ {
+  "name": "status: lease fetch can't send",
+  "result": "{\"url\":\"PTQ_URL\",\"site\":\"https://www.part-timequant.com/?utm_source=quant-terminal&utm_medium=app&utm_campaign=ptq-connector\",\"licensed\":true,\"leaseExpires\":null,\"connected\":false,\"reason\":\"PTQ isn't running on this computer. Start it with `ptq serve`, then try again.\"}",
+  "requests": []
+ },
+ {
+  "name": "status: lease with a line break inside",
+  "result": "{\"url\":\"PTQ_URL\",\"site\":\"https://www.part-timequant.com/?utm_source=quant-terminal&utm_medium=app&utm_campaign=ptq-connector\",\"licensed\":true,\"leaseExpires\":null,\"connected\":false,\"reason\":\"PTQ isn't running on this computer. Start it with `ptq serve`, then try again.\"}",
+  "requests": []
+ },
+ {
+  "name": "status: PTQ absent",
+  "result": "{\"url\":\"PTQ_URL\",\"site\":\"https://www.part-timequant.com/?utm_source=quant-terminal&utm_medium=app&utm_campaign=ptq-connector\",\"licensed\":true,\"leaseExpires\":1893456000000,\"connected\":false,\"reason\":\"PTQ isn't running on this computer. Start it with `ptq serve`, then try again.\"}",
+  "requests": []
+ },
+ {
+  "name": "status: trailing slashes on PTQ_URL",
+  "result": "{\"url\":\"PTQ_URL\",\"site\":\"https://www.part-timequant.com/?utm_source=quant-terminal&utm_medium=app&utm_campaign=ptq-connector\",\"licensed\":true,\"leaseExpires\":1893456000000,\"connected\":true,\"version\":\"9.9.9\",\"engine\":\"real\"}",
+  "requests": [
+   {
+    "method": "GET",
+    "target": "/api/health",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   }
+  ]
+ },
+ {
+  "name": "status: 401 expired",
+  "result": "{\"url\":\"PTQ_URL\",\"site\":\"https://www.part-timequant.com/?utm_source=quant-terminal&utm_medium=app&utm_campaign=ptq-connector\",\"licensed\":true,\"leaseExpires\":1893456000000,\"connected\":false,\"reason\":\"Your PTQ licence lease has run out. Open PTQ or run `ptq status` to refresh it, then try again.\"}",
+  "requests": [
+   {
+    "method": "GET",
+    "target": "/api/health",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   }
+  ]
+ },
+ {
+  "name": "status: 401 without a body",
+  "result": "{\"url\":\"PTQ_URL\",\"site\":\"https://www.part-timequant.com/?utm_source=quant-terminal&utm_medium=app&utm_campaign=ptq-connector\",\"licensed\":true,\"leaseExpires\":1893456000000,\"connected\":false,\"reason\":\"PTQ needs your licence on this computer. Run `ptq activate <your key>`, then try again.\"}",
+  "requests": [
+   {
+    "method": "GET",
+    "target": "/api/health",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   }
+  ]
+ },
+ {
+  "name": "status: 500 garbage",
+  "result": "{\"url\":\"PTQ_URL\",\"site\":\"https://www.part-timequant.com/?utm_source=quant-terminal&utm_medium=app&utm_campaign=ptq-connector\",\"licensed\":true,\"leaseExpires\":1893456000000,\"connected\":false,\"reason\":\"PTQ answered HTTP 500\"}",
+  "requests": [
+   {
+    "method": "GET",
+    "target": "/api/health",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   }
+  ]
+ },
+ {
+  "name": "status: 200 garbage",
+  "result": "{\"url\":\"PTQ_URL\",\"site\":\"https://www.part-timequant.com/?utm_source=quant-terminal&utm_medium=app&utm_campaign=ptq-connector\",\"licensed\":true,\"leaseExpires\":1893456000000,\"connected\":true}",
+  "requests": [
+   {
+    "method": "GET",
+    "target": "/api/health",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   }
+  ]
+ },
+ {
+  "name": "status: 200 null",
+  "result": "{\"url\":\"PTQ_URL\",\"site\":\"https://www.part-timequant.com/?utm_source=quant-terminal&utm_medium=app&utm_campaign=ptq-connector\",\"licensed\":true,\"leaseExpires\":1893456000000,\"connected\":false,\"reason\":\"Cannot read properties of null (reading 'version')\"}",
+  "requests": [
+   {
+    "method": "GET",
+    "target": "/api/health",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   }
+  ]
+ },
+ {
+  "name": "status: 200 array",
+  "result": "{\"url\":\"PTQ_URL\",\"site\":\"https://www.part-timequant.com/?utm_source=quant-terminal&utm_medium=app&utm_campaign=ptq-connector\",\"licensed\":true,\"leaseExpires\":1893456000000,\"connected\":true}",
+  "requests": [
+   {
+    "method": "GET",
+    "target": "/api/health",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   }
+  ]
+ },
+ {
+  "name": "status: 200 with null fields",
+  "result": "{\"url\":\"PTQ_URL\",\"site\":\"https://www.part-timequant.com/?utm_source=quant-terminal&utm_medium=app&utm_campaign=ptq-connector\",\"licensed\":true,\"leaseExpires\":1893456000000,\"connected\":true,\"version\":null,\"engine\":7}",
+  "requests": [
+   {
+    "method": "GET",
+    "target": "/api/health",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   }
+  ]
+ },
+ {
+  "name": "status: 404 with a numeric error",
+  "result": "{\"url\":\"PTQ_URL\",\"site\":\"https://www.part-timequant.com/?utm_source=quant-terminal&utm_medium=app&utm_campaign=ptq-connector\",\"licensed\":true,\"leaseExpires\":1893456000000,\"connected\":false,\"reason\":\"5\"}",
+  "requests": [
+   {
+    "method": "GET",
+    "target": "/api/health",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   }
+  ]
+ },
+ {
+  "name": "status: 402 null body",
+  "result": "{\"url\":\"PTQ_URL\",\"site\":\"https://www.part-timequant.com/?utm_source=quant-terminal&utm_medium=app&utm_campaign=ptq-connector\",\"licensed\":true,\"leaseExpires\":1893456000000,\"connected\":false,\"reason\":\"Cannot read properties of null (reading 'error')\"}",
+  "requests": [
+   {
+    "method": "GET",
+    "target": "/api/health",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   }
+  ]
+ },
+ {
+  "name": "status: timeout",
+  "result": "{\"url\":\"PTQ_URL\",\"site\":\"https://www.part-timequant.com/?utm_source=quant-terminal&utm_medium=app&utm_campaign=ptq-connector\",\"licensed\":true,\"leaseExpires\":1893456000000,\"connected\":false,\"reason\":\"PTQ took too long to answer. It may still be working: check PTQ itself.\"}",
+  "requests": [
+   {
+    "method": "GET",
+    "target": "/api/health",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   }
+  ]
+ },
+ {
+  "name": "status: body stalls past the timeout",
+  "result": "{\"url\":\"PTQ_URL\",\"site\":\"https://www.part-timequant.com/?utm_source=quant-terminal&utm_medium=app&utm_campaign=ptq-connector\",\"licensed\":true,\"leaseExpires\":1893456000000,\"connected\":true}",
+  "requests": [
+   {
+    "method": "GET",
+    "target": "/api/health",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   }
+  ]
+ },
+ {
+  "name": "status: redirect followed",
+  "result": "{\"url\":\"PTQ_URL\",\"site\":\"https://www.part-timequant.com/?utm_source=quant-terminal&utm_medium=app&utm_campaign=ptq-connector\",\"licensed\":true,\"leaseExpires\":1893456000000,\"connected\":true,\"version\":\"moved\"}",
+  "requests": [
+   {
+    "method": "GET",
+    "target": "/api/health",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   },
+   {
+    "method": "GET",
+    "target": "/api/health2",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   }
+  ]
+ },
+ {
+  "name": "status: BOM in the answer",
+  "result": "{\"url\":\"PTQ_URL\",\"site\":\"https://www.part-timequant.com/?utm_source=quant-terminal&utm_medium=app&utm_campaign=ptq-connector\",\"licensed\":true,\"leaseExpires\":1893456000000,\"connected\":true,\"version\":\"bom\"}",
+  "requests": [
+   {
+    "method": "GET",
+    "target": "/api/health",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   }
+  ]
+ },
+ {
+  "name": "overview: healthy, journal cut to 50",
+  "result": "{\"portfolio\":{\"connected\":false,\"positions\":[],\"message\":\"No broker connected\"},\"arms\":[],\"autopilot\":{\"running\":true},\"killSwitch\":{\"engaged\":false},\"journal\":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49],\"links\":{\"app\":\"PTQ_URL\",\"autopilot\":\"PTQ_URL/autopilot\",\"integrations\":\"PTQ_URL/integrations\",\"journal\":\"PTQ_URL/journal\"}}",
+  "requests": [
+   {
+    "method": "GET",
+    "target": "/api/portfolio",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   },
+   {
+    "method": "GET",
+    "target": "/api/execution/strategy-arms",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   },
+   {
+    "method": "GET",
+    "target": "/api/autopilot",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   },
+   {
+    "method": "GET",
+    "target": "/api/execution/kill-switch",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   },
+   {
+    "method": "GET",
+    "target": "/api/journal",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   }
+  ]
+ },
+ {
+  "name": "overview: PTQ absent",
+  "result": "{\"portfolio\":{\"error\":\"PTQ isn't running on this computer. Start it with `ptq serve`, then try again.\",\"code\":\"not_running\"},\"arms\":{\"error\":\"PTQ isn't running on this computer. Start it with `ptq serve`, then try again.\",\"code\":\"not_running\"},\"autopilot\":{\"error\":\"PTQ isn't running on this computer. Start it with `ptq serve`, then try again.\",\"code\":\"not_running\"},\"killSwitch\":{\"error\":\"PTQ isn't running on this computer. Start it with `ptq serve`, then try again.\",\"code\":\"not_running\"},\"journal\":{\"error\":\"PTQ isn't running on this computer. Start it with `ptq serve`, then try again.\",\"code\":\"not_running\"},\"links\":{\"app\":\"PTQ_URL\",\"autopilot\":\"PTQ_URL/autopilot\",\"integrations\":\"PTQ_URL/integrations\",\"journal\":\"PTQ_URL/journal\"}}",
+  "requests": []
+ },
+ {
+  "name": "overview: every read fails a different way",
+  "result": "{\"portfolio\":{\"error\":\"db down\",\"code\":\"ptq\"},\"arms\":{\"error\":\"PTQ needs your licence on this computer. Run `ptq activate <your key>`, then try again.\",\"code\":\"licence\"},\"autopilot\":null,\"killSwitch\":{\"error\":\"Cannot read properties of null (reading 'error')\"},\"journal\":{\"a\":1},\"links\":{\"app\":\"PTQ_URL\",\"autopilot\":\"PTQ_URL/autopilot\",\"integrations\":\"PTQ_URL/integrations\",\"journal\":\"PTQ_URL/journal\"}}",
+  "requests": [
+   {
+    "method": "GET",
+    "target": "/api/portfolio",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   },
+   {
+    "method": "GET",
+    "target": "/api/execution/strategy-arms",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   },
+   {
+    "method": "GET",
+    "target": "/api/autopilot",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   },
+   {
+    "method": "GET",
+    "target": "/api/execution/kill-switch",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   },
+   {
+    "method": "GET",
+    "target": "/api/journal",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   }
+  ]
+ },
+ {
+  "name": "kill switch: engaged once",
+  "result": "{\"engaged\":true}",
+  "requests": [
+   {
+    "method": "POST",
+    "target": "/api/execution/kill-switch",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "16",
+    "body": "{\"engaged\":true}"
+   }
+  ]
+ },
+ {
+  "name": "kill switch: no licence",
+  "result": "{\"engaged\":true}",
+  "requests": [
+   {
+    "method": "POST",
+    "target": "/api/execution/kill-switch",
+    "authorization": null,
+    "contentType": "application/json",
+    "contentLength": "16",
+    "body": "{\"engaged\":true}"
+   }
+  ]
+ },
+ {
+  "name": "kill switch: PTQ absent",
+  "error": {
+   "message": "PTQ isn't running on this computer. Start it with `ptq serve`, then try again.",
+   "status": 503,
+   "code": "not_running",
+   "problems": [],
+   "notes": []
+  },
+  "requests": []
+ },
+ {
+  "name": "kill switch: 500",
+  "error": {
+   "message": "engine stuck",
+   "status": 502,
+   "code": "ptq",
+   "problems": [],
+   "notes": []
+  },
+  "requests": [
+   {
+    "method": "POST",
+    "target": "/api/execution/kill-switch",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "16",
+    "body": "{\"engaged\":true}"
+   }
+  ]
+ },
+ {
+  "name": "kill switch: 200 garbage",
+  "result": "{}",
+  "requests": [
+   {
+    "method": "POST",
+    "target": "/api/execution/kill-switch",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "16",
+    "body": "{\"engaged\":true}"
+   }
+  ]
+ },
+ {
+  "name": "kill switch: 401 expired",
+  "error": {
+   "message": "Your PTQ licence lease has run out. Open PTQ or run `ptq status` to refresh it, then try again.",
+   "status": 401,
+   "code": "licence",
+   "problems": [],
+   "notes": []
+  },
+  "requests": [
+   {
+    "method": "POST",
+    "target": "/api/execution/kill-switch",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "16",
+    "body": "{\"engaged\":true}"
+   }
+  ]
+ },
+ {
+  "name": "kill switch: 402 null",
+  "error": {
+   "message": "Cannot read properties of null (reading 'error')",
+   "status": 0,
+   "code": null,
+   "problems": [],
+   "notes": []
+  },
+  "requests": [
+   {
+    "method": "POST",
+    "target": "/api/execution/kill-switch",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "16",
+    "body": "{\"engaged\":true}"
+   }
+  ]
+ },
+ {
+  "name": "kill switch: 307 redirect keeps the POST",
+  "result": "{\"engaged\":true,\"via\":\"307\"}",
+  "requests": [
+   {
+    "method": "POST",
+    "target": "/api/execution/kill-switch",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "16",
+    "body": "{\"engaged\":true}"
+   },
+   {
+    "method": "POST",
+    "target": "/api/execution/kill-switch2",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "16",
+    "body": "{\"engaged\":true}"
+   }
+  ]
+ },
+ {
+  "name": "kill switch: 302 redirect",
+  "result": "{\"engaged\":true,\"via\":\"302\"}",
+  "requests": [
+   {
+    "method": "POST",
+    "target": "/api/execution/kill-switch",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "16",
+    "body": "{\"engaged\":true}"
+   },
+   {
+    "method": "GET",
+    "target": "/api/execution/kill-switch2",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   }
+  ]
+ },
+ {
+  "name": "kill switch: a slow answer inside 20 s still counts",
+  "result": "{\"engaged\":true,\"slow\":3}",
+  "requests": [
+   {
+    "method": "POST",
+    "target": "/api/execution/kill-switch",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "16",
+    "body": "{\"engaged\":true}"
+   }
+  ]
+ },
+ {
+  "name": "kill switch: timeout",
+  "error": {
+   "message": "PTQ took too long to answer. It may still be working: check PTQ itself.",
+   "status": 504,
+   "code": "timeout",
+   "problems": [],
+   "notes": []
+  },
+  "requests": [
+   {
+    "method": "POST",
+    "target": "/api/execution/kill-switch",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "16",
+    "body": "{\"engaged\":true}"
+   }
+  ]
+ },
+ {
+  "name": "disarm: plain id",
+  "result": "{\"ok\":true}",
+  "requests": [
+   {
+    "method": "POST",
+    "target": "/api/execution/strategy-arms/arm_1/disarm",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "2",
+    "body": "{}"
+   }
+  ]
+ },
+ {
+  "name": "disarm: slash",
+  "result": "{\"ok\":true}",
+  "requests": [
+   {
+    "method": "POST",
+    "target": "/api/execution/strategy-arms/a%2Fb/disarm",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "2",
+    "body": "{}"
+   }
+  ]
+ },
+ {
+  "name": "disarm: space",
+  "result": "{\"ok\":true}",
+  "requests": [
+   {
+    "method": "POST",
+    "target": "/api/execution/strategy-arms/a%20b/disarm",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "2",
+    "body": "{}"
+   }
+  ]
+ },
+ {
+  "name": "disarm: query and hash",
+  "result": "{\"ok\":true}",
+  "requests": [
+   {
+    "method": "POST",
+    "target": "/api/execution/strategy-arms/a%3Fb%23c/disarm",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "2",
+    "body": "{}"
+   }
+  ]
+ },
+ {
+  "name": "disarm: non-ASCII",
+  "result": "{\"ok\":true}",
+  "requests": [
+   {
+    "method": "POST",
+    "target": "/api/execution/strategy-arms/%C3%BC%F0%9F%98%80/disarm",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "2",
+    "body": "{}"
+   }
+  ]
+ },
+ {
+  "name": "disarm: dot",
+  "result": "{\"hit\":true}",
+  "requests": [
+   {
+    "method": "POST",
+    "target": "/api/execution/strategy-arms/disarm",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "2",
+    "body": "{}"
+   }
+  ]
+ },
+ {
+  "name": "disarm: dot dot",
+  "result": "{\"hit\":true}",
+  "requests": [
+   {
+    "method": "POST",
+    "target": "/api/execution/disarm",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "2",
+    "body": "{}"
+   }
+  ]
+ },
+ {
+  "name": "disarm: percent",
+  "result": "{\"ok\":true}",
+  "requests": [
+   {
+    "method": "POST",
+    "target": "/api/execution/strategy-arms/%2541/disarm",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "2",
+    "body": "{}"
+   }
+  ]
+ },
+ {
+  "name": "disarm: empty",
+  "result": "{\"hit\":true}",
+  "requests": [
+   {
+    "method": "POST",
+    "target": "/api/execution/strategy-arms//disarm",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "2",
+    "body": "{}"
+   }
+  ]
+ },
+ {
+  "name": "disarm: PTQ absent",
+  "error": {
+   "message": "PTQ isn't running on this computer. Start it with `ptq serve`, then try again.",
+   "status": 503,
+   "code": "not_running",
+   "problems": [],
+   "notes": []
+  },
+  "requests": []
+ },
+ {
+  "name": "disarm: 404",
+  "error": {
+   "message": "no such arm",
+   "status": 400,
+   "code": "ptq",
+   "problems": [],
+   "notes": []
+  },
+  "requests": [
+   {
+    "method": "POST",
+    "target": "/api/execution/strategy-arms/x/disarm",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "2",
+    "body": "{}"
+   }
+  ]
+ },
+ {
+  "name": "check: EMA cross on BTC",
+  "result": "{\"strategyId\":\"strat_qt_ID\",\"strategyName\":\"Quant Terminal: EMA\",\"instrument\":\"BITGET:SPOT:BTCUSDT\",\"timeframe\":\"1d\",\"provenance\":\"real-engine\",\"metrics\":{\"netReturnPct\":4.2,\"sharpe\":0.6,\"trades\":30,\"maxDrawdownPct\":5},\"validation\":{\"verdict\":\"block\",\"gates\":[{\"key\":\"pbo\",\"label\":\"Overfitting (PBO)\",\"value\":\"71%\",\"pass\":false},{\"key\":\"wf\",\"label\":\"Walk-forward\",\"value\":\"ok\",\"pass\":true}],\"pboPct\":71,\"deflatedSharpe\":0.5},\"validationError\":null,\"notes\":[],\"links\":{\"strategy\":\"PTQ_URL/strategy?strategyId=strat_qt_ID\",\"autopilot\":\"PTQ_URL/autopilot\",\"integrations\":\"PTQ_URL/integrations\"}}",
+  "requests": [
+   {
+    "method": "GET",
+    "target": "/api/markets?q=BTCUSDT&assetClass=crypto&limit=50",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   },
+   {
+    "method": "POST",
+    "target": "/api/strategies",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "946",
+    "body": "{\"id\":\"strat_qt_ID\",\"name\":\"Quant Terminal: EMA\",\"version\":\"1.0.0\",\"status\":\"research\",\"assetClass\":\"crypto\",\"instrument\":\"BITGET:SPOT:BTCUSDT\",\"direction\":\"long\",\"entryLogic\":\"composed\",\"creationMode\":\"composer\",\"composed\":{\"entry\":{\"kind\":\"group\",\"op\":\"AND\",\"conditions\":[{\"kind\":\"comparison\",\"left\":{\"indicator\":\"ema\",\"params\":{\"length\":9}},\"op\":\"crosses_above\",\"right\":{\"indicator\":\"ema\",\"params\":{\"length\":21}}}]},\"exit\":{\"kind\":\"group\",\"op\":\"AND\",\"conditions\":[{\"kind\":\"comparison\",\"left\":{\"indicator\":\"ema\",\"params\":{\"length\":9}},\"op\":\"crosses_below\",\"right\":{\"indicator\":\"ema\",\"params\":{\"length\":21}}}]}},\"signalTimeframe\":\"1d\",\"session\":{\"enabled\":false,\"label\":\"24/7\"},\"newsGuard\":false,\"maxHoldingHours\":0,\"risk\":{\"riskPerTradePct\":0.5,\"stopAtr\":2,\"maxTradesPerDay\":3,\"requireBracket\":true},\"validation\":{\"walkForward\":true,\"transactionCosts\":true,\"overfittingCheck\":true,\"minOutOfSampleMonths\":12},\"createdAt\":0,\"updatedAt\":0}"
+   },
+   {
+    "method": "POST",
+    "target": "/api/backtest/run",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "36",
+    "body": "{\"strategyId\":\"strat_qt_ID\"}"
+   },
+   {
+    "method": "POST",
+    "target": "/api/backtest/bt_1/validate",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": "0",
+    "body": ""
+   }
+  ]
+ },
+ {
+  "name": "check: RSI on AAPL, validation fails",
+  "result": "{\"strategyId\":\"strat_qt_ID\",\"strategyName\":\"Quant Terminal: strategy\",\"instrument\":\"YAHOO:STOCKS:AAPL\",\"timeframe\":\"1h\",\"provenance\":\"real-engine\",\"metrics\":{\"netReturnPct\":4.2,\"sharpe\":0.6,\"trades\":30,\"maxDrawdownPct\":5},\"validation\":null,\"validationError\":\"validator crashed\",\"notes\":[\"PTQ stops each trade at 2 ATR under its own risk settings; the stop-loss % isn't sent.\"],\"links\":{\"strategy\":\"PTQ_URL/strategy?strategyId=strat_qt_ID\",\"autopilot\":\"PTQ_URL/autopilot\",\"integrations\":\"PTQ_URL/integrations\"}}",
+  "requests": [
+   {
+    "method": "GET",
+    "target": "/api/markets?q=AAPL&assetClass=equities&limit=50",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   },
+   {
+    "method": "POST",
+    "target": "/api/strategies",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "939",
+    "body": "{\"id\":\"strat_qt_ID\",\"name\":\"Quant Terminal: strategy\",\"version\":\"1.0.0\",\"status\":\"research\",\"assetClass\":\"equities\",\"instrument\":\"YAHOO:STOCKS:AAPL\",\"direction\":\"long\",\"entryLogic\":\"composed\",\"creationMode\":\"composer\",\"composed\":{\"entry\":{\"kind\":\"group\",\"op\":\"AND\",\"conditions\":[{\"kind\":\"comparison\",\"left\":{\"indicator\":\"rsi\",\"params\":{\"length\":14}},\"op\":\"crosses_above\",\"right\":{\"indicator\":\"constant\",\"value\":30}}]},\"exit\":{\"kind\":\"group\",\"op\":\"AND\",\"conditions\":[{\"kind\":\"comparison\",\"left\":{\"indicator\":\"rsi\",\"params\":{\"length\":14}},\"op\":\"crosses_above\",\"right\":{\"indicator\":\"constant\",\"value\":55}}]}},\"signalTimeframe\":\"1h\",\"session\":{\"enabled\":false,\"label\":\"24/7\"},\"newsGuard\":false,\"maxHoldingHours\":0,\"risk\":{\"riskPerTradePct\":0.5,\"stopAtr\":2,\"maxTradesPerDay\":3,\"requireBracket\":true},\"validation\":{\"walkForward\":true,\"transactionCosts\":true,\"overfittingCheck\":true,\"minOutOfSampleMonths\":12},\"createdAt\":0,\"updatedAt\":0}"
+   },
+   {
+    "method": "POST",
+    "target": "/api/backtest/run",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "36",
+    "body": "{\"strategyId\":\"strat_qt_ID\"}"
+   },
+   {
+    "method": "POST",
+    "target": "/api/backtest/bt_1/validate",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": "0",
+    "body": ""
+   }
+  ]
+ },
+ {
+  "name": "check: MACD + trend on EURUSD",
+  "result": "{\"strategyId\":\"strat_qt_ID\",\"strategyName\":\"Quant Terminal: 42\",\"instrument\":\"YAHOO:FX:EURUSD=X\",\"timeframe\":\"4h\",\"provenance\":\"real-engine\",\"metrics\":{\"netReturnPct\":4.2,\"sharpe\":0.6,\"trades\":30,\"maxDrawdownPct\":5},\"validation\":{\"verdict\":\"block\",\"gates\":[{\"key\":\"pbo\",\"label\":\"Overfitting (PBO)\",\"value\":\"71%\",\"pass\":false},{\"key\":\"wf\",\"label\":\"Walk-forward\",\"value\":\"ok\",\"pass\":true}],\"pboPct\":71,\"deflatedSharpe\":0.5},\"validationError\":null,\"notes\":[],\"links\":{\"strategy\":\"PTQ_URL/strategy?strategyId=strat_qt_ID\",\"autopilot\":\"PTQ_URL/autopilot\",\"integrations\":\"PTQ_URL/integrations\"}}",
+  "requests": [
+   {
+    "method": "GET",
+    "target": "/api/markets?q=EURUSD&assetClass=fx&limit=50",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   },
+   {
+    "method": "POST",
+    "target": "/api/strategies",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "1125",
+    "body": "{\"id\":\"strat_qt_ID\",\"name\":\"Quant Terminal: 42\",\"version\":\"1.0.0\",\"status\":\"research\",\"assetClass\":\"fx\",\"instrument\":\"YAHOO:FX:EURUSD=X\",\"direction\":\"long\",\"entryLogic\":\"composed\",\"creationMode\":\"composer\",\"composed\":{\"entry\":{\"kind\":\"group\",\"op\":\"AND\",\"conditions\":[{\"kind\":\"comparison\",\"left\":{\"indicator\":\"macd\",\"params\":{\"fast\":12,\"slow\":26}},\"op\":\"crosses_above\",\"right\":{\"indicator\":\"macd_signal\",\"params\":{\"fast\":12,\"slow\":26,\"signal\":9}}},{\"kind\":\"comparison\",\"left\":{\"indicator\":\"close\"},\"op\":\">\",\"right\":{\"indicator\":\"ema\",\"params\":{\"length\":200}}}]},\"exit\":{\"kind\":\"group\",\"op\":\"AND\",\"conditions\":[{\"kind\":\"comparison\",\"left\":{\"indicator\":\"macd\",\"params\":{\"fast\":12,\"slow\":26}},\"op\":\"crosses_below\",\"right\":{\"indicator\":\"macd_signal\",\"params\":{\"fast\":12,\"slow\":26,\"signal\":9}}}]}},\"signalTimeframe\":\"4h\",\"session\":{\"enabled\":false,\"label\":\"24/7\"},\"newsGuard\":false,\"maxHoldingHours\":0,\"risk\":{\"riskPerTradePct\":0.5,\"stopAtr\":2,\"maxTradesPerDay\":3,\"requireBracket\":true},\"validation\":{\"walkForward\":true,\"transactionCosts\":true,\"overfittingCheck\":true,\"minOutOfSampleMonths\":12},\"createdAt\":0,\"updatedAt\":0}"
+   },
+   {
+    "method": "POST",
+    "target": "/api/backtest/run",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "36",
+    "body": "{\"strategyId\":\"strat_qt_ID\"}"
+   },
+   {
+    "method": "POST",
+    "target": "/api/backtest/bt_1/validate",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": "0",
+    "body": ""
+   }
+  ]
+ },
+ {
+  "name": "check: Bollinger on XBT",
+  "result": "{\"strategyId\":\"strat_qt_ID\",\"strategyName\":\"Quant Terminal: strategy\",\"instrument\":\"BITGET:SPOT:BTCUSDT\",\"timeframe\":\"15m\",\"provenance\":\"real-engine\",\"metrics\":{\"netReturnPct\":4.2,\"sharpe\":0.6,\"trades\":30,\"maxDrawdownPct\":5},\"validation\":{\"verdict\":\"block\",\"gates\":[{\"key\":\"pbo\",\"label\":\"Overfitting (PBO)\",\"value\":\"71%\",\"pass\":false},{\"key\":\"wf\",\"label\":\"Walk-forward\",\"value\":\"ok\",\"pass\":true}],\"pboPct\":71,\"deflatedSharpe\":0.5},\"validationError\":null,\"notes\":[\"PTQ sizes and stops each trade by its own risk settings; the trailing stop isn't sent.\"],\"links\":{\"strategy\":\"PTQ_URL/strategy?strategyId=strat_qt_ID\",\"autopilot\":\"PTQ_URL/autopilot\",\"integrations\":\"PTQ_URL/integrations\"}}",
+  "requests": [
+   {
+    "method": "GET",
+    "target": "/api/markets?q=BTCUSDT&assetClass=crypto&limit=50",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   },
+   {
+    "method": "POST",
+    "target": "/api/strategies",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "926",
+    "body": "{\"id\":\"strat_qt_ID\",\"name\":\"Quant Terminal: strategy\",\"version\":\"1.0.0\",\"status\":\"research\",\"assetClass\":\"crypto\",\"instrument\":\"BITGET:SPOT:BTCUSDT\",\"direction\":\"long\",\"entryLogic\":\"composed\",\"creationMode\":\"composer\",\"composed\":{\"entry\":{\"kind\":\"group\",\"op\":\"AND\",\"conditions\":[{\"kind\":\"comparison\",\"left\":{\"indicator\":\"close\"},\"op\":\"crosses_above\",\"right\":{\"indicator\":\"bb_upper\",\"params\":{\"length\":20,\"mult\":2}}}]},\"exit\":{\"kind\":\"group\",\"op\":\"AND\",\"conditions\":[{\"kind\":\"comparison\",\"left\":{\"indicator\":\"close\"},\"op\":\"crosses_below\",\"right\":{\"indicator\":\"sma\",\"params\":{\"length\":20}}}]}},\"signalTimeframe\":\"15m\",\"session\":{\"enabled\":false,\"label\":\"24/7\"},\"newsGuard\":false,\"maxHoldingHours\":0,\"risk\":{\"riskPerTradePct\":0.5,\"stopAtr\":2,\"maxTradesPerDay\":3,\"requireBracket\":true},\"validation\":{\"walkForward\":true,\"transactionCosts\":true,\"overfittingCheck\":true,\"minOutOfSampleMonths\":12},\"createdAt\":0,\"updatedAt\":0}"
+   },
+   {
+    "method": "POST",
+    "target": "/api/backtest/run",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "36",
+    "body": "{\"strategyId\":\"strat_qt_ID\"}"
+   },
+   {
+    "method": "POST",
+    "target": "/api/backtest/bt_1/validate",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": "0",
+    "body": ""
+   }
+  ]
+ },
+ {
+  "name": "check: Supertrend can't be translated",
+  "error": {
+   "message": "PTQ can't test this strategy as written.",
+   "status": 422,
+   "code": "translate",
+   "problems": [
+    "Entry condition 1: Supertrend isn't in PTQ's strategy builder yet (it takes SMA, EMA, RSI, ATR, ROC, standard deviation, Bollinger Bands, MACD, Donchian highs and lows, MA Cross and volume)",
+    "Exit condition 1: Supertrend isn't in PTQ's strategy builder yet (it takes SMA, EMA, RSI, ATR, ROC, standard deviation, Bollinger Bands, MACD, Donchian highs and lows, MA Cross and volume)"
+   ],
+   "notes": []
+  },
+  "requests": []
+ },
+ {
+  "name": "check: bad timeframe",
+  "error": {
+   "message": "PTQ can't test this strategy as written.",
+   "status": 422,
+   "code": "translate",
+   "problems": [
+    "PTQ tests on 1m, 5m, 15m, 1h, 4h or 1D, not 7m."
+   ],
+   "notes": []
+  },
+  "requests": []
+ },
+ {
+  "name": "check: no strategy at all",
+  "error": {
+   "message": "PTQ can't test this strategy as written.",
+   "status": 422,
+   "code": "translate",
+   "problems": [
+    "Add at least one entry condition.",
+    "PTQ tests on 1m, 5m, 15m, 1h, 4h or 1D, not undefined."
+   ],
+   "notes": []
+  },
+  "requests": []
+ },
+ {
+  "name": "check: unsupported exchange",
+  "error": {
+   "message": "PTQ can't test OANDA:EURUSD from here. Use a crypto pair, a US stock or a forex pair.",
+   "status": 422,
+   "code": "instrument",
+   "problems": [],
+   "notes": []
+  },
+  "requests": []
+ },
+ {
+  "name": "check: crypto without a ticker",
+  "error": {
+   "message": "Cannot read properties of undefined (reading 'replace')",
+   "status": 0,
+   "code": null,
+   "problems": [],
+   "notes": []
+  },
+  "requests": []
+ },
+ {
+  "name": "check: US without a ticker",
+  "error": {
+   "message": "PTQ's market list has no YAHOO:STOCKS:undefined, so it can't test this symbol.",
+   "status": 422,
+   "code": "instrument",
+   "problems": [],
+   "notes": []
+  },
+  "requests": [
+   {
+    "method": "GET",
+    "target": "/api/markets?q=undefined&assetClass=equities&limit=50",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   }
+  ]
+ },
+ {
+  "name": "check: market missing from PTQ",
+  "error": {
+   "message": "PTQ's market list has no BITGET:SPOT:DOGEUSDT, so it can't test this symbol.",
+   "status": 422,
+   "code": "instrument",
+   "problems": [],
+   "notes": []
+  },
+  "requests": [
+   {
+    "method": "GET",
+    "target": "/api/markets?q=DOGEUSDT&assetClass=crypto&limit=50",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   }
+  ]
+ },
+ {
+  "name": "check: no price history",
+  "error": {
+   "message": "PTQ has no price history for YAHOO:STOCKS:TSLA (still downloading).",
+   "status": 422,
+   "code": "instrument",
+   "problems": [],
+   "notes": []
+  },
+  "requests": [
+   {
+    "method": "GET",
+    "target": "/api/markets?q=TSLA&assetClass=equities&limit=50",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   }
+  ]
+ },
+ {
+  "name": "check: history missing entirely",
+  "error": {
+   "message": "Cannot read properties of null (reading 'id')",
+   "status": 0,
+   "code": null,
+   "problems": [],
+   "notes": []
+  },
+  "requests": [
+   {
+    "method": "GET",
+    "target": "/api/markets?q=TSLA&assetClass=equities&limit=50",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   }
+  ]
+ },
+ {
+  "name": "check: market list items is a string",
+  "error": {
+   "message": "(found.items || []).find is not a function",
+   "status": 0,
+   "code": null,
+   "problems": [],
+   "notes": []
+  },
+  "requests": [
+   {
+    "method": "GET",
+    "target": "/api/markets?q=AAPL&assetClass=equities&limit=50",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   }
+  ]
+ },
+ {
+  "name": "check: market list answers null",
+  "error": {
+   "message": "Cannot read properties of null (reading 'items')",
+   "status": 0,
+   "code": null,
+   "problems": [],
+   "notes": []
+  },
+  "requests": [
+   {
+    "method": "GET",
+    "target": "/api/markets?q=AAPL&assetClass=equities&limit=50",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   }
+  ]
+ },
+ {
+  "name": "check: saved strategy has no id, odd run id",
+  "result": "{\"strategyName\":\"kept\",\"instrument\":\"YAHOO:STOCKS:AAPL\",\"timeframe\":\"1d\",\"metrics\":{},\"validation\":null,\"validationError\":\"not in fake\",\"notes\":[],\"links\":{\"strategy\":\"PTQ_URL/strategy?strategyId=undefined\",\"autopilot\":\"PTQ_URL/autopilot\",\"integrations\":\"PTQ_URL/integrations\"}}",
+  "requests": [
+   {
+    "method": "GET",
+    "target": "/api/markets?q=AAPL&assetClass=equities&limit=50",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   },
+   {
+    "method": "POST",
+    "target": "/api/strategies",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "951",
+    "body": "{\"id\":\"strat_qt_ID\",\"name\":\"Quant Terminal: strategy\",\"version\":\"1.0.0\",\"status\":\"research\",\"assetClass\":\"equities\",\"instrument\":\"YAHOO:STOCKS:AAPL\",\"direction\":\"long\",\"entryLogic\":\"composed\",\"creationMode\":\"composer\",\"composed\":{\"entry\":{\"kind\":\"group\",\"op\":\"AND\",\"conditions\":[{\"kind\":\"comparison\",\"left\":{\"indicator\":\"ema\",\"params\":{\"length\":9}},\"op\":\"crosses_above\",\"right\":{\"indicator\":\"ema\",\"params\":{\"length\":21}}}]},\"exit\":{\"kind\":\"group\",\"op\":\"AND\",\"conditions\":[{\"kind\":\"comparison\",\"left\":{\"indicator\":\"ema\",\"params\":{\"length\":9}},\"op\":\"crosses_below\",\"right\":{\"indicator\":\"ema\",\"params\":{\"length\":21}}}]}},\"signalTimeframe\":\"1d\",\"session\":{\"enabled\":false,\"label\":\"24/7\"},\"newsGuard\":false,\"maxHoldingHours\":0,\"risk\":{\"riskPerTradePct\":0.5,\"stopAtr\":2,\"maxTradesPerDay\":3,\"requireBracket\":true},\"validation\":{\"walkForward\":true,\"transactionCosts\":true,\"overfittingCheck\":true,\"minOutOfSampleMonths\":12},\"createdAt\":0,\"updatedAt\":0}"
+   },
+   {
+    "method": "POST",
+    "target": "/api/backtest/run",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "2",
+    "body": "{}"
+   },
+   {
+    "method": "POST",
+    "target": "/api/backtest/a%20b/c?d",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": "0",
+    "body": ""
+   }
+  ]
+ },
+ {
+  "name": "check: saved strategy is null",
+  "error": {
+   "message": "Cannot read properties of null (reading 'id')",
+   "status": 0,
+   "code": null,
+   "problems": [],
+   "notes": []
+  },
+  "requests": [
+   {
+    "method": "GET",
+    "target": "/api/markets?q=AAPL&assetClass=equities&limit=50",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   },
+   {
+    "method": "POST",
+    "target": "/api/strategies",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "951",
+    "body": "{\"id\":\"strat_qt_ID\",\"name\":\"Quant Terminal: strategy\",\"version\":\"1.0.0\",\"status\":\"research\",\"assetClass\":\"equities\",\"instrument\":\"YAHOO:STOCKS:AAPL\",\"direction\":\"long\",\"entryLogic\":\"composed\",\"creationMode\":\"composer\",\"composed\":{\"entry\":{\"kind\":\"group\",\"op\":\"AND\",\"conditions\":[{\"kind\":\"comparison\",\"left\":{\"indicator\":\"ema\",\"params\":{\"length\":9}},\"op\":\"crosses_above\",\"right\":{\"indicator\":\"ema\",\"params\":{\"length\":21}}}]},\"exit\":{\"kind\":\"group\",\"op\":\"AND\",\"conditions\":[{\"kind\":\"comparison\",\"left\":{\"indicator\":\"ema\",\"params\":{\"length\":9}},\"op\":\"crosses_below\",\"right\":{\"indicator\":\"ema\",\"params\":{\"length\":21}}}]}},\"signalTimeframe\":\"1d\",\"session\":{\"enabled\":false,\"label\":\"24/7\"},\"newsGuard\":false,\"maxHoldingHours\":0,\"risk\":{\"riskPerTradePct\":0.5,\"stopAtr\":2,\"maxTradesPerDay\":3,\"requireBracket\":true},\"validation\":{\"walkForward\":true,\"transactionCosts\":true,\"overfittingCheck\":true,\"minOutOfSampleMonths\":12},\"createdAt\":0,\"updatedAt\":0}"
+   }
+  ]
+ },
+ {
+  "name": "check: run is null",
+  "error": {
+   "message": "Cannot read properties of null (reading 'provenance')",
+   "status": 0,
+   "code": null,
+   "problems": [],
+   "notes": []
+  },
+  "requests": [
+   {
+    "method": "GET",
+    "target": "/api/markets?q=AAPL&assetClass=equities&limit=50",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   },
+   {
+    "method": "POST",
+    "target": "/api/strategies",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "951",
+    "body": "{\"id\":\"strat_qt_ID\",\"name\":\"Quant Terminal: strategy\",\"version\":\"1.0.0\",\"status\":\"research\",\"assetClass\":\"equities\",\"instrument\":\"YAHOO:STOCKS:AAPL\",\"direction\":\"long\",\"entryLogic\":\"composed\",\"creationMode\":\"composer\",\"composed\":{\"entry\":{\"kind\":\"group\",\"op\":\"AND\",\"conditions\":[{\"kind\":\"comparison\",\"left\":{\"indicator\":\"ema\",\"params\":{\"length\":9}},\"op\":\"crosses_above\",\"right\":{\"indicator\":\"ema\",\"params\":{\"length\":21}}}]},\"exit\":{\"kind\":\"group\",\"op\":\"AND\",\"conditions\":[{\"kind\":\"comparison\",\"left\":{\"indicator\":\"ema\",\"params\":{\"length\":9}},\"op\":\"crosses_below\",\"right\":{\"indicator\":\"ema\",\"params\":{\"length\":21}}}]}},\"signalTimeframe\":\"1d\",\"session\":{\"enabled\":false,\"label\":\"24/7\"},\"newsGuard\":false,\"maxHoldingHours\":0,\"risk\":{\"riskPerTradePct\":0.5,\"stopAtr\":2,\"maxTradesPerDay\":3,\"requireBracket\":true},\"validation\":{\"walkForward\":true,\"transactionCosts\":true,\"overfittingCheck\":true,\"minOutOfSampleMonths\":12},\"createdAt\":0,\"updatedAt\":0}"
+   },
+   {
+    "method": "POST",
+    "target": "/api/backtest/run",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "36",
+    "body": "{\"strategyId\":\"strat_qt_ID\"}"
+   }
+  ]
+ },
+ {
+  "name": "check: out of credits",
+  "error": {
+   "message": "PTQ couldn't charge this run: no credits left",
+   "status": 402,
+   "code": "credits",
+   "problems": [],
+   "notes": []
+  },
+  "requests": [
+   {
+    "method": "GET",
+    "target": "/api/markets?q=AAPL&assetClass=equities&limit=50",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   },
+   {
+    "method": "POST",
+    "target": "/api/strategies",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "951",
+    "body": "{\"id\":\"strat_qt_ID\",\"name\":\"Quant Terminal: strategy\",\"version\":\"1.0.0\",\"status\":\"research\",\"assetClass\":\"equities\",\"instrument\":\"YAHOO:STOCKS:AAPL\",\"direction\":\"long\",\"entryLogic\":\"composed\",\"creationMode\":\"composer\",\"composed\":{\"entry\":{\"kind\":\"group\",\"op\":\"AND\",\"conditions\":[{\"kind\":\"comparison\",\"left\":{\"indicator\":\"ema\",\"params\":{\"length\":9}},\"op\":\"crosses_above\",\"right\":{\"indicator\":\"ema\",\"params\":{\"length\":21}}}]},\"exit\":{\"kind\":\"group\",\"op\":\"AND\",\"conditions\":[{\"kind\":\"comparison\",\"left\":{\"indicator\":\"ema\",\"params\":{\"length\":9}},\"op\":\"crosses_below\",\"right\":{\"indicator\":\"ema\",\"params\":{\"length\":21}}}]}},\"signalTimeframe\":\"1d\",\"session\":{\"enabled\":false,\"label\":\"24/7\"},\"newsGuard\":false,\"maxHoldingHours\":0,\"risk\":{\"riskPerTradePct\":0.5,\"stopAtr\":2,\"maxTradesPerDay\":3,\"requireBracket\":true},\"validation\":{\"walkForward\":true,\"transactionCosts\":true,\"overfittingCheck\":true,\"minOutOfSampleMonths\":12},\"createdAt\":0,\"updatedAt\":0}"
+   },
+   {
+    "method": "POST",
+    "target": "/api/backtest/run",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "36",
+    "body": "{\"strategyId\":\"strat_qt_ID\"}"
+   }
+  ]
+ },
+ {
+  "name": "check: engine refused",
+  "error": {
+   "message": "Run REFUSED: its engine can't run these settings.",
+   "status": 400,
+   "code": "ptq",
+   "problems": [],
+   "notes": []
+  },
+  "requests": [
+   {
+    "method": "GET",
+    "target": "/api/markets?q=AAPL&assetClass=equities&limit=50",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   },
+   {
+    "method": "POST",
+    "target": "/api/strategies",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "951",
+    "body": "{\"id\":\"strat_qt_ID\",\"name\":\"Quant Terminal: strategy\",\"version\":\"1.0.0\",\"status\":\"research\",\"assetClass\":\"equities\",\"instrument\":\"YAHOO:STOCKS:AAPL\",\"direction\":\"long\",\"entryLogic\":\"composed\",\"creationMode\":\"composer\",\"composed\":{\"entry\":{\"kind\":\"group\",\"op\":\"AND\",\"conditions\":[{\"kind\":\"comparison\",\"left\":{\"indicator\":\"ema\",\"params\":{\"length\":9}},\"op\":\"crosses_above\",\"right\":{\"indicator\":\"ema\",\"params\":{\"length\":21}}}]},\"exit\":{\"kind\":\"group\",\"op\":\"AND\",\"conditions\":[{\"kind\":\"comparison\",\"left\":{\"indicator\":\"ema\",\"params\":{\"length\":9}},\"op\":\"crosses_below\",\"right\":{\"indicator\":\"ema\",\"params\":{\"length\":21}}}]}},\"signalTimeframe\":\"1d\",\"session\":{\"enabled\":false,\"label\":\"24/7\"},\"newsGuard\":false,\"maxHoldingHours\":0,\"risk\":{\"riskPerTradePct\":0.5,\"stopAtr\":2,\"maxTradesPerDay\":3,\"requireBracket\":true},\"validation\":{\"walkForward\":true,\"transactionCosts\":true,\"overfittingCheck\":true,\"minOutOfSampleMonths\":12},\"createdAt\":0,\"updatedAt\":0}"
+   },
+   {
+    "method": "POST",
+    "target": "/api/backtest/run",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "36",
+    "body": "{\"strategyId\":\"strat_qt_ID\"}"
+   }
+  ]
+ },
+ {
+  "name": "check: gates is a string",
+  "error": {
+   "message": "(validation.gates || []).map is not a function",
+   "status": 0,
+   "code": null,
+   "problems": [],
+   "notes": []
+  },
+  "requests": [
+   {
+    "method": "GET",
+    "target": "/api/markets?q=AAPL&assetClass=equities&limit=50",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   },
+   {
+    "method": "POST",
+    "target": "/api/strategies",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "951",
+    "body": "{\"id\":\"strat_qt_ID\",\"name\":\"Quant Terminal: strategy\",\"version\":\"1.0.0\",\"status\":\"research\",\"assetClass\":\"equities\",\"instrument\":\"YAHOO:STOCKS:AAPL\",\"direction\":\"long\",\"entryLogic\":\"composed\",\"creationMode\":\"composer\",\"composed\":{\"entry\":{\"kind\":\"group\",\"op\":\"AND\",\"conditions\":[{\"kind\":\"comparison\",\"left\":{\"indicator\":\"ema\",\"params\":{\"length\":9}},\"op\":\"crosses_above\",\"right\":{\"indicator\":\"ema\",\"params\":{\"length\":21}}}]},\"exit\":{\"kind\":\"group\",\"op\":\"AND\",\"conditions\":[{\"kind\":\"comparison\",\"left\":{\"indicator\":\"ema\",\"params\":{\"length\":9}},\"op\":\"crosses_below\",\"right\":{\"indicator\":\"ema\",\"params\":{\"length\":21}}}]}},\"signalTimeframe\":\"1d\",\"session\":{\"enabled\":false,\"label\":\"24/7\"},\"newsGuard\":false,\"maxHoldingHours\":0,\"risk\":{\"riskPerTradePct\":0.5,\"stopAtr\":2,\"maxTradesPerDay\":3,\"requireBracket\":true},\"validation\":{\"walkForward\":true,\"transactionCosts\":true,\"overfittingCheck\":true,\"minOutOfSampleMonths\":12},\"createdAt\":0,\"updatedAt\":0}"
+   },
+   {
+    "method": "POST",
+    "target": "/api/backtest/run",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "36",
+    "body": "{\"strategyId\":\"strat_qt_ID\"}"
+   },
+   {
+    "method": "POST",
+    "target": "/api/backtest/bt_1/validate",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": "0",
+    "body": ""
+   }
+  ]
+ },
+ {
+  "name": "check: a null gate",
+  "error": {
+   "message": "Cannot read properties of null (reading 'key')",
+   "status": 0,
+   "code": null,
+   "problems": [],
+   "notes": []
+  },
+  "requests": [
+   {
+    "method": "GET",
+    "target": "/api/markets?q=AAPL&assetClass=equities&limit=50",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   },
+   {
+    "method": "POST",
+    "target": "/api/strategies",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "951",
+    "body": "{\"id\":\"strat_qt_ID\",\"name\":\"Quant Terminal: strategy\",\"version\":\"1.0.0\",\"status\":\"research\",\"assetClass\":\"equities\",\"instrument\":\"YAHOO:STOCKS:AAPL\",\"direction\":\"long\",\"entryLogic\":\"composed\",\"creationMode\":\"composer\",\"composed\":{\"entry\":{\"kind\":\"group\",\"op\":\"AND\",\"conditions\":[{\"kind\":\"comparison\",\"left\":{\"indicator\":\"ema\",\"params\":{\"length\":9}},\"op\":\"crosses_above\",\"right\":{\"indicator\":\"ema\",\"params\":{\"length\":21}}}]},\"exit\":{\"kind\":\"group\",\"op\":\"AND\",\"conditions\":[{\"kind\":\"comparison\",\"left\":{\"indicator\":\"ema\",\"params\":{\"length\":9}},\"op\":\"crosses_below\",\"right\":{\"indicator\":\"ema\",\"params\":{\"length\":21}}}]}},\"signalTimeframe\":\"1d\",\"session\":{\"enabled\":false,\"label\":\"24/7\"},\"newsGuard\":false,\"maxHoldingHours\":0,\"risk\":{\"riskPerTradePct\":0.5,\"stopAtr\":2,\"maxTradesPerDay\":3,\"requireBracket\":true},\"validation\":{\"walkForward\":true,\"transactionCosts\":true,\"overfittingCheck\":true,\"minOutOfSampleMonths\":12},\"createdAt\":0,\"updatedAt\":0}"
+   },
+   {
+    "method": "POST",
+    "target": "/api/backtest/run",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "36",
+    "body": "{\"strategyId\":\"strat_qt_ID\"}"
+   },
+   {
+    "method": "POST",
+    "target": "/api/backtest/bt_1/validate",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": "0",
+    "body": ""
+   }
+  ]
+ },
+ {
+  "name": "check: validation answers false",
+  "result": "{\"strategyId\":\"strat_qt_ID\",\"strategyName\":\"Quant Terminal: strategy\",\"instrument\":\"YAHOO:STOCKS:AAPL\",\"timeframe\":\"1d\",\"provenance\":\"real-engine\",\"metrics\":{\"netReturnPct\":4.2,\"sharpe\":0.6,\"trades\":30,\"maxDrawdownPct\":5},\"validation\":false,\"validationError\":null,\"notes\":[],\"links\":{\"strategy\":\"PTQ_URL/strategy?strategyId=strat_qt_ID\",\"autopilot\":\"PTQ_URL/autopilot\",\"integrations\":\"PTQ_URL/integrations\"}}",
+  "requests": [
+   {
+    "method": "GET",
+    "target": "/api/markets?q=AAPL&assetClass=equities&limit=50",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   },
+   {
+    "method": "POST",
+    "target": "/api/strategies",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "951",
+    "body": "{\"id\":\"strat_qt_ID\",\"name\":\"Quant Terminal: strategy\",\"version\":\"1.0.0\",\"status\":\"research\",\"assetClass\":\"equities\",\"instrument\":\"YAHOO:STOCKS:AAPL\",\"direction\":\"long\",\"entryLogic\":\"composed\",\"creationMode\":\"composer\",\"composed\":{\"entry\":{\"kind\":\"group\",\"op\":\"AND\",\"conditions\":[{\"kind\":\"comparison\",\"left\":{\"indicator\":\"ema\",\"params\":{\"length\":9}},\"op\":\"crosses_above\",\"right\":{\"indicator\":\"ema\",\"params\":{\"length\":21}}}]},\"exit\":{\"kind\":\"group\",\"op\":\"AND\",\"conditions\":[{\"kind\":\"comparison\",\"left\":{\"indicator\":\"ema\",\"params\":{\"length\":9}},\"op\":\"crosses_below\",\"right\":{\"indicator\":\"ema\",\"params\":{\"length\":21}}}]}},\"signalTimeframe\":\"1d\",\"session\":{\"enabled\":false,\"label\":\"24/7\"},\"newsGuard\":false,\"maxHoldingHours\":0,\"risk\":{\"riskPerTradePct\":0.5,\"stopAtr\":2,\"maxTradesPerDay\":3,\"requireBracket\":true},\"validation\":{\"walkForward\":true,\"transactionCosts\":true,\"overfittingCheck\":true,\"minOutOfSampleMonths\":12},\"createdAt\":0,\"updatedAt\":0}"
+   },
+   {
+    "method": "POST",
+    "target": "/api/backtest/run",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "36",
+    "body": "{\"strategyId\":\"strat_qt_ID\"}"
+   },
+   {
+    "method": "POST",
+    "target": "/api/backtest/bt_1/validate",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": "0",
+    "body": ""
+   }
+  ]
+ },
+ {
+  "name": "check: validation answers a number",
+  "result": "{\"strategyId\":\"strat_qt_ID\",\"strategyName\":\"Quant Terminal: strategy\",\"instrument\":\"YAHOO:STOCKS:AAPL\",\"timeframe\":\"1d\",\"provenance\":\"real-engine\",\"metrics\":{\"netReturnPct\":4.2,\"sharpe\":0.6,\"trades\":30,\"maxDrawdownPct\":5},\"validation\":{\"gates\":[]},\"validationError\":null,\"notes\":[],\"links\":{\"strategy\":\"PTQ_URL/strategy?strategyId=strat_qt_ID\",\"autopilot\":\"PTQ_URL/autopilot\",\"integrations\":\"PTQ_URL/integrations\"}}",
+  "requests": [
+   {
+    "method": "GET",
+    "target": "/api/markets?q=AAPL&assetClass=equities&limit=50",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   },
+   {
+    "method": "POST",
+    "target": "/api/strategies",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "951",
+    "body": "{\"id\":\"strat_qt_ID\",\"name\":\"Quant Terminal: strategy\",\"version\":\"1.0.0\",\"status\":\"research\",\"assetClass\":\"equities\",\"instrument\":\"YAHOO:STOCKS:AAPL\",\"direction\":\"long\",\"entryLogic\":\"composed\",\"creationMode\":\"composer\",\"composed\":{\"entry\":{\"kind\":\"group\",\"op\":\"AND\",\"conditions\":[{\"kind\":\"comparison\",\"left\":{\"indicator\":\"ema\",\"params\":{\"length\":9}},\"op\":\"crosses_above\",\"right\":{\"indicator\":\"ema\",\"params\":{\"length\":21}}}]},\"exit\":{\"kind\":\"group\",\"op\":\"AND\",\"conditions\":[{\"kind\":\"comparison\",\"left\":{\"indicator\":\"ema\",\"params\":{\"length\":9}},\"op\":\"crosses_below\",\"right\":{\"indicator\":\"ema\",\"params\":{\"length\":21}}}]}},\"signalTimeframe\":\"1d\",\"session\":{\"enabled\":false,\"label\":\"24/7\"},\"newsGuard\":false,\"maxHoldingHours\":0,\"risk\":{\"riskPerTradePct\":0.5,\"stopAtr\":2,\"maxTradesPerDay\":3,\"requireBracket\":true},\"validation\":{\"walkForward\":true,\"transactionCosts\":true,\"overfittingCheck\":true,\"minOutOfSampleMonths\":12},\"createdAt\":0,\"updatedAt\":0}"
+   },
+   {
+    "method": "POST",
+    "target": "/api/backtest/run",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "36",
+    "body": "{\"strategyId\":\"strat_qt_ID\"}"
+   },
+   {
+    "method": "POST",
+    "target": "/api/backtest/bt_1/validate",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": "0",
+    "body": ""
+   }
+  ]
+ },
+ {
+  "name": "check: short side, time exit, every note",
+  "result": "{\"strategyId\":\"strat_qt_ID\",\"strategyName\":\"Quant Terminal: A very long strategy name that goes on and on and on past the ei\",\"instrument\":\"BITGET:SPOT:SOLUSDT\",\"timeframe\":\"15m\",\"provenance\":\"real-engine\",\"metrics\":{\"netReturnPct\":4.2,\"sharpe\":0.6,\"trades\":30,\"maxDrawdownPct\":5},\"validation\":{\"verdict\":\"block\",\"gates\":[{\"key\":\"pbo\",\"label\":\"Overfitting (PBO)\",\"value\":\"71%\",\"pass\":false},{\"key\":\"wf\",\"label\":\"Walk-forward\",\"value\":\"ok\",\"pass\":true}],\"pboPct\":71,\"deflatedSharpe\":0.5},\"validationError\":null,\"notes\":[\"PTQ's channel uses the bars before the current one, so a breakout means beating the previous high or low.\",\"PTQ holds by whole hours, so the 10-bar time exit is sent as 3 hours.\",\"PTQ sizes and stops each trade by its own risk settings; the trailing stop isn't sent.\",\"PTQ stops each trade at 2 ATR under its own risk settings; the stop-loss % isn't sent.\",\"PTQ applies its own trading costs; the spread isn't sent.\",\"PTQ sets the take-profit from its own risk settings; the take-profit % isn't sent.\"],\"links\":{\"strategy\":\"PTQ_URL/strategy?strategyId=strat_qt_ID\",\"autopilot\":\"PTQ_URL/autopilot\",\"integrations\":\"PTQ_URL/integrations\"}}",
+  "requests": [
+   {
+    "method": "GET",
+    "target": "/api/markets?q=SOLUSDT&assetClass=crypto&limit=50",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   },
+   {
+    "method": "POST",
+    "target": "/api/strategies",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "1351",
+    "body": "{\"id\":\"strat_qt_ID\",\"name\":\"Quant Terminal: A very long strategy name that goes on and on and on past the ei\",\"version\":\"1.0.0\",\"status\":\"research\",\"assetClass\":\"crypto\",\"instrument\":\"BITGET:SPOT:SOLUSDT\",\"direction\":\"short\",\"entryLogic\":\"composed\",\"creationMode\":\"composer\",\"composed\":{\"entry\":{\"kind\":\"group\",\"op\":\"AND\",\"conditions\":[{\"kind\":\"comparison\",\"left\":{\"indicator\":\"ema\",\"params\":{\"length\":\"9\"}},\"op\":\"crosses_below\",\"right\":{\"indicator\":\"sma\",\"params\":{\"length\":21}}},{\"kind\":\"comparison\",\"left\":{\"indicator\":\"close\"},\"op\":\"<\",\"right\":{\"indicator\":\"lowest\",\"params\":{\"length\":20}}},{\"kind\":\"comparison\",\"left\":{\"indicator\":\"volume\"},\"op\":\">\",\"right\":{\"indicator\":\"volume_sma\",\"params\":{\"length\":20}}}]},\"exit\":{\"kind\":\"group\",\"op\":\"OR\",\"conditions\":[{\"kind\":\"comparison\",\"left\":{\"indicator\":\"ema\",\"params\":{\"length\":\"9\"}},\"op\":\"crosses_above\",\"right\":{\"indicator\":\"sma\",\"params\":{\"length\":21}}},{\"kind\":\"comparison\",\"left\":{\"indicator\":\"close\"},\"op\":\">\",\"right\":{\"indicator\":\"constant\",\"value\":1000}}]}},\"signalTimeframe\":\"15m\",\"session\":{\"enabled\":false,\"label\":\"24/7\"},\"newsGuard\":false,\"maxHoldingHours\":3,\"risk\":{\"riskPerTradePct\":0.5,\"stopAtr\":2,\"maxTradesPerDay\":3,\"requireBracket\":true},\"validation\":{\"walkForward\":true,\"transactionCosts\":true,\"overfittingCheck\":true,\"minOutOfSampleMonths\":12},\"createdAt\":0,\"updatedAt\":0}"
+   },
+   {
+    "method": "POST",
+    "target": "/api/backtest/run",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "36",
+    "body": "{\"strategyId\":\"strat_qt_ID\"}"
+   },
+   {
+    "method": "POST",
+    "target": "/api/backtest/bt_1/validate",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": "0",
+    "body": ""
+   }
+  ]
+ },
+ {
+  "name": "check: both sides, every problem",
+  "error": {
+   "message": "PTQ can't test this strategy as written.",
+   "status": 422,
+   "code": "translate",
+   "problems": [
+    "Entry condition 1: \"crosses\" isn't one PTQ uses (it takes above, below, crosses above, crosses below)",
+    "Entry condition 2: MACD: fast 1 is outside PTQ's range (2 to 200)",
+    "Entry condition 2: Bollinger Bands: mult 20 is outside PTQ's range (0.1 to 10)",
+    "Entry condition 3: MA Cross: length 500 is outside PTQ's range (2 to 400)",
+    "Entry condition 4: PTQ compares close, open, high, low or volume, not hl2",
+    "Entry condition 5: Exponential Moving Average (EMA) on hl2: PTQ computes indicators on the close",
+    "Entry condition 5: \"n\" isn't a known indicator",
+    "Entry condition 6: Supertrend isn't in PTQ's strategy builder yet (it takes SMA, EMA, RSI, ATR, ROC, standard deviation, Bollinger Bands, MACD, Donchian highs and lows, MA Cross and volume)",
+    "Entry condition 6: \"\" isn't a known indicator",
+    "Entry condition 7: MACD: fast 1 is outside PTQ's range (2 to 200)",
+    "Entry condition 7: Bollinger Bands: mult 20 is outside PTQ's range (0.1 to 10)"
+   ],
+   "notes": [
+    "PTQ runs one direction per strategy, so this sends the long side.",
+    "PTQ's channel uses the bars before the current one, so a breakout means beating the previous high or low."
+   ]
+  },
+  "requests": []
+ },
+ {
+  "name": "check: entryLong is null",
+  "error": {
+   "message": "Cannot read properties of null (reading 'length')",
+   "status": 0,
+   "code": null,
+   "problems": [],
+   "notes": []
+  },
+  "requests": []
+ },
+ {
+  "name": "check: a rule is null",
+  "error": {
+   "message": "Cannot read properties of null (reading 'op')",
+   "status": 0,
+   "code": null,
+   "problems": [],
+   "notes": []
+  },
+  "requests": []
+ },
+ {
+  "name": "check: entryLong is an object",
+  "error": {
+   "message": "rules.forEach is not a function",
+   "status": 0,
+   "code": null,
+   "problems": [],
+   "notes": []
+  },
+  "requests": []
+ },
+ {
+  "name": "check: indicators is null",
+  "error": {
+   "message": "Cannot read properties of null (reading 'fast')",
+   "status": 0,
+   "code": null,
+   "problems": [],
+   "notes": []
+  },
+  "requests": []
+ },
+ {
+  "name": "check: a backtest slower than 20 s still counts",
+  "result": "{\"strategyId\":\"strat_qt_ID\",\"strategyName\":\"Quant Terminal: strategy\",\"instrument\":\"YAHOO:STOCKS:AAPL\",\"timeframe\":\"1d\",\"provenance\":\"slow\",\"metrics\":{},\"validation\":{\"verdict\":\"block\",\"gates\":[{\"key\":\"pbo\",\"label\":\"Overfitting (PBO)\",\"value\":\"71%\",\"pass\":false},{\"key\":\"wf\",\"label\":\"Walk-forward\",\"value\":\"ok\",\"pass\":true}],\"pboPct\":71,\"deflatedSharpe\":0.5},\"validationError\":null,\"notes\":[],\"links\":{\"strategy\":\"PTQ_URL/strategy?strategyId=strat_qt_ID\",\"autopilot\":\"PTQ_URL/autopilot\",\"integrations\":\"PTQ_URL/integrations\"}}",
+  "requests": [
+   {
+    "method": "GET",
+    "target": "/api/markets?q=AAPL&assetClass=equities&limit=50",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": null,
+    "body": ""
+   },
+   {
+    "method": "POST",
+    "target": "/api/strategies",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "951",
+    "body": "{\"id\":\"strat_qt_ID\",\"name\":\"Quant Terminal: strategy\",\"version\":\"1.0.0\",\"status\":\"research\",\"assetClass\":\"equities\",\"instrument\":\"YAHOO:STOCKS:AAPL\",\"direction\":\"long\",\"entryLogic\":\"composed\",\"creationMode\":\"composer\",\"composed\":{\"entry\":{\"kind\":\"group\",\"op\":\"AND\",\"conditions\":[{\"kind\":\"comparison\",\"left\":{\"indicator\":\"ema\",\"params\":{\"length\":9}},\"op\":\"crosses_above\",\"right\":{\"indicator\":\"ema\",\"params\":{\"length\":21}}}]},\"exit\":{\"kind\":\"group\",\"op\":\"AND\",\"conditions\":[{\"kind\":\"comparison\",\"left\":{\"indicator\":\"ema\",\"params\":{\"length\":9}},\"op\":\"crosses_below\",\"right\":{\"indicator\":\"ema\",\"params\":{\"length\":21}}}]}},\"signalTimeframe\":\"1d\",\"session\":{\"enabled\":false,\"label\":\"24/7\"},\"newsGuard\":false,\"maxHoldingHours\":0,\"risk\":{\"riskPerTradePct\":0.5,\"stopAtr\":2,\"maxTradesPerDay\":3,\"requireBracket\":true},\"validation\":{\"walkForward\":true,\"transactionCosts\":true,\"overfittingCheck\":true,\"minOutOfSampleMonths\":12},\"createdAt\":0,\"updatedAt\":0}"
+   },
+   {
+    "method": "POST",
+    "target": "/api/backtest/run",
+    "authorization": "Bearer lease-token",
+    "contentType": "application/json",
+    "contentLength": "36",
+    "body": "{\"strategyId\":\"strat_qt_ID\"}"
+   },
+   {
+    "method": "POST",
+    "target": "/api/backtest/bt_slow/validate",
+    "authorization": "Bearer lease-token",
+    "contentType": null,
+    "contentLength": "0",
+    "body": ""
+   }
+  ]
+ },
+ {
+  "name": "check: PTQ absent",
+  "error": {
+   "message": "PTQ isn't running on this computer. Start it with `ptq serve`, then try again.",
+   "status": 503,
+   "code": "not_running",
+   "problems": [],
+   "notes": []
+  },
+  "requests": []
+ }
+]

@@ -1,0 +1,735 @@
+{
+ "tz": "America/New_York",
+ "dates": {
+  "12": 1007182800000,
+  "2026": 1767225600000,
+  "Thu, 03 Dec 2026 06:00:00 +0000": 1796277600000,
+  "Wed, 02 Dec 2026 22:46:05 GMT": 1796251565000,
+  "Wed, 2 Dec 2026 22:46:05 EST": 1796269565000,
+  "Tue, 07 Jul 2026 10:00:00 -0400": 1783432800000,
+  "Tue, 07 Jul 2026 10:00:00 PDT": 1783443600000,
+  "Thu, 03 Dec 2026 06:00 +05:30": 1796257800000,
+  "03 Dec 2026 06:00:00 UTC": 1796277600000,
+  "Dec 2, 2026": 1796187600000,
+  "Jul 4, 2026": 1783137600000,
+  "Jul 4, 2026 9:30 AM": 1783171800000,
+  "Jul 4, 2026 12:30 PM": 1783182600000,
+  "Dec 2, 2026 12:00 AM": 1796187600000,
+  "December 25, 2026 23:59:59": 1798261199000,
+  "Dec 2": 1007269200000,
+  "12/02/2026": 1796187600000,
+  "2026/12/02": 1796187600000,
+  "2026-12-02": 1796169600000,
+  "2026-12-02T10:00:00": 1796223600000,
+  "2026-12-02T10:00:00Z": 1796205600000,
+  "2026-12-02T10:00:00.5+01:00": 1796202000500,
+  "2026-12-02T10:00:00.123456Z": 1796205600123,
+  "2026-12-02 10:00": 1796223600000,
+  "2026-12-02T24:00:00Z": 1796256000000,
+  "2026-13-02": null,
+  "2026-02-30": 1772409600000,
+  "Feb 30, 2026": 1772427600000,
+  "+002026-12-02T00:00:00Z": 1796169600000,
+  "-000001-01-01T00:00:00Z": -62198755200000,
+  "2026-07": 1782864000000,
+  "Sun, 08 Mar 2026 02:30:00": 1772955000000,
+  "Sun, 01 Nov 2026 01:30:00": 1793511000000,
+  "Mon, 14 Dec 26 08:00:00 GMT": 1797235200000,
+  "Mon, 14 Dec 99 08:00:00 GMT": 945158400000,
+  "Thu Dec 03 2026 06:00:00 GMT+0000 (Coordinated Universal Time)": 1796277600000,
+  "Thu Dec 03 2026 01:00:00 GMT-0500 (Eastern Standard Time)": 1796277600000,
+  "Dec 3 2026 1:2:3": 1796277723000,
+  "3 Dec 2026": 1796274000000,
+  "garbage": null,
+  "": null,
+  "undefined": null,
+  "null": null,
+  "1700000000000": null,
+  "Dec 32, 2026": null,
+  "25:00 Dec 2 2026": null,
+  "Thursday, December 3, 2026 6:00:00 AM": 1796295600000,
+  "2026-12-02T10:00": 1796223600000,
+  "2026-12-02T10:00:00+0530": 1796185800000,
+  "2026-12-02Tfoo": null,
+  "Dec 2, 2026 13:00 PM": null,
+  "2026-1-4": 1767502800000,
+  "2026-1-4 9:30": 1767537000000,
+  "2026/1/4": 1767502800000,
+  "Jan 4 2026 9:30 PM": 1767580200000,
+  "Sun, 08 Mar 2026 02:30:00 GMT": 1772937000000,
+  "Sun, 08 Mar 2026 02:30": 1772955000000,
+  "Nov 1, 2026 1:30 AM": 1793511000000,
+  "Nov 1, 2026 1:59:59 AM": 1793512799000,
+  "Nov 1, 2026 2:00 AM": 1793516400000,
+  "Mar 8, 2026 3:00 AM": 1772953200000,
+  "Mar 8, 2026 1:59 AM": 1772953140000,
+  "2026-03-08T02:30:00": 1772955000000,
+  "2026-11-01T01:30:00": 1793511000000,
+  "1880-06-01T00:00:00": -2826990238000,
+  "Jun 1, 1942": -870552000000,
+  "Aug 14, 1945 7:00 PM": -769395600000,
+  "Jul 1, 2100 12:00": 4118140800000,
+  "+010000-07-01T00:00:00": 253418040000000,
+  "-010000-07-01T00:00:00": -377720996638000,
+  "+275760-09-12T12:00:00": 8639999971200000,
+  "-271821-04-20T12:00:00": -8639999939038000
+ },
+ "cases": [
+  {
+   "name": "earnings: live sample, 3 days",
+   "result": "[{\"date\":\"2026-12-03\",\"symbol\":\"US:RY\",\"ticker\":\"RY\",\"name\":\"Royal Bank Of Canada\",\"when\":\"Before the open\",\"marketCap\":256750928000,\"epsForecast\":\"$2.94\",\"quarter\":\"Oct/2026\",\"lastYearEps\":\"$2.76\"},{\"date\":\"2026-12-03\",\"symbol\":\"US:TD\",\"ticker\":\"TD\",\"name\":\"Toronto Dominion Bank (The)\",\"when\":\"Before the open\",\"marketCap\":188289434000,\"epsForecast\":\"$1.76\",\"quarter\":\"Oct/2026\",\"lastYearEps\":\"$1.57\"},{\"date\":\"2026-12-03\",\"symbol\":\"US:CM\",\"ticker\":\"CM\",\"name\":\"Canadian Imperial Bank of Commerce\",\"when\":\"Before the open\",\"marketCap\":93759799000,\"epsForecast\":\"$1.73\",\"quarter\":\"Oct/2026\",\"lastYearEps\":\"$1.57\"},{\"date\":\"2026-12-03\",\"symbol\":\"US:VEEV\",\"ticker\":\"VEEV\",\"name\":\"Veeva Systems Inc.\",\"when\":\"After the close\",\"marketCap\":43020800000,\"epsForecast\":\"$1.68\",\"quarter\":\"Oct/2026\",\"lastYearEps\":\"$1.42\"},{\"date\":\"2026-12-03\",\"symbol\":\"US:KR\",\"ticker\":\"KR\",\"name\":\"Kroger Company (The)\",\"when\":\"Before the open\",\"marketCap\":39161938000,\"epsForecast\":\"$1.17\",\"quarter\":\"Oct/2026\",\"lastYearEps\":\"$1.05\"},{\"date\":\"2026-12-03\",\"symbol\":\"US:DG\",\"ticker\":\"DG\",\"name\":\"Dollar General Corporation\",\"when\":\"Before the open\",\"marketCap\":29657516000,\"epsForecast\":\"$1.40\",\"quarter\":\"Oct/2026\",\"lastYearEps\":\"$1.28\"},{\"date\":\"2026-12-03\",\"symbol\":\"US:ULTA\",\"ticker\":\"ULTA\",\"name\":\"Ulta Beauty, Inc.\",\"when\":\"After the close\",\"marketCap\":27563175900,\"epsForecast\":\"$5.71\",\"quarter\":\"Oct/2026\",\"lastYearEps\":\"$5.14\"},{\"date\":\"2026-12-03\",\"symbol\":\"US:IOT\",\"ticker\":\"IOT\",\"name\":\"Samsara Inc.\",\"when\":\"After the close\",\"marketCap\":23711154200,\"epsForecast\":\"$0.03\",\"quarter\":\"Oct/2026\",\"lastYearEps\":\"$0.01\"},{\"date\":\"2026-12-04\",\"symbol\":\"US:RY\",\"ticker\":\"RY\",\"name\":\"Royal Bank Of Canada\",\"when\":\"Before the open\",\"marketCap\":256750928000,\"epsForecast\":\"$2.94\",\"quarter\":\"Oct/2026\",\"lastYearEps\":\"$2.76\"},{\"date\":\"2026-12-04\",\"symbol\":\"US:TD\",\"ticker\":\"TD\",\"name\":\"Toronto Dominion Bank (The)\",\"when\":\"Before the open\",\"marketCap\":188289434000,\"epsForecast\":\"$1.76\",\"quarter\":\"Oct/2026\",\"lastYearEps\":\"$1.57\"},{\"date\":\"2026-12-04\",\"symbol\":\"US:CM\",\"ticker\":\"CM\",\"name\":\"Canadian Imperial Bank of Commerce\",\"when\":\"Before the open\",\"marketCap\":93759799000,\"epsForecast\":\"$1.73\",\"quarter\":\"Oct/2026\",\"lastYearEps\":\"$1.57\"},{\"date\":\"2026-12-04\",\"symbol\":\"US:VEEV\",\"ticker\":\"VEEV\",\"name\":\"Veeva Systems Inc.\",\"when\":\"After the close\",\"marketCap\":43020800000,\"epsForecast\":\"$1.68\",\"quarter\":\"Oct/2026\",\"lastYearEps\":\"$1.42\"},{\"date\":\"2026-12-04\",\"symbol\":\"US:KR\",\"ticker\":\"KR\",\"name\":\"Kroger Company (The)\",\"when\":\"Before the open\",\"marketCap\":39161938000,\"epsForecast\":\"$1.17\",\"quarter\":\"Oct/2026\",\"lastYearEps\":\"$1.05\"},{\"date\":\"2026-12-04\",\"symbol\":\"US:DG\",\"ticker\":\"DG\",\"name\":\"Dollar General Corporation\",\"when\":\"Before the open\",\"marketCap\":29657516000,\"epsForecast\":\"$1.40\",\"quarter\":\"Oct/2026\",\"lastYearEps\":\"$1.28\"},{\"date\":\"2026-12-04\",\"symbol\":\"US:ULTA\",\"ticker\":\"ULTA\",\"name\":\"Ulta Beauty, Inc.\",\"when\":\"After the close\",\"marketCap\":27563175900,\"epsForecast\":\"$5.71\",\"quarter\":\"Oct/2026\",\"lastYearEps\":\"$5.14\"},{\"date\":\"2026-12-04\",\"symbol\":\"US:IOT\",\"ticker\":\"IOT\",\"name\":\"Samsara Inc.\",\"when\":\"After the close\",\"marketCap\":23711154200,\"epsForecast\":\"$0.03\",\"quarter\":\"Oct/2026\",\"lastYearEps\":\"$0.01\"},{\"date\":\"2026-12-07\",\"symbol\":\"US:RY\",\"ticker\":\"RY\",\"name\":\"Royal Bank Of Canada\",\"when\":\"Before the open\",\"marketCap\":256750928000,\"epsForecast\":\"$2.94\",\"quarter\":\"Oct/2026\",\"lastYearEps\":\"$2.76\"},{\"date\":\"2026-12-07\",\"symbol\":\"US:TD\",\"ticker\":\"TD\",\"name\":\"Toronto Dominion Bank (The)\",\"when\":\"Before the open\",\"marketCap\":188289434000,\"epsForecast\":\"$1.76\",\"quarter\":\"Oct/2026\",\"lastYearEps\":\"$1.57\"},{\"date\":\"2026-12-07\",\"symbol\":\"US:CM\",\"ticker\":\"CM\",\"name\":\"Canadian Imperial Bank of Commerce\",\"when\":\"Before the open\",\"marketCap\":93759799000,\"epsForecast\":\"$1.73\",\"quarter\":\"Oct/2026\",\"lastYearEps\":\"$1.57\"},{\"date\":\"2026-12-07\",\"symbol\":\"US:VEEV\",\"ticker\":\"VEEV\",\"name\":\"Veeva Systems Inc.\",\"when\":\"After the close\",\"marketCap\":43020800000,\"epsForecast\":\"$1.68\",\"quarter\":\"Oct/2026\",\"lastYearEps\":\"$1.42\"},{\"date\":\"2026-12-07\",\"symbol\":\"US:KR\",\"ticker\":\"KR\",\"name\":\"Kroger Company (The)\",\"when\":\"Before the open\",\"marketCap\":39161938000,\"epsForecast\":\"$1.17\",\"quarter\":\"Oct/2026\",\"lastYearEps\":\"$1.05\"},{\"date\":\"2026-12-07\",\"symbol\":\"US:DG\",\"ticker\":\"DG\",\"name\":\"Dollar General Corporation\",\"when\":\"Before the open\",\"marketCap\":29657516000,\"epsForecast\":\"$1.40\",\"quarter\":\"Oct/2026\",\"lastYearEps\":\"$1.28\"},{\"date\":\"2026-12-07\",\"symbol\":\"US:ULTA\",\"ticker\":\"ULTA\",\"name\":\"Ulta Beauty, Inc.\",\"when\":\"After the close\",\"marketCap\":27563175900,\"epsForecast\":\"$5.71\",\"quarter\":\"Oct/2026\",\"lastYearEps\":\"$5.14\"},{\"date\":\"2026-12-07\",\"symbol\":\"US:IOT\",\"ticker\":\"IOT\",\"name\":\"Samsara Inc.\",\"when\":\"After the close\",\"marketCap\":23711154200,\"epsForecast\":\"$0.03\",\"quarter\":\"Oct/2026\",\"lastYearEps\":\"$0.01\"}]",
+   "requests": [
+    {
+     "url": "api.nasdaq.com/api/calendar/earnings?date=2026-12-03",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": "https://www.nasdaq.com",
+     "referer": "https://www.nasdaq.com/"
+    },
+    {
+     "url": "api.nasdaq.com/api/calendar/earnings?date=2026-12-04",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": "https://www.nasdaq.com",
+     "referer": "https://www.nasdaq.com/"
+    },
+    {
+     "url": "api.nasdaq.com/api/calendar/earnings?date=2026-12-07",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": "https://www.nasdaq.com",
+     "referer": "https://www.nasdaq.com/"
+    }
+   ]
+  },
+  {
+   "name": "earnings: again within the cache lifetime",
+   "result": "[{\"date\":\"2026-12-03\",\"symbol\":\"US:RY\",\"ticker\":\"RY\",\"name\":\"Royal Bank Of Canada\",\"when\":\"Before the open\",\"marketCap\":256750928000,\"epsForecast\":\"$2.94\",\"quarter\":\"Oct/2026\",\"lastYearEps\":\"$2.76\"},{\"date\":\"2026-12-03\",\"symbol\":\"US:TD\",\"ticker\":\"TD\",\"name\":\"Toronto Dominion Bank (The)\",\"when\":\"Before the open\",\"marketCap\":188289434000,\"epsForecast\":\"$1.76\",\"quarter\":\"Oct/2026\",\"lastYearEps\":\"$1.57\"},{\"date\":\"2026-12-03\",\"symbol\":\"US:CM\",\"ticker\":\"CM\",\"name\":\"Canadian Imperial Bank of Commerce\",\"when\":\"Before the open\",\"marketCap\":93759799000,\"epsForecast\":\"$1.73\",\"quarter\":\"Oct/2026\",\"lastYearEps\":\"$1.57\"},{\"date\":\"2026-12-03\",\"symbol\":\"US:VEEV\",\"ticker\":\"VEEV\",\"name\":\"Veeva Systems Inc.\",\"when\":\"After the close\",\"marketCap\":43020800000,\"epsForecast\":\"$1.68\",\"quarter\":\"Oct/2026\",\"lastYearEps\":\"$1.42\"},{\"date\":\"2026-12-03\",\"symbol\":\"US:KR\",\"ticker\":\"KR\",\"name\":\"Kroger Company (The)\",\"when\":\"Before the open\",\"marketCap\":39161938000,\"epsForecast\":\"$1.17\",\"quarter\":\"Oct/2026\",\"lastYearEps\":\"$1.05\"},{\"date\":\"2026-12-03\",\"symbol\":\"US:DG\",\"ticker\":\"DG\",\"name\":\"Dollar General Corporation\",\"when\":\"Before the open\",\"marketCap\":29657516000,\"epsForecast\":\"$1.40\",\"quarter\":\"Oct/2026\",\"lastYearEps\":\"$1.28\"},{\"date\":\"2026-12-03\",\"symbol\":\"US:ULTA\",\"ticker\":\"ULTA\",\"name\":\"Ulta Beauty, Inc.\",\"when\":\"After the close\",\"marketCap\":27563175900,\"epsForecast\":\"$5.71\",\"quarter\":\"Oct/2026\",\"lastYearEps\":\"$5.14\"},{\"date\":\"2026-12-03\",\"symbol\":\"US:IOT\",\"ticker\":\"IOT\",\"name\":\"Samsara Inc.\",\"when\":\"After the close\",\"marketCap\":23711154200,\"epsForecast\":\"$0.03\",\"quarter\":\"Oct/2026\",\"lastYearEps\":\"$0.01\"},{\"date\":\"2026-12-04\",\"symbol\":\"US:RY\",\"ticker\":\"RY\",\"name\":\"Royal Bank Of Canada\",\"when\":\"Before the open\",\"marketCap\":256750928000,\"epsForecast\":\"$2.94\",\"quarter\":\"Oct/2026\",\"lastYearEps\":\"$2.76\"},{\"date\":\"2026-12-04\",\"symbol\":\"US:TD\",\"ticker\":\"TD\",\"name\":\"Toronto Dominion Bank (The)\",\"when\":\"Before the open\",\"marketCap\":188289434000,\"epsForecast\":\"$1.76\",\"quarter\":\"Oct/2026\",\"lastYearEps\":\"$1.57\"},{\"date\":\"2026-12-04\",\"symbol\":\"US:CM\",\"ticker\":\"CM\",\"name\":\"Canadian Imperial Bank of Commerce\",\"when\":\"Before the open\",\"marketCap\":93759799000,\"epsForecast\":\"$1.73\",\"quarter\":\"Oct/2026\",\"lastYearEps\":\"$1.57\"},{\"date\":\"2026-12-04\",\"symbol\":\"US:VEEV\",\"ticker\":\"VEEV\",\"name\":\"Veeva Systems Inc.\",\"when\":\"After the close\",\"marketCap\":43020800000,\"epsForecast\":\"$1.68\",\"quarter\":\"Oct/2026\",\"lastYearEps\":\"$1.42\"},{\"date\":\"2026-12-04\",\"symbol\":\"US:KR\",\"ticker\":\"KR\",\"name\":\"Kroger Company (The)\",\"when\":\"Before the open\",\"marketCap\":39161938000,\"epsForecast\":\"$1.17\",\"quarter\":\"Oct/2026\",\"lastYearEps\":\"$1.05\"},{\"date\":\"2026-12-04\",\"symbol\":\"US:DG\",\"ticker\":\"DG\",\"name\":\"Dollar General Corporation\",\"when\":\"Before the open\",\"marketCap\":29657516000,\"epsForecast\":\"$1.40\",\"quarter\":\"Oct/2026\",\"lastYearEps\":\"$1.28\"},{\"date\":\"2026-12-04\",\"symbol\":\"US:ULTA\",\"ticker\":\"ULTA\",\"name\":\"Ulta Beauty, Inc.\",\"when\":\"After the close\",\"marketCap\":27563175900,\"epsForecast\":\"$5.71\",\"quarter\":\"Oct/2026\",\"lastYearEps\":\"$5.14\"},{\"date\":\"2026-12-04\",\"symbol\":\"US:IOT\",\"ticker\":\"IOT\",\"name\":\"Samsara Inc.\",\"when\":\"After the close\",\"marketCap\":23711154200,\"epsForecast\":\"$0.03\",\"quarter\":\"Oct/2026\",\"lastYearEps\":\"$0.01\"}]",
+   "requests": []
+  },
+  {
+   "name": "earnings: edge rows, failing days",
+   "result": "[{\"date\":\"2026-12-04\",\"symbol\":\"US:AAA\",\"ticker\":\"AAA\",\"name\":\"A Co\",\"when\":\"After the close\",\"marketCap\":1234.5,\"epsForecast\":\"$0.10\",\"quarter\":\"Dec/2026\",\"lastYearEps\":\"($0.05)\"},{\"date\":\"2026-12-04\",\"symbol\":\"US:BBB\",\"ticker\":\"BBB\",\"when\":\"Time not given\",\"marketCap\":null,\"epsForecast\":\"\",\"quarter\":\"\",\"lastYearEps\":\"\"},{\"date\":\"2026-12-04\",\"symbol\":\"US:CCC\",\"ticker\":\"CCC\",\"when\":\"Time not given\",\"marketCap\":12345,\"epsForecast\":\"\",\"quarter\":\"x\",\"lastYearEps\":\"\"},{\"date\":\"2026-12-04\",\"symbol\":\"US:DDD\",\"ticker\":\"DDD\",\"name\":null,\"when\":\"Time not given\",\"marketCap\":1500,\"epsForecast\":\"\",\"quarter\":\"\",\"lastYearEps\":\"\"},{\"date\":\"2026-12-04\",\"symbol\":\"US:EEE\",\"ticker\":\"EEE\",\"when\":\"Before the open\",\"marketCap\":-7,\"epsForecast\":\"\",\"quarter\":\"\",\"lastYearEps\":\"\"},{\"date\":\"2026-12-04\",\"symbol\":\"US:FFF\",\"ticker\":\"FFF\",\"when\":\"Time not given\",\"marketCap\":null,\"epsForecast\":\"\",\"quarter\":\"\",\"lastYearEps\":\"\"},{\"date\":\"2026-12-04\",\"symbol\":\"US:undefined\",\"when\":\"Time not given\",\"marketCap\":0.5,\"epsForecast\":\"\",\"quarter\":\"\",\"lastYearEps\":\"\"},{\"date\":\"2026-12-10\",\"symbol\":\"US:AAA\",\"ticker\":\"AAA\",\"name\":\"A Co\",\"when\":\"After the close\",\"marketCap\":1234.5,\"epsForecast\":\"$0.10\",\"quarter\":\"Dec/2026\",\"lastYearEps\":\"($0.05)\"},{\"date\":\"2026-12-10\",\"symbol\":\"US:BBB\",\"ticker\":\"BBB\",\"when\":\"Time not given\",\"marketCap\":null,\"epsForecast\":\"\",\"quarter\":\"\",\"lastYearEps\":\"\"},{\"date\":\"2026-12-10\",\"symbol\":\"US:CCC\",\"ticker\":\"CCC\",\"when\":\"Time not given\",\"marketCap\":12345,\"epsForecast\":\"\",\"quarter\":\"x\",\"lastYearEps\":\"\"},{\"date\":\"2026-12-10\",\"symbol\":\"US:DDD\",\"ticker\":\"DDD\",\"name\":null,\"when\":\"Time not given\",\"marketCap\":1500,\"epsForecast\":\"\",\"quarter\":\"\",\"lastYearEps\":\"\"},{\"date\":\"2026-12-10\",\"symbol\":\"US:EEE\",\"ticker\":\"EEE\",\"when\":\"Before the open\",\"marketCap\":-7,\"epsForecast\":\"\",\"quarter\":\"\",\"lastYearEps\":\"\"},{\"date\":\"2026-12-10\",\"symbol\":\"US:FFF\",\"ticker\":\"FFF\",\"when\":\"Time not given\",\"marketCap\":null,\"epsForecast\":\"\",\"quarter\":\"\",\"lastYearEps\":\"\"},{\"date\":\"2026-12-10\",\"symbol\":\"US:undefined\",\"when\":\"Time not given\",\"marketCap\":0.5,\"epsForecast\":\"\",\"quarter\":\"\",\"lastYearEps\":\"\"}]",
+   "requests": [
+    {
+     "url": "api.nasdaq.com/api/calendar/earnings?date=2026-12-04",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": "https://www.nasdaq.com",
+     "referer": "https://www.nasdaq.com/"
+    },
+    {
+     "url": "api.nasdaq.com/api/calendar/earnings?date=2026-12-07",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": "https://www.nasdaq.com",
+     "referer": "https://www.nasdaq.com/"
+    },
+    {
+     "url": "api.nasdaq.com/api/calendar/earnings?date=2026-12-08",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": "https://www.nasdaq.com",
+     "referer": "https://www.nasdaq.com/"
+    },
+    {
+     "url": "api.nasdaq.com/api/calendar/earnings?date=2026-12-09",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": "https://www.nasdaq.com",
+     "referer": "https://www.nasdaq.com/"
+    },
+    {
+     "url": "api.nasdaq.com/api/calendar/earnings?date=2026-12-10",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": "https://www.nasdaq.com",
+     "referer": "https://www.nasdaq.com/"
+    }
+   ]
+  },
+  {
+   "name": "earnings: more than ten days, Saturday start",
+   "result": "[]",
+   "requests": [
+    {
+     "url": "api.nasdaq.com/api/calendar/earnings?date=2026-12-07",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": "https://www.nasdaq.com",
+     "referer": "https://www.nasdaq.com/"
+    },
+    {
+     "url": "api.nasdaq.com/api/calendar/earnings?date=2026-12-08",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": "https://www.nasdaq.com",
+     "referer": "https://www.nasdaq.com/"
+    },
+    {
+     "url": "api.nasdaq.com/api/calendar/earnings?date=2026-12-09",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": "https://www.nasdaq.com",
+     "referer": "https://www.nasdaq.com/"
+    },
+    {
+     "url": "api.nasdaq.com/api/calendar/earnings?date=2026-12-10",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": "https://www.nasdaq.com",
+     "referer": "https://www.nasdaq.com/"
+    },
+    {
+     "url": "api.nasdaq.com/api/calendar/earnings?date=2026-12-11",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": "https://www.nasdaq.com",
+     "referer": "https://www.nasdaq.com/"
+    },
+    {
+     "url": "api.nasdaq.com/api/calendar/earnings?date=2026-12-14",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": "https://www.nasdaq.com",
+     "referer": "https://www.nasdaq.com/"
+    },
+    {
+     "url": "api.nasdaq.com/api/calendar/earnings?date=2026-12-15",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": "https://www.nasdaq.com",
+     "referer": "https://www.nasdaq.com/"
+    },
+    {
+     "url": "api.nasdaq.com/api/calendar/earnings?date=2026-12-16",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": "https://www.nasdaq.com",
+     "referer": "https://www.nasdaq.com/"
+    },
+    {
+     "url": "api.nasdaq.com/api/calendar/earnings?date=2026-12-17",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": "https://www.nasdaq.com",
+     "referer": "https://www.nasdaq.com/"
+    },
+    {
+     "url": "api.nasdaq.com/api/calendar/earnings?date=2026-12-18",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": "https://www.nasdaq.com",
+     "referer": "https://www.nasdaq.com/"
+    }
+   ]
+  },
+  {
+   "name": "earnings: less than one day",
+   "result": "[{\"date\":\"2026-12-08\",\"symbol\":\"US:RY\",\"ticker\":\"RY\",\"name\":\"Royal Bank Of Canada\",\"when\":\"Before the open\",\"marketCap\":256750928000,\"epsForecast\":\"$2.94\",\"quarter\":\"Oct/2026\",\"lastYearEps\":\"$2.76\"},{\"date\":\"2026-12-08\",\"symbol\":\"US:TD\",\"ticker\":\"TD\",\"name\":\"Toronto Dominion Bank (The)\",\"when\":\"Before the open\",\"marketCap\":188289434000,\"epsForecast\":\"$1.76\",\"quarter\":\"Oct/2026\",\"lastYearEps\":\"$1.57\"},{\"date\":\"2026-12-08\",\"symbol\":\"US:CM\",\"ticker\":\"CM\",\"name\":\"Canadian Imperial Bank of Commerce\",\"when\":\"Before the open\",\"marketCap\":93759799000,\"epsForecast\":\"$1.73\",\"quarter\":\"Oct/2026\",\"lastYearEps\":\"$1.57\"},{\"date\":\"2026-12-08\",\"symbol\":\"US:VEEV\",\"ticker\":\"VEEV\",\"name\":\"Veeva Systems Inc.\",\"when\":\"After the close\",\"marketCap\":43020800000,\"epsForecast\":\"$1.68\",\"quarter\":\"Oct/2026\",\"lastYearEps\":\"$1.42\"},{\"date\":\"2026-12-08\",\"symbol\":\"US:KR\",\"ticker\":\"KR\",\"name\":\"Kroger Company (The)\",\"when\":\"Before the open\",\"marketCap\":39161938000,\"epsForecast\":\"$1.17\",\"quarter\":\"Oct/2026\",\"lastYearEps\":\"$1.05\"},{\"date\":\"2026-12-08\",\"symbol\":\"US:DG\",\"ticker\":\"DG\",\"name\":\"Dollar General Corporation\",\"when\":\"Before the open\",\"marketCap\":29657516000,\"epsForecast\":\"$1.40\",\"quarter\":\"Oct/2026\",\"lastYearEps\":\"$1.28\"},{\"date\":\"2026-12-08\",\"symbol\":\"US:ULTA\",\"ticker\":\"ULTA\",\"name\":\"Ulta Beauty, Inc.\",\"when\":\"After the close\",\"marketCap\":27563175900,\"epsForecast\":\"$5.71\",\"quarter\":\"Oct/2026\",\"lastYearEps\":\"$5.14\"},{\"date\":\"2026-12-08\",\"symbol\":\"US:IOT\",\"ticker\":\"IOT\",\"name\":\"Samsara Inc.\",\"when\":\"After the close\",\"marketCap\":23711154200,\"epsForecast\":\"$0.03\",\"quarter\":\"Oct/2026\",\"lastYearEps\":\"$0.01\"}]",
+   "requests": [
+    {
+     "url": "api.nasdaq.com/api/calendar/earnings?date=2026-12-08",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": "https://www.nasdaq.com",
+     "referer": "https://www.nasdaq.com/"
+    }
+   ]
+  },
+  {
+   "name": "dividends: live sample",
+   "result": "[{\"date\":\"2026-12-09\",\"symbol\":\"US:CCBG\",\"ticker\":\"CCBG\",\"name\":\"Capital City Bank Group Common Stock\",\"exDate\":\"12/03/2026\",\"payDate\":\"12/17/2026\",\"recordDate\":\"12/03/2026\",\"amount\":0.28,\"annual\":1.08},{\"date\":\"2026-12-09\",\"symbol\":\"US:CURI\",\"ticker\":\"CURI\",\"name\":\"CuriosityStream Inc. Class A Common Stock\",\"exDate\":\"12/03/2026\",\"payDate\":\"12/15/2026\",\"recordDate\":\"12/03/2026\",\"amount\":0.085,\"annual\":0.34},{\"date\":\"2026-12-09\",\"symbol\":\"US:CHAD\",\"ticker\":\"CHAD\",\"name\":\"DeFi Development Corp. Variable Rate Series C Perpetual Preferred Stock\",\"exDate\":\"12/03/2026\",\"payDate\":\"12/04/2026\",\"recordDate\":\"12/03/2026\",\"amount\":0.0053,\"annual\":1.3197},{\"date\":\"2026-12-09\",\"symbol\":\"US:GRFS\",\"ticker\":\"GRFS\",\"name\":\"Grifols, S.A. American Depositary Shares\",\"exDate\":\"12/03/2026\",\"payDate\":\"12/11/2026\",\"recordDate\":\"12/03/2026\",\"amount\":0.168574,\"annual\":0},{\"date\":\"2026-12-09\",\"symbol\":\"US:LIN\",\"ticker\":\"LIN\",\"name\":\"Linde plc Ordinary Shares\",\"exDate\":\"12/03/2026\",\"payDate\":\"12/17/2026\",\"recordDate\":\"12/03/2026\",\"amount\":1.6,\"annual\":6.4},{\"date\":\"2026-12-09\",\"symbol\":\"US:NESR\",\"ticker\":\"NESR\",\"name\":\"National Energy Services Reunited Corp Ordinary Shares\",\"exDate\":\"12/03/2026\",\"payDate\":\"12/10/2026\",\"recordDate\":\"12/03/2026\",\"amount\":0.1,\"annual\":0},{\"date\":\"2026-12-09\",\"symbol\":\"US:NTES\",\"ticker\":\"NTES\",\"name\":\"NetEase, Inc. American Depositary Shares\",\"exDate\":\"12/03/2026\",\"payDate\":\"12/17/2026\",\"recordDate\":\"12/03/2026\",\"amount\":0.585,\"annual\":1.92},{\"date\":\"2026-12-09\",\"symbol\":\"US:PEBK\",\"ticker\":\"PEBK\",\"name\":\"Peoples Bancorp of North Carolina, Inc. Common Stock\",\"exDate\":\"12/03/2026\",\"payDate\":\"12/15/2026\",\"recordDate\":\"12/03/2026\",\"amount\":0.21,\"annual\":0.84},{\"date\":\"2026-12-10\",\"symbol\":\"US:CCBG\",\"ticker\":\"CCBG\",\"name\":\"Capital City Bank Group Common Stock\",\"exDate\":\"12/03/2026\",\"payDate\":\"12/17/2026\",\"recordDate\":\"12/03/2026\",\"amount\":0.28,\"annual\":1.08},{\"date\":\"2026-12-10\",\"symbol\":\"US:CURI\",\"ticker\":\"CURI\",\"name\":\"CuriosityStream Inc. Class A Common Stock\",\"exDate\":\"12/03/2026\",\"payDate\":\"12/15/2026\",\"recordDate\":\"12/03/2026\",\"amount\":0.085,\"annual\":0.34},{\"date\":\"2026-12-10\",\"symbol\":\"US:CHAD\",\"ticker\":\"CHAD\",\"name\":\"DeFi Development Corp. Variable Rate Series C Perpetual Preferred Stock\",\"exDate\":\"12/03/2026\",\"payDate\":\"12/04/2026\",\"recordDate\":\"12/03/2026\",\"amount\":0.0053,\"annual\":1.3197},{\"date\":\"2026-12-10\",\"symbol\":\"US:GRFS\",\"ticker\":\"GRFS\",\"name\":\"Grifols, S.A. American Depositary Shares\",\"exDate\":\"12/03/2026\",\"payDate\":\"12/11/2026\",\"recordDate\":\"12/03/2026\",\"amount\":0.168574,\"annual\":0},{\"date\":\"2026-12-10\",\"symbol\":\"US:LIN\",\"ticker\":\"LIN\",\"name\":\"Linde plc Ordinary Shares\",\"exDate\":\"12/03/2026\",\"payDate\":\"12/17/2026\",\"recordDate\":\"12/03/2026\",\"amount\":1.6,\"annual\":6.4},{\"date\":\"2026-12-10\",\"symbol\":\"US:NESR\",\"ticker\":\"NESR\",\"name\":\"National Energy Services Reunited Corp Ordinary Shares\",\"exDate\":\"12/03/2026\",\"payDate\":\"12/10/2026\",\"recordDate\":\"12/03/2026\",\"amount\":0.1,\"annual\":0},{\"date\":\"2026-12-10\",\"symbol\":\"US:NTES\",\"ticker\":\"NTES\",\"name\":\"NetEase, Inc. American Depositary Shares\",\"exDate\":\"12/03/2026\",\"payDate\":\"12/17/2026\",\"recordDate\":\"12/03/2026\",\"amount\":0.585,\"annual\":1.92},{\"date\":\"2026-12-10\",\"symbol\":\"US:PEBK\",\"ticker\":\"PEBK\",\"name\":\"Peoples Bancorp of North Carolina, Inc. Common Stock\",\"exDate\":\"12/03/2026\",\"payDate\":\"12/15/2026\",\"recordDate\":\"12/03/2026\",\"amount\":0.21,\"annual\":0.84}]",
+   "requests": [
+    {
+     "url": "api.nasdaq.com/api/calendar/dividends?date=2026-12-09",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": "https://www.nasdaq.com",
+     "referer": "https://www.nasdaq.com/"
+    },
+    {
+     "url": "api.nasdaq.com/api/calendar/dividends?date=2026-12-10",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": "https://www.nasdaq.com",
+     "referer": "https://www.nasdaq.com/"
+    }
+   ]
+  },
+  {
+   "name": "dividends: edge rows",
+   "result": "[{\"date\":\"2026-12-10\",\"symbol\":\"US:XC\",\"ticker\":\"XC\",\"name\":\"X Corp\",\"exDate\":\"12/03/2026\",\"payDate\":\"12/17/2026\",\"recordDate\":null,\"amount\":0.24,\"annual\":0.96},{\"date\":\"2026-12-10\",\"symbol\":\"US:YY\",\"ticker\":\"YY\"},{\"date\":\"2026-12-10\",\"symbol\":\"US:7\",\"ticker\":7,\"amount\":\"0.1\"}]",
+   "requests": [
+    {
+     "url": "api.nasdaq.com/api/calendar/dividends?date=2026-12-10",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": "https://www.nasdaq.com",
+     "referer": "https://www.nasdaq.com/"
+    },
+    {
+     "url": "api.nasdaq.com/api/calendar/dividends?date=2026-12-11",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": "https://www.nasdaq.com",
+     "referer": "https://www.nasdaq.com/"
+    }
+   ]
+  },
+  {
+   "name": "news: AAPL live sample",
+   "resolved": {
+    "id": "US:AAPL",
+    "exchange": "US",
+    "ticker": "AAPL"
+   },
+   "result": "{\"items\":[{\"title\":\"Only Two \\\"Magnificent Seven\\\" Stocks Are Beating the S&P 500 This Year. Are the Losers Smart Buys Now?\",\"url\":\"https://www.nasdaq.com/articles/only-two-magnificent-seven-stocks-are-beating-sp-500-year-are-losers-smart-buys-now\",\"source\":\"The Motley Fool\",\"time\":1796187600000,\"ago\":\"3 hours ago\",\"summary\":\"Key PointsApple has done well because it isn't spending big on AI.\"},{\"title\":\"Remembering Warren Buffett: Invaluable Lessons Every Investor Can Carry Into 2027\",\"url\":\"https://www.nasdaq.com/articles/remembering-warren-buffett-invaluable-lessons-every-investor-can-carry-2027\",\"source\":\"The Motley Fool\",\"time\":1796187600000,\"ago\":\"10 hours ago\",\"summary\":\"Key PointsIt took Warren Buffett decades to refine his investing skills.\"},{\"title\":\"1 Stock That Turned $10,000 Into $129,000 in 10 Years\",\"url\":\"https://www.nasdaq.com/articles/1-stock-turned-10000-129000-10-years\",\"source\":\"The Motley Fool\",\"time\":1796187600000,\"ago\":\"12 hours ago\",\"summary\":\"Key PointsApple shares have produced an impressive price return of 1,190% since late November 2016.\"},{\"title\":\"Warren Buffett's Lesson From Holding On as Apple's Stock Price Soared \",\"url\":\"https://www.nasdaq.com/articles/warren-buffetts-lesson-holding-apples-stock-price-soared\",\"source\":\"The Motley Fool\",\"time\":1796187600000,\"ago\":\"13 hours ago\",\"summary\":\"Key PointsBerkshire Hathaway made Apple its largest stock holding and kept a sizable stake even after trimming it in 2024.\"},{\"title\":\"Why Is Apple (AAPL) Up 5.8% Since Last Earnings Report?\",\"url\":\"https://www.nasdaq.com/articles/why-apple-aapl-58-last-earnings-report\",\"source\":\"Zacks\",\"time\":1796187600000,\"ago\":\"15 hours ago\",\"summary\":\"Apple (AAPL) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.\"},{\"title\":\"Recession Concerns Are Growing. Here's Why I'm Not Changing My Investing Strategy.\",\"url\":\"https://www.nasdaq.com/articles/recession-concerns-are-growing-heres-why-im-not-changing-my-investing-strategy\",\"source\":\"The Motley Fool\",\"time\":1796187600000,\"ago\":\"17 hours ago\",\"summary\":\"Key PointsPeople are not feeling good about the U.S. economy at the moment.\"}],\"note\":\"Headlines for AAPL from Nasdaq\"}",
+   "requests": [
+    {
+     "url": "api.nasdaq.com/api/news/topic/articlebysymbol?q=aapl%7Cstocks&offset=0&limit=30&fallback=true",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": "https://www.nasdaq.com",
+     "referer": "https://www.nasdaq.com/"
+    }
+   ]
+  },
+  {
+   "name": "news: SPY found under etf",
+   "resolved": {
+    "id": "US:SPY",
+    "exchange": "US",
+    "ticker": "SPY"
+   },
+   "result": "{\"items\":[{\"title\":\"Absolute\",\"url\":\"https://example.com/a\",\"source\":\"P\",\"time\":1796187600000,\"ago\":\"1 hour ago\",\"summary\":\"d\"},{\"title\":\"Relative\",\"url\":\"https://www.nasdaq.com/articles/x\",\"time\":1796137200000,\"summary\":\"\"},{\"title\":\"No url\",\"url\":\"https://www.nasdaq.comundefined\",\"time\":1783171800000,\"summary\":\"\"},{\"url\":\"https://www.nasdaq.comnull\",\"time\":null,\"summary\":\"\"},{\"title\":\"Zoned\",\"url\":\"https://www.nasdaq.comftp://x\",\"source\":null,\"time\":1796295600000,\"summary\":\"\"}],\"note\":\"Headlines for SPY from Nasdaq\"}",
+   "requests": [
+    {
+     "url": "api.nasdaq.com/api/news/topic/articlebysymbol?q=spy%7Cetf&offset=0&limit=30&fallback=true",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": "https://www.nasdaq.com",
+     "referer": "https://www.nasdaq.com/"
+    },
+    {
+     "url": "api.nasdaq.com/api/news/topic/articlebysymbol?q=spy%7Cstocks&offset=0&limit=30&fallback=true",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": "https://www.nasdaq.com",
+     "referer": "https://www.nasdaq.com/"
+    }
+   ]
+  },
+  {
+   "name": "news: nothing anywhere",
+   "resolved": {
+    "id": "US:ZZZZ",
+    "exchange": "US",
+    "ticker": "ZZZZ"
+   },
+   "result": "{\"items\":[],\"note\":\"No headlines found for ZZZZ\"}",
+   "requests": [
+    {
+     "url": "api.nasdaq.com/api/news/topic/articlebysymbol?q=zzzz%7Cetf&offset=0&limit=30&fallback=true",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": "https://www.nasdaq.com",
+     "referer": "https://www.nasdaq.com/"
+    },
+    {
+     "url": "api.nasdaq.com/api/news/topic/articlebysymbol?q=zzzz%7Cindex&offset=0&limit=30&fallback=true",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": "https://www.nasdaq.com",
+     "referer": "https://www.nasdaq.com/"
+    },
+    {
+     "url": "api.nasdaq.com/api/news/topic/articlebysymbol?q=zzzz%7Cstocks&offset=0&limit=30&fallback=true",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": "https://www.nasdaq.com",
+     "referer": "https://www.nasdaq.com/"
+    }
+   ]
+  },
+  {
+   "name": "news: rows is a string",
+   "resolved": {
+    "id": "US:QQQ",
+    "exchange": "US",
+    "ticker": "QQQ"
+   },
+   "error": {
+    "message": "rows.map is not a function",
+    "status": 0,
+    "upstream": false
+   },
+   "requests": [
+    {
+     "url": "api.nasdaq.com/api/news/topic/articlebysymbol?q=qqq%7Cstocks&offset=0&limit=30&fallback=true",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": "https://www.nasdaq.com",
+     "referer": "https://www.nasdaq.com/"
+    }
+   ]
+  },
+  {
+   "name": "news: SOL from the live feeds",
+   "resolved": {
+    "id": "BINANCE:SOLUSDT",
+    "exchange": "BINANCE",
+    "ticker": "SOLUSDT"
+   },
+   "result": "{\"items\":[{\"title\":\"Here’s what happened in crypto today\",\"url\":\"https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\",\"source\":\"Cointelegraph\",\"time\":1796277600000,\"summary\":\"Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.\"},{\"title\":\"Ex-White House crypto adviser leaves door open to partial CLARITY revival\",\"url\":\"https://cointelegraph.com/news/ex-white-house-crypto-adviser-leaves-door-open-to-partial-clarity-revival?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\",\"source\":\"Cointelegraph\",\"time\":1796276766000,\"summary\":\"Patrick Witt, who helped negotiate the CLARITY Act, said chances of shipping parts of the stalled crypto bill are “less likely than not” but not zero.\"},{\"title\":\"California becomes 14th state to sue Kalshi over sports contracts\",\"url\":\"https://cointelegraph.com/news/california-becomes-14th-state-to-sue-kalshi-over-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\",\"source\":\"Cointelegraph\",\"time\":1796262114000,\"summary\":\"California is seeking to block Kalshi’s sports contracts statewide, adding to at least 13 other states that have already brought civil cases against the company.\"},{\"title\":\"ApeCoin drops 18% after exploiter turns 1 APE into $9.9M\",\"url\":\"https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\",\"source\":\"Cointelegraph\",\"time\":1796253569000,\"summary\":\"Yuga Labs CEO Michael Figge said the attack has pushed the amount of ApeCoin in circulation past its permanent fixed supply.\"},{\"title\":\"OpenAI’s GPT-6.2 Astra Cracked the UK’s Toughest Hacking Test in Five Hours for $50\",\"url\":\"https://decrypt.co/384448/openai-gpt-6-2-astra-cracked-uk-toughest-hacking-test\",\"source\":\"Decrypt\",\"time\":1796251565000,\"summary\":\"The UK government’s toughest simulated hacking challenge took five months to build. OpenAI’s latest model beat it in just over five hours.\"},{\"title\":\"NSA Urges Immediate Switch to Post-Quantum Cryptography After AI Discoveries\",\"url\":\"https://decrypt.co/384450/nsa-urges-post-quantum-cryptography-ai-discoveries\",\"source\":\"Decrypt\",\"time\":1796249762000,\"summary\":\"The U.S. intelligence agency is accelerating its push for quantum-resistant security after AI companies privately disclosed cryptographic discoveries, though officials say existing encryption faces no immediate, widespread threat from AI.\"},{\"title\":\"Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares\",\"url\":\"https://cointelegraph.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\",\"source\":\"Cointelegraph\",\"time\":1796249088000,\"summary\":\"The digital asset manager expects Bitcoin whale buying to remain subdued until late 2027 and asset tokenization to keep expanding.\"},{\"title\":\"NSA urges immediate shift to quantum-resistant security after AI breakthroughs\",\"url\":\"https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\",\"source\":\"Cointelegraph\",\"time\":1796247970000,\"summary\":\"The NSA is calling for immediate security upgrades after AI companies made new discoveries that could put existing cryptographic systems at risk.\"},{\"title\":\"The Record Bitcoin ETF Exodus Isn’t Entirely What It Looks Like, Analysts Say\",\"url\":\"https://decrypt.co/384446/record-bitcoin-etf-exodus-isnt-entirely-what-it-looks-like-analysts\",\"source\":\"Decrypt\",\"time\":1796246164000,\"summary\":\"Glassnode and Bitfinex each estimate that roughly 40% of the record ETF outflows reflects hedge funds unwinding a market-neutral “basis trade”—mechanical deleveraging, not a bearish bet on Bitcoin.\"},{\"title\":\"Perplexity Fended Off an Autonomous AI Hacker Using Its Own AI\",\"url\":\"https://decrypt.co/384444/perplexity-fended-off-autonomous-ai-hacker-using-ai\",\"source\":\"Decrypt\",\"time\":1796243764000,\"summary\":\"The AI search company says its security controls blocked an automated campaign seeking access to advanced AI models, but two other companies weren't as fortunate, according to its own investigation.\"},{\"title\":\"Bernie Sanders Calls AI a ‘National Emergency’, Demands Ban on Superintelligence\",\"url\":\"https://decrypt.co/384441/bernie-sanders-ai-national-emergency-demands-ban-superintelligence\",\"source\":\"Decrypt\",\"time\":1796239083000,\"summary\":\"The Vermont senator wants to halt advanced AI development and permanently outlaw superintelligence, as some of the industry's biggest names acknowledge the risks of building machines smarter than humans.\"},{\"title\":\"Why the Clock Is Ticking on Trump's SEC Picks That Could Cement Crypto’s Rules\",\"url\":\"https://decrypt.co/384439/clock-ticking-trump-sec-picks-cement-crypto-rules\",\"source\":\"Decrypt\",\"time\":1796236563000,\"summary\":\"Committee votes advanced Trump’s SEC and CFTC picks, but the full Senate must confirm all four before the new Congress convenes in January—or the process resets, leaving crypto’s rulemakers short-staffed.\"}],\"note\":\"Few headlines mention SOL right now, so these are the latest crypto headlines\"}",
+   "requests": [
+    {
+     "url": "cointelegraph.com/rss",
+     "ua": "Mozilla/5.0 QuantTerminal",
+     "origin": null,
+     "referer": null
+    },
+    {
+     "url": "decrypt.co/feed",
+     "ua": "Mozilla/5.0 QuantTerminal",
+     "origin": null,
+     "referer": null
+    }
+   ]
+  },
+  {
+   "name": "news: BTC from hand-made feeds",
+   "resolved": {
+    "id": "KRAKEN:XBTUSD",
+    "exchange": "KRAKEN",
+    "ticker": "XBTUSD"
+   },
+   "result": "{\"items\":[{\"title\":\"Decrypt: XBT is old BTC\",\"url\":\"\",\"source\":\"Decrypt\",\"time\":1796277600000,\"summary\":\"spaced\"},{\"title\":\"Bitcoin & friends: BTC rallies\",\"url\":\"https://ex.com/1\",\"source\":\"Cointelegraph\",\"time\":1796251565000,\"summary\":\"Big \\\"news\\\" for 'btc' &amp; more\"},{\"title\":\"Typed title about ethereum\",\"url\":\"https://ex.com/4\",\"source\":\"Cointelegraph\",\"time\":1796205600000,\"summary\":\"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in volupt\"},{\"title\":\"Same time A\",\"url\":\"\",\"source\":\"Cointelegraph\",\"time\":1796101200000,\"summary\":\"\"},{\"title\":\"Same time B\",\"url\":\"\",\"source\":\"Cointelegraph\",\"time\":1796101200000,\"summary\":\"\"},{\"title\":\"newcoin listed\",\"url\":\"\",\"source\":\"Decrypt\",\"time\":1796083200000,\"summary\":\"\"},{\"title\":\"No date here\",\"url\":\"https://ex.com/2\",\"source\":\"Cointelegraph\",\"time\":null,\"summary\":\"plain text\"},{\"title\":\"Bitcoiners say hi\",\"url\":\"\",\"source\":\"Cointelegraph\",\"time\":null,\"summary\":\"\"}],\"note\":\"Few headlines mention BTC right now, so these are the latest crypto headlines\"}",
+   "requests": [
+    {
+     "url": "cointelegraph.com/rss",
+     "ua": "Mozilla/5.0 QuantTerminal",
+     "origin": null,
+     "referer": null
+    },
+    {
+     "url": "decrypt.co/feed",
+     "ua": "Mozilla/5.0 QuantTerminal",
+     "origin": null,
+     "referer": null
+    }
+   ]
+  },
+  {
+   "name": "news: an unknown coin, one feed down",
+   "resolved": {
+    "id": "BINANCE:NEWCOINUSDT",
+    "exchange": "BINANCE",
+    "ticker": "NEWCOINUSDT"
+   },
+   "result": "{\"items\":[{\"title\":\"Decrypt: XBT is old BTC\",\"url\":\"\",\"source\":\"Decrypt\",\"time\":1796277600000,\"summary\":\"spaced\"},{\"title\":\"newcoin listed\",\"url\":\"\",\"source\":\"Decrypt\",\"time\":1796083200000,\"summary\":\"\"}],\"note\":\"Few headlines mention NEWCOIN right now, so these are the latest crypto headlines\"}",
+   "requests": [
+    {
+     "url": "cointelegraph.com/rss",
+     "ua": "Mozilla/5.0 QuantTerminal",
+     "origin": null,
+     "referer": null
+    },
+    {
+     "url": "decrypt.co/feed",
+     "ua": "Mozilla/5.0 QuantTerminal",
+     "origin": null,
+     "referer": null
+    }
+   ]
+  },
+  {
+   "name": "news: forex",
+   "resolved": {
+    "id": "FX:EURUSD",
+    "exchange": "FX",
+    "ticker": "EURUSD"
+   },
+   "result": "{\"items\":[],\"note\":\"Headlines are available for crypto and US stocks.\"}",
+   "requests": []
+  },
+  {
+   "name": "financials: AAPL annual live sample",
+   "resolved": {
+    "id": "US:AAPL",
+    "exchange": "US",
+    "ticker": "AAPL"
+   },
+   "result": "{\"symbol\":\"US:AAPL\",\"frequency\":\"annual\",\"stats\":[{\"label\":\"Exchange\",\"value\":\"NASDAQ-GS\"},{\"label\":\"Sector\",\"value\":\"Technology\"},{\"label\":\"Industry\",\"value\":\"Computer Manufacturing\"},{\"label\":\"1 Year Target\",\"value\":\"$360.00\"},{\"label\":\"Share Volume\",\"value\":\"30,797,279.193033\"},{\"label\":\"Previous Close\",\"value\":\"$351.19\"},{\"label\":\"52 Week High/Low\",\"value\":\"$360.83/$243.42\"},{\"label\":\"Market Cap\",\"value\":\"5,100,069,272,900\"},{\"label\":\"Annualized Dividend\",\"value\":\"$1.08\"},{\"label\":\"Ex Dividend Date\",\"value\":\"Nov 12, 2026\"},{\"label\":\"Dividend Pay Date\",\"value\":\"Nov 16, 2026\"},{\"label\":\"Current Yield\",\"value\":\"0.31%\"}],\"nextEarnings\":\"Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.\",\"income\":{\"periods\":[\"9/26/2026\",\"9/27/2025\",\"9/28/2024\",\"9/30/2023\"],\"rows\":[{\"label\":\"Total Revenue\",\"values\":[\"$478,834,000\",\"$416,161,000\",\"$391,035,000\",\"$383,285,000\"]},{\"label\":\"Cost of Revenue\",\"values\":[\"$245,232,000\",\"$220,960,000\",\"$210,352,000\",\"$214,137,000\"]},{\"label\":\"Gross Profit\",\"values\":[\"$233,602,000\",\"$195,201,000\",\"$180,683,000\",\"$169,148,000\"]},{\"label\":\"Operating Expenses\",\"values\":[\"\",\"\",\"\",\"\"]},{\"label\":\"Research and Development\",\"values\":[\"$45,765,000\",\"$34,550,000\",\"$31,370,000\",\"$29,915,000\"]},{\"label\":\"Sales, General and Admin.\",\"values\":[\"$29,774,000\",\"$27,601,000\",\"$26,097,000\",\"$24,932,000\"]},{\"label\":\"Non-Recurring Items\",\"values\":[\"--\",\"--\",\"--\",\"--\"]},{\"label\":\"Other Operating Items\",\"values\":[\"--\",\"--\",\"--\",\"--\"]},{\"label\":\"Operating Income\",\"values\":[\"$158,063,000\",\"$133,050,000\",\"$123,216,000\",\"$114,301,000\"]},{\"label\":\"Add'l income/expense items\",\"values\":[\"$1,174,000\",\"-$321,000\",\"$269,000\",\"-$565,000\"]},{\"label\":\"Earnings Before Interest and Tax\",\"values\":[\"$159,237,000\",\"$132,729,000\",\"$123,485,000\",\"$113,736,000\"]},{\"label\":\"Interest Expense\",\"values\":[\"--\",\"--\",\"--\",\"--\"]},{\"label\":\"Earnings Before Tax\",\"values\":[\"$159,237,000\",\"$132,729,000\",\"$123,485,000\",\"$113,736,000\"]},{\"label\":\"Income Tax\",\"values\":[\"$27,062,000\",\"$20,719,000\",\"$29,749,000\",\"$16,741,000\"]},{\"label\":\"Minority Interest\",\"values\":[\"--\",\"--\",\"--\",\"--\"]},{\"label\":\"Equity Earnings/Loss Unconsolidated Subsidiary\",\"values\":[\"--\",\"--\",\"--\",\"--\"]},{\"label\":\"Net Income-Cont. Operations\",\"values\":[\"$132,175,000\",\"$112,010,000\",\"$93,736,000\",\"$96,995,000\"]},{\"label\":\"Net Income\",\"values\":[\"$132,175,000\",\"$112,010,000\",\"$93,736,000\",\"$96,995,000\"]},{\"label\":\"Net Income Applicable to Common Shareholders\",\"values\":[\"$132,175,000\",\"$112,010,000\",\"$93,736,000\",\"$96,995,000\"]}]},\"balance\":{\"periods\":[\"9/26/2026\",\"9/27/2025\",\"9/28/2024\",\"9/30/2023\"],\"rows\":[{\"label\":\"Current Assets\",\"values\":[\"\",\"\",\"\",\"\"]},{\"label\":\"Cash and Cash Equivalents\",\"values\":[\"$36,305,000\",\"$35,934,000\",\"$29,943,000\",\"$29,965,000\"]},{\"label\":\"Short-Term Investments\",\"values\":[\"$20,417,000\",\"$18,763,000\",\"$35,228,000\",\"$31,590,000\"]},{\"label\":\"Net Receivables\",\"values\":[\"$83,713,000\",\"$72,957,000\",\"$66,243,000\",\"$60,985,000\"]},{\"label\":\"Inventory\",\"values\":[\"$14,541,000\",\"$5,718,000\",\"$7,286,000\",\"$6,331,000\"]},{\"label\":\"Other Current Assets\",\"values\":[\"$18,881,000\",\"$14,585,000\",\"$14,287,000\",\"$14,695,000\"]},{\"label\":\"Total Current Assets\",\"values\":[\"$173,857,000\",\"$147,957,000\",\"$152,987,000\",\"$143,566,000\"]},{\"label\":\"Long-Term Assets\",\"values\":[\"\",\"\",\"\",\"\"]},{\"label\":\"Long-Term Investments\",\"values\":[\"$80,213,000\",\"$77,723,000\",\"$91,479,000\",\"$100,544,000\"]},{\"label\":\"Fixed Assets\",\"values\":[\"$52,084,000\",\"$49,834,000\",\"$45,680,000\",\"$43,715,000\"]},{\"label\":\"Goodwill\",\"values\":[\"--\",\"--\",\"--\",\"--\"]},{\"label\":\"Intangible Assets\",\"values\":[\"$20,278,000\",\"$11,093,000\",\"--\",\"--\"]},{\"label\":\"Other Assets\",\"values\":[\"$78,116,000\",\"$72,634,000\",\"$74,834,000\",\"$64,758,000\"]},{\"label\":\"Deferred Asset Charges\",\"values\":[\"--\",\"--\",\"--\",\"--\"]},{\"label\":\"Total Assets\",\"values\":[\"$404,548,000\",\"$359,241,000\",\"$364,980,000\",\"$352,583,000\"]},{\"label\":\"Current Liabilities\",\"values\":[\"\",\"\",\"\",\"\"]},{\"label\":\"Accounts Payable\",\"values\":[\"$82,252,000\",\"$69,860,000\",\"$68,960,000\",\"$62,611,000\"]},{\"label\":\"Short-Term Debt / Current Portion of Long-Term Debt\",\"values\":[\"$11,903,000\",\"$20,329,000\",\"$20,879,000\",\"$15,807,000\"]},{\"label\":\"Other Current Liabilities\",\"values\":[\"$75,760,000\",\"$75,442,000\",\"$86,553,000\",\"$66,890,000\"]},{\"label\":\"Total Current Liabilities\",\"values\":[\"$169,915,000\",\"$165,631,000\",\"$176,392,000\",\"$145,308,000\"]},{\"label\":\"Long-Term Debt\",\"values\":[\"$68,208,000\",\"$78,328,000\",\"$85,750,000\",\"$95,281,000\"]},{\"label\":\"Other Liabilities\",\"values\":[\"$54,332,000\",\"$41,549,000\",\"$45,888,000\",\"$49,848,000\"]},{\"label\":\"Deferred Liability Charges\",\"values\":[\"--\",\"--\",\"--\",\"--\"]},{\"label\":\"Misc. Stocks\",\"values\":[\"--\",\"--\",\"--\",\"--\"]},{\"label\":\"Minority Interest\",\"values\":[\"--\",\"--\",\"--\",\"--\"]},{\"label\":\"Total Liabilities\",\"values\":[\"$292,455,000\",\"$285,508,000\",\"$308,030,000\",\"$290,437,000\"]},{\"label\":\"Stock Holders Equity\",\"values\":[\"\",\"\",\"\",\"\"]},{\"label\":\"Common Stocks\",\"values\":[\"$104,815,000\",\"$93,568,000\",\"$83,276,000\",\"$73,812,000\"]},{\"label\":\"Capital Surplus\",\"values\":[\"$13,700,000\",\"-$14,264,000\",\"-$19,154,000\",\"-$214,000\"]},{\"label\":\"Retained Earnings\",\"values\":[\"--\",\"--\",\"--\",\"--\"]},{\"label\":\"Treasury Stock\",\"values\":[\"--\",\"--\",\"--\",\"--\"]},{\"label\":\"Other Equity\",\"values\":[\"-$6,422,000\",\"-$5,571,000\",\"-$7,172,000\",\"-$11,452,000\"]},{\"label\":\"Total Equity\",\"values\":[\"$112,093,000\",\"$73,733,000\",\"$56,950,000\",\"$62,146,000\"]},{\"label\":\"Total Liabilities & Equity\",\"values\":[\"$404,548,000\",\"$359,241,000\",\"$364,980,000\",\"$352,583,000\"]}]},\"cashflow\":{\"periods\":[\"9/26/2026\",\"9/27/2025\",\"9/28/2024\",\"9/30/2023\"],\"rows\":[{\"label\":\"Net Income\",\"values\":[\"$132,175,000\",\"$112,010,000\",\"$93,736,000\",\"$96,995,000\"]},{\"label\":\"Cash Flows-Operating Activities\",\"values\":[\"\",\"\",\"\",\"\"]},{\"label\":\"Depreciation\",\"values\":[\"$13,423,000\",\"$11,698,000\",\"$11,445,000\",\"$11,519,000\"]},{\"label\":\"Net Income Adjustments\",\"values\":[\"$14,357,000\",\"$12,774,000\",\"$9,422,000\",\"$8,606,000\"]},{\"label\":\"Changes in Operating Activities\",\"values\":[\"\",\"\",\"\",\"\"]},{\"label\":\"Accounts Receivable\",\"values\":[\"-$10,710,000\",\"-$7,029,000\",\"-$5,144,000\",\"-$417,000\"]},{\"label\":\"Changes in Inventories\",\"values\":[\"-$8,905,000\",\"$1,400,000\",\"-$1,046,000\",\"-$1,618,000\"]},{\"label\":\"Other Operating Activities\",\"values\":[\"-$21,117,000\",\"-$9,197,000\",\"-$11,731,000\",\"-$5,684,000\"]},{\"label\":\"Liabilities\",\"values\":[\"$25,874,000\",\"-$10,174,000\",\"$21,572,000\",\"$1,142,000\"]},{\"label\":\"Net Cash Flow-Operating\",\"values\":[\"$145,097,000\",\"$111,482,000\",\"$118,254,000\",\"$110,543,000\"]},{\"label\":\"Cash Flows-Investing Activities\",\"values\":[\"\",\"\",\"\",\"\"]},{\"label\":\"Capital Expenditures\",\"values\":[\"-$9,041,000\",\"-$12,715,000\",\"-$9,447,000\",\"-$10,959,000\"]},{\"label\":\"Investments\",\"values\":[\"-$5,850,000\",\"$29,390,000\",\"$13,690,000\",\"$16,001,000\"]},{\"label\":\"Other Investing Activities\",\"values\":[\"-$2,389,000\",\"-$1,480,000\",\"-$1,308,000\",\"-$1,337,000\"]},{\"label\":\"Net Cash Flows-Investing\",\"values\":[\"-$17,280,000\",\"$15,195,000\",\"$2,935,000\",\"$3,705,000\"]},{\"label\":\"Cash Flows-Financing Activities\",\"values\":[\"\",\"\",\"\",\"\"]},{\"label\":\"Sale and Purchase of Stock\",\"values\":[\"-$86,390,000\",\"-$90,711,000\",\"-$94,949,000\",\"-$77,550,000\"]},{\"label\":\"Net Borrowings\",\"values\":[\"-$18,307,000\",\"-$8,483,000\",\"-$5,998,000\",\"-$9,901,000\"]},{\"label\":\"Other Financing Activities\",\"values\":[\"-$7,028,000\",\"-$6,071,000\",\"-$5,802,000\",\"-$6,012,000\"]},{\"label\":\"Net Cash Flows-Financing\",\"values\":[\"-$127,446,000\",\"-$120,686,000\",\"-$121,983,000\",\"-$108,488,000\"]},{\"label\":\"Effect of Exchange Rate\",\"values\":[\"--\",\"--\",\"--\",\"--\"]},{\"label\":\"Net Cash Flow\",\"values\":[\"$371,000\",\"$5,991,000\",\"-$794,000\",\"$5,760,000\"]}]},\"ratios\":{\"periods\":[\"9/26/2026\",\"9/27/2025\",\"9/28/2024\",\"9/30/2023\"],\"rows\":[{\"label\":\"Liquidity Ratios\",\"values\":[\"\",\"\",\"\",\"\"]},{\"label\":\"Current Ratio\",\"values\":[\"102.31998%\",\"89.32929%\",\"86.73126%\",\"98.80117%\"]},{\"label\":\"Quick Ratio\",\"values\":[\"93.76218%\",\"85.87704%\",\"82.60068%\",\"94.44422%\"]},{\"label\":\"Cash Ratio\",\"values\":[\"33.38257%\",\"33.02341%\",\"36.94669%\",\"42.36174%\"]},{\"label\":\"Profitability Ratios\",\"values\":[\"\",\"\",\"\",\"\"]},{\"label\":\"Gross Margin\",\"values\":[\"48.78559%\",\"46.90516%\",\"46.20635%\",\"44.13113%\"]},{\"label\":\"Operating Margin\",\"values\":[\"33.00998%\",\"31.9708%\",\"31.51022%\",\"29.82141%\"]},{\"label\":\"Pre-Tax Margin\",\"values\":[\"33.25516%\",\"31.89367%\",\"31.57901%\",\"29.674%\"]},{\"label\":\"Profit Margin\",\"values\":[\"27.60351%\",\"26.91506%\",\"23.97126%\",\"25.30623%\"]},{\"label\":\"Pre-Tax ROE\",\"values\":[\"142.05793%\",\"180.01302%\",\"216.83055%\",\"183.01419%\"]},{\"label\":\"After Tax ROE\",\"values\":[\"117.91548%\",\"151.91298%\",\"164.5935%\",\"156.07601%\"]}]},\"note\":\"Statement figures are in thousands of US dollars, as Nasdaq reports them.\",\"source\":\"Nasdaq\"}",
+   "requests": [
+    {
+     "url": "api.nasdaq.com/api/analyst/AAPL/earnings-date",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": "https://www.nasdaq.com",
+     "referer": "https://www.nasdaq.com/"
+    },
+    {
+     "url": "api.nasdaq.com/api/company/AAPL/financials?frequency=1",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": "https://www.nasdaq.com",
+     "referer": "https://www.nasdaq.com/"
+    },
+    {
+     "url": "api.nasdaq.com/api/quote/AAPL/summary?assetclass=stocks",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": "https://www.nasdaq.com",
+     "referer": "https://www.nasdaq.com/"
+    }
+   ]
+  },
+  {
+   "name": "financials: AAPL again within the cache lifetime, other frequency",
+   "resolved": {
+    "id": "US:AAPL",
+    "exchange": "US",
+    "ticker": "AAPL"
+   },
+   "result": "{\"symbol\":\"US:AAPL\",\"frequency\":\"annual\",\"stats\":[{\"label\":\"Exchange\",\"value\":\"NASDAQ-GS\"},{\"label\":\"Sector\",\"value\":\"Technology\"},{\"label\":\"Industry\",\"value\":\"Computer Manufacturing\"},{\"label\":\"1 Year Target\",\"value\":\"$360.00\"},{\"label\":\"Share Volume\",\"value\":\"30,797,279.193033\"},{\"label\":\"Previous Close\",\"value\":\"$351.19\"},{\"label\":\"52 Week High/Low\",\"value\":\"$360.83/$243.42\"},{\"label\":\"Market Cap\",\"value\":\"5,100,069,272,900\"},{\"label\":\"Annualized Dividend\",\"value\":\"$1.08\"},{\"label\":\"Ex Dividend Date\",\"value\":\"Nov 12, 2026\"},{\"label\":\"Dividend Pay Date\",\"value\":\"Nov 16, 2026\"},{\"label\":\"Current Yield\",\"value\":\"0.31%\"}],\"nextEarnings\":\"Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.\",\"income\":{\"periods\":[\"9/26/2026\",\"9/27/2025\",\"9/28/2024\",\"9/30/2023\"],\"rows\":[{\"label\":\"Total Revenue\",\"values\":[\"$478,834,000\",\"$416,161,000\",\"$391,035,000\",\"$383,285,000\"]},{\"label\":\"Cost of Revenue\",\"values\":[\"$245,232,000\",\"$220,960,000\",\"$210,352,000\",\"$214,137,000\"]},{\"label\":\"Gross Profit\",\"values\":[\"$233,602,000\",\"$195,201,000\",\"$180,683,000\",\"$169,148,000\"]},{\"label\":\"Operating Expenses\",\"values\":[\"\",\"\",\"\",\"\"]},{\"label\":\"Research and Development\",\"values\":[\"$45,765,000\",\"$34,550,000\",\"$31,370,000\",\"$29,915,000\"]},{\"label\":\"Sales, General and Admin.\",\"values\":[\"$29,774,000\",\"$27,601,000\",\"$26,097,000\",\"$24,932,000\"]},{\"label\":\"Non-Recurring Items\",\"values\":[\"--\",\"--\",\"--\",\"--\"]},{\"label\":\"Other Operating Items\",\"values\":[\"--\",\"--\",\"--\",\"--\"]},{\"label\":\"Operating Income\",\"values\":[\"$158,063,000\",\"$133,050,000\",\"$123,216,000\",\"$114,301,000\"]},{\"label\":\"Add'l income/expense items\",\"values\":[\"$1,174,000\",\"-$321,000\",\"$269,000\",\"-$565,000\"]},{\"label\":\"Earnings Before Interest and Tax\",\"values\":[\"$159,237,000\",\"$132,729,000\",\"$123,485,000\",\"$113,736,000\"]},{\"label\":\"Interest Expense\",\"values\":[\"--\",\"--\",\"--\",\"--\"]},{\"label\":\"Earnings Before Tax\",\"values\":[\"$159,237,000\",\"$132,729,000\",\"$123,485,000\",\"$113,736,000\"]},{\"label\":\"Income Tax\",\"values\":[\"$27,062,000\",\"$20,719,000\",\"$29,749,000\",\"$16,741,000\"]},{\"label\":\"Minority Interest\",\"values\":[\"--\",\"--\",\"--\",\"--\"]},{\"label\":\"Equity Earnings/Loss Unconsolidated Subsidiary\",\"values\":[\"--\",\"--\",\"--\",\"--\"]},{\"label\":\"Net Income-Cont. Operations\",\"values\":[\"$132,175,000\",\"$112,010,000\",\"$93,736,000\",\"$96,995,000\"]},{\"label\":\"Net Income\",\"values\":[\"$132,175,000\",\"$112,010,000\",\"$93,736,000\",\"$96,995,000\"]},{\"label\":\"Net Income Applicable to Common Shareholders\",\"values\":[\"$132,175,000\",\"$112,010,000\",\"$93,736,000\",\"$96,995,000\"]}]},\"balance\":{\"periods\":[\"9/26/2026\",\"9/27/2025\",\"9/28/2024\",\"9/30/2023\"],\"rows\":[{\"label\":\"Current Assets\",\"values\":[\"\",\"\",\"\",\"\"]},{\"label\":\"Cash and Cash Equivalents\",\"values\":[\"$36,305,000\",\"$35,934,000\",\"$29,943,000\",\"$29,965,000\"]},{\"label\":\"Short-Term Investments\",\"values\":[\"$20,417,000\",\"$18,763,000\",\"$35,228,000\",\"$31,590,000\"]},{\"label\":\"Net Receivables\",\"values\":[\"$83,713,000\",\"$72,957,000\",\"$66,243,000\",\"$60,985,000\"]},{\"label\":\"Inventory\",\"values\":[\"$14,541,000\",\"$5,718,000\",\"$7,286,000\",\"$6,331,000\"]},{\"label\":\"Other Current Assets\",\"values\":[\"$18,881,000\",\"$14,585,000\",\"$14,287,000\",\"$14,695,000\"]},{\"label\":\"Total Current Assets\",\"values\":[\"$173,857,000\",\"$147,957,000\",\"$152,987,000\",\"$143,566,000\"]},{\"label\":\"Long-Term Assets\",\"values\":[\"\",\"\",\"\",\"\"]},{\"label\":\"Long-Term Investments\",\"values\":[\"$80,213,000\",\"$77,723,000\",\"$91,479,000\",\"$100,544,000\"]},{\"label\":\"Fixed Assets\",\"values\":[\"$52,084,000\",\"$49,834,000\",\"$45,680,000\",\"$43,715,000\"]},{\"label\":\"Goodwill\",\"values\":[\"--\",\"--\",\"--\",\"--\"]},{\"label\":\"Intangible Assets\",\"values\":[\"$20,278,000\",\"$11,093,000\",\"--\",\"--\"]},{\"label\":\"Other Assets\",\"values\":[\"$78,116,000\",\"$72,634,000\",\"$74,834,000\",\"$64,758,000\"]},{\"label\":\"Deferred Asset Charges\",\"values\":[\"--\",\"--\",\"--\",\"--\"]},{\"label\":\"Total Assets\",\"values\":[\"$404,548,000\",\"$359,241,000\",\"$364,980,000\",\"$352,583,000\"]},{\"label\":\"Current Liabilities\",\"values\":[\"\",\"\",\"\",\"\"]},{\"label\":\"Accounts Payable\",\"values\":[\"$82,252,000\",\"$69,860,000\",\"$68,960,000\",\"$62,611,000\"]},{\"label\":\"Short-Term Debt / Current Portion of Long-Term Debt\",\"values\":[\"$11,903,000\",\"$20,329,000\",\"$20,879,000\",\"$15,807,000\"]},{\"label\":\"Other Current Liabilities\",\"values\":[\"$75,760,000\",\"$75,442,000\",\"$86,553,000\",\"$66,890,000\"]},{\"label\":\"Total Current Liabilities\",\"values\":[\"$169,915,000\",\"$165,631,000\",\"$176,392,000\",\"$145,308,000\"]},{\"label\":\"Long-Term Debt\",\"values\":[\"$68,208,000\",\"$78,328,000\",\"$85,750,000\",\"$95,281,000\"]},{\"label\":\"Other Liabilities\",\"values\":[\"$54,332,000\",\"$41,549,000\",\"$45,888,000\",\"$49,848,000\"]},{\"label\":\"Deferred Liability Charges\",\"values\":[\"--\",\"--\",\"--\",\"--\"]},{\"label\":\"Misc. Stocks\",\"values\":[\"--\",\"--\",\"--\",\"--\"]},{\"label\":\"Minority Interest\",\"values\":[\"--\",\"--\",\"--\",\"--\"]},{\"label\":\"Total Liabilities\",\"values\":[\"$292,455,000\",\"$285,508,000\",\"$308,030,000\",\"$290,437,000\"]},{\"label\":\"Stock Holders Equity\",\"values\":[\"\",\"\",\"\",\"\"]},{\"label\":\"Common Stocks\",\"values\":[\"$104,815,000\",\"$93,568,000\",\"$83,276,000\",\"$73,812,000\"]},{\"label\":\"Capital Surplus\",\"values\":[\"$13,700,000\",\"-$14,264,000\",\"-$19,154,000\",\"-$214,000\"]},{\"label\":\"Retained Earnings\",\"values\":[\"--\",\"--\",\"--\",\"--\"]},{\"label\":\"Treasury Stock\",\"values\":[\"--\",\"--\",\"--\",\"--\"]},{\"label\":\"Other Equity\",\"values\":[\"-$6,422,000\",\"-$5,571,000\",\"-$7,172,000\",\"-$11,452,000\"]},{\"label\":\"Total Equity\",\"values\":[\"$112,093,000\",\"$73,733,000\",\"$56,950,000\",\"$62,146,000\"]},{\"label\":\"Total Liabilities & Equity\",\"values\":[\"$404,548,000\",\"$359,241,000\",\"$364,980,000\",\"$352,583,000\"]}]},\"cashflow\":{\"periods\":[\"9/26/2026\",\"9/27/2025\",\"9/28/2024\",\"9/30/2023\"],\"rows\":[{\"label\":\"Net Income\",\"values\":[\"$132,175,000\",\"$112,010,000\",\"$93,736,000\",\"$96,995,000\"]},{\"label\":\"Cash Flows-Operating Activities\",\"values\":[\"\",\"\",\"\",\"\"]},{\"label\":\"Depreciation\",\"values\":[\"$13,423,000\",\"$11,698,000\",\"$11,445,000\",\"$11,519,000\"]},{\"label\":\"Net Income Adjustments\",\"values\":[\"$14,357,000\",\"$12,774,000\",\"$9,422,000\",\"$8,606,000\"]},{\"label\":\"Changes in Operating Activities\",\"values\":[\"\",\"\",\"\",\"\"]},{\"label\":\"Accounts Receivable\",\"values\":[\"-$10,710,000\",\"-$7,029,000\",\"-$5,144,000\",\"-$417,000\"]},{\"label\":\"Changes in Inventories\",\"values\":[\"-$8,905,000\",\"$1,400,000\",\"-$1,046,000\",\"-$1,618,000\"]},{\"label\":\"Other Operating Activities\",\"values\":[\"-$21,117,000\",\"-$9,197,000\",\"-$11,731,000\",\"-$5,684,000\"]},{\"label\":\"Liabilities\",\"values\":[\"$25,874,000\",\"-$10,174,000\",\"$21,572,000\",\"$1,142,000\"]},{\"label\":\"Net Cash Flow-Operating\",\"values\":[\"$145,097,000\",\"$111,482,000\",\"$118,254,000\",\"$110,543,000\"]},{\"label\":\"Cash Flows-Investing Activities\",\"values\":[\"\",\"\",\"\",\"\"]},{\"label\":\"Capital Expenditures\",\"values\":[\"-$9,041,000\",\"-$12,715,000\",\"-$9,447,000\",\"-$10,959,000\"]},{\"label\":\"Investments\",\"values\":[\"-$5,850,000\",\"$29,390,000\",\"$13,690,000\",\"$16,001,000\"]},{\"label\":\"Other Investing Activities\",\"values\":[\"-$2,389,000\",\"-$1,480,000\",\"-$1,308,000\",\"-$1,337,000\"]},{\"label\":\"Net Cash Flows-Investing\",\"values\":[\"-$17,280,000\",\"$15,195,000\",\"$2,935,000\",\"$3,705,000\"]},{\"label\":\"Cash Flows-Financing Activities\",\"values\":[\"\",\"\",\"\",\"\"]},{\"label\":\"Sale and Purchase of Stock\",\"values\":[\"-$86,390,000\",\"-$90,711,000\",\"-$94,949,000\",\"-$77,550,000\"]},{\"label\":\"Net Borrowings\",\"values\":[\"-$18,307,000\",\"-$8,483,000\",\"-$5,998,000\",\"-$9,901,000\"]},{\"label\":\"Other Financing Activities\",\"values\":[\"-$7,028,000\",\"-$6,071,000\",\"-$5,802,000\",\"-$6,012,000\"]},{\"label\":\"Net Cash Flows-Financing\",\"values\":[\"-$127,446,000\",\"-$120,686,000\",\"-$121,983,000\",\"-$108,488,000\"]},{\"label\":\"Effect of Exchange Rate\",\"values\":[\"--\",\"--\",\"--\",\"--\"]},{\"label\":\"Net Cash Flow\",\"values\":[\"$371,000\",\"$5,991,000\",\"-$794,000\",\"$5,760,000\"]}]},\"ratios\":{\"periods\":[\"9/26/2026\",\"9/27/2025\",\"9/28/2024\",\"9/30/2023\"],\"rows\":[{\"label\":\"Liquidity Ratios\",\"values\":[\"\",\"\",\"\",\"\"]},{\"label\":\"Current Ratio\",\"values\":[\"102.31998%\",\"89.32929%\",\"86.73126%\",\"98.80117%\"]},{\"label\":\"Quick Ratio\",\"values\":[\"93.76218%\",\"85.87704%\",\"82.60068%\",\"94.44422%\"]},{\"label\":\"Cash Ratio\",\"values\":[\"33.38257%\",\"33.02341%\",\"36.94669%\",\"42.36174%\"]},{\"label\":\"Profitability Ratios\",\"values\":[\"\",\"\",\"\",\"\"]},{\"label\":\"Gross Margin\",\"values\":[\"48.78559%\",\"46.90516%\",\"46.20635%\",\"44.13113%\"]},{\"label\":\"Operating Margin\",\"values\":[\"33.00998%\",\"31.9708%\",\"31.51022%\",\"29.82141%\"]},{\"label\":\"Pre-Tax Margin\",\"values\":[\"33.25516%\",\"31.89367%\",\"31.57901%\",\"29.674%\"]},{\"label\":\"Profit Margin\",\"values\":[\"27.60351%\",\"26.91506%\",\"23.97126%\",\"25.30623%\"]},{\"label\":\"Pre-Tax ROE\",\"values\":[\"142.05793%\",\"180.01302%\",\"216.83055%\",\"183.01419%\"]},{\"label\":\"After Tax ROE\",\"values\":[\"117.91548%\",\"151.91298%\",\"164.5935%\",\"156.07601%\"]}]},\"note\":\"Statement figures are in thousands of US dollars, as Nasdaq reports them.\",\"source\":\"Nasdaq\"}",
+   "requests": []
+  },
+  {
+   "name": "financials: AAPL quarterly",
+   "resolved": {
+    "id": "US:AAPL",
+    "exchange": "US",
+    "ticker": "AAPL"
+   },
+   "result": "{\"symbol\":\"US:AAPL\",\"frequency\":\"quarterly\",\"stats\":[],\"nextEarnings\":\"\",\"income\":{\"periods\":[\"9/26/2026\",\"9/27/2025\",\"9/28/2024\",\"9/30/2023\"],\"rows\":[{\"label\":\"Total Revenue\",\"values\":[\"$478,834,000\",\"$416,161,000\",\"$391,035,000\",\"$383,285,000\"]},{\"label\":\"Cost of Revenue\",\"values\":[\"$245,232,000\",\"$220,960,000\",\"$210,352,000\",\"$214,137,000\"]},{\"label\":\"Gross Profit\",\"values\":[\"$233,602,000\",\"$195,201,000\",\"$180,683,000\",\"$169,148,000\"]},{\"label\":\"Operating Expenses\",\"values\":[\"\",\"\",\"\",\"\"]},{\"label\":\"Research and Development\",\"values\":[\"$45,765,000\",\"$34,550,000\",\"$31,370,000\",\"$29,915,000\"]},{\"label\":\"Sales, General and Admin.\",\"values\":[\"$29,774,000\",\"$27,601,000\",\"$26,097,000\",\"$24,932,000\"]},{\"label\":\"Non-Recurring Items\",\"values\":[\"--\",\"--\",\"--\",\"--\"]},{\"label\":\"Other Operating Items\",\"values\":[\"--\",\"--\",\"--\",\"--\"]},{\"label\":\"Operating Income\",\"values\":[\"$158,063,000\",\"$133,050,000\",\"$123,216,000\",\"$114,301,000\"]},{\"label\":\"Add'l income/expense items\",\"values\":[\"$1,174,000\",\"-$321,000\",\"$269,000\",\"-$565,000\"]},{\"label\":\"Earnings Before Interest and Tax\",\"values\":[\"$159,237,000\",\"$132,729,000\",\"$123,485,000\",\"$113,736,000\"]},{\"label\":\"Interest Expense\",\"values\":[\"--\",\"--\",\"--\",\"--\"]},{\"label\":\"Earnings Before Tax\",\"values\":[\"$159,237,000\",\"$132,729,000\",\"$123,485,000\",\"$113,736,000\"]},{\"label\":\"Income Tax\",\"values\":[\"$27,062,000\",\"$20,719,000\",\"$29,749,000\",\"$16,741,000\"]},{\"label\":\"Minority Interest\",\"values\":[\"--\",\"--\",\"--\",\"--\"]},{\"label\":\"Equity Earnings/Loss Unconsolidated Subsidiary\",\"values\":[\"--\",\"--\",\"--\",\"--\"]},{\"label\":\"Net Income-Cont. Operations\",\"values\":[\"$132,175,000\",\"$112,010,000\",\"$93,736,000\",\"$96,995,000\"]},{\"label\":\"Net Income\",\"values\":[\"$132,175,000\",\"$112,010,000\",\"$93,736,000\",\"$96,995,000\"]},{\"label\":\"Net Income Applicable to Common Shareholders\",\"values\":[\"$132,175,000\",\"$112,010,000\",\"$93,736,000\",\"$96,995,000\"]}]},\"balance\":{\"periods\":[\"9/26/2026\",\"9/27/2025\",\"9/28/2024\",\"9/30/2023\"],\"rows\":[{\"label\":\"Current Assets\",\"values\":[\"\",\"\",\"\",\"\"]},{\"label\":\"Cash and Cash Equivalents\",\"values\":[\"$36,305,000\",\"$35,934,000\",\"$29,943,000\",\"$29,965,000\"]},{\"label\":\"Short-Term Investments\",\"values\":[\"$20,417,000\",\"$18,763,000\",\"$35,228,000\",\"$31,590,000\"]},{\"label\":\"Net Receivables\",\"values\":[\"$83,713,000\",\"$72,957,000\",\"$66,243,000\",\"$60,985,000\"]},{\"label\":\"Inventory\",\"values\":[\"$14,541,000\",\"$5,718,000\",\"$7,286,000\",\"$6,331,000\"]},{\"label\":\"Other Current Assets\",\"values\":[\"$18,881,000\",\"$14,585,000\",\"$14,287,000\",\"$14,695,000\"]},{\"label\":\"Total Current Assets\",\"values\":[\"$173,857,000\",\"$147,957,000\",\"$152,987,000\",\"$143,566,000\"]},{\"label\":\"Long-Term Assets\",\"values\":[\"\",\"\",\"\",\"\"]},{\"label\":\"Long-Term Investments\",\"values\":[\"$80,213,000\",\"$77,723,000\",\"$91,479,000\",\"$100,544,000\"]},{\"label\":\"Fixed Assets\",\"values\":[\"$52,084,000\",\"$49,834,000\",\"$45,680,000\",\"$43,715,000\"]},{\"label\":\"Goodwill\",\"values\":[\"--\",\"--\",\"--\",\"--\"]},{\"label\":\"Intangible Assets\",\"values\":[\"$20,278,000\",\"$11,093,000\",\"--\",\"--\"]},{\"label\":\"Other Assets\",\"values\":[\"$78,116,000\",\"$72,634,000\",\"$74,834,000\",\"$64,758,000\"]},{\"label\":\"Deferred Asset Charges\",\"values\":[\"--\",\"--\",\"--\",\"--\"]},{\"label\":\"Total Assets\",\"values\":[\"$404,548,000\",\"$359,241,000\",\"$364,980,000\",\"$352,583,000\"]},{\"label\":\"Current Liabilities\",\"values\":[\"\",\"\",\"\",\"\"]},{\"label\":\"Accounts Payable\",\"values\":[\"$82,252,000\",\"$69,860,000\",\"$68,960,000\",\"$62,611,000\"]},{\"label\":\"Short-Term Debt / Current Portion of Long-Term Debt\",\"values\":[\"$11,903,000\",\"$20,329,000\",\"$20,879,000\",\"$15,807,000\"]},{\"label\":\"Other Current Liabilities\",\"values\":[\"$75,760,000\",\"$75,442,000\",\"$86,553,000\",\"$66,890,000\"]},{\"label\":\"Total Current Liabilities\",\"values\":[\"$169,915,000\",\"$165,631,000\",\"$176,392,000\",\"$145,308,000\"]},{\"label\":\"Long-Term Debt\",\"values\":[\"$68,208,000\",\"$78,328,000\",\"$85,750,000\",\"$95,281,000\"]},{\"label\":\"Other Liabilities\",\"values\":[\"$54,332,000\",\"$41,549,000\",\"$45,888,000\",\"$49,848,000\"]},{\"label\":\"Deferred Liability Charges\",\"values\":[\"--\",\"--\",\"--\",\"--\"]},{\"label\":\"Misc. Stocks\",\"values\":[\"--\",\"--\",\"--\",\"--\"]},{\"label\":\"Minority Interest\",\"values\":[\"--\",\"--\",\"--\",\"--\"]},{\"label\":\"Total Liabilities\",\"values\":[\"$292,455,000\",\"$285,508,000\",\"$308,030,000\",\"$290,437,000\"]},{\"label\":\"Stock Holders Equity\",\"values\":[\"\",\"\",\"\",\"\"]},{\"label\":\"Common Stocks\",\"values\":[\"$104,815,000\",\"$93,568,000\",\"$83,276,000\",\"$73,812,000\"]},{\"label\":\"Capital Surplus\",\"values\":[\"$13,700,000\",\"-$14,264,000\",\"-$19,154,000\",\"-$214,000\"]},{\"label\":\"Retained Earnings\",\"values\":[\"--\",\"--\",\"--\",\"--\"]},{\"label\":\"Treasury Stock\",\"values\":[\"--\",\"--\",\"--\",\"--\"]},{\"label\":\"Other Equity\",\"values\":[\"-$6,422,000\",\"-$5,571,000\",\"-$7,172,000\",\"-$11,452,000\"]},{\"label\":\"Total Equity\",\"values\":[\"$112,093,000\",\"$73,733,000\",\"$56,950,000\",\"$62,146,000\"]},{\"label\":\"Total Liabilities & Equity\",\"values\":[\"$404,548,000\",\"$359,241,000\",\"$364,980,000\",\"$352,583,000\"]}]},\"cashflow\":{\"periods\":[\"9/26/2026\",\"9/27/2025\",\"9/28/2024\",\"9/30/2023\"],\"rows\":[{\"label\":\"Net Income\",\"values\":[\"$132,175,000\",\"$112,010,000\",\"$93,736,000\",\"$96,995,000\"]},{\"label\":\"Cash Flows-Operating Activities\",\"values\":[\"\",\"\",\"\",\"\"]},{\"label\":\"Depreciation\",\"values\":[\"$13,423,000\",\"$11,698,000\",\"$11,445,000\",\"$11,519,000\"]},{\"label\":\"Net Income Adjustments\",\"values\":[\"$14,357,000\",\"$12,774,000\",\"$9,422,000\",\"$8,606,000\"]},{\"label\":\"Changes in Operating Activities\",\"values\":[\"\",\"\",\"\",\"\"]},{\"label\":\"Accounts Receivable\",\"values\":[\"-$10,710,000\",\"-$7,029,000\",\"-$5,144,000\",\"-$417,000\"]},{\"label\":\"Changes in Inventories\",\"values\":[\"-$8,905,000\",\"$1,400,000\",\"-$1,046,000\",\"-$1,618,000\"]},{\"label\":\"Other Operating Activities\",\"values\":[\"-$21,117,000\",\"-$9,197,000\",\"-$11,731,000\",\"-$5,684,000\"]},{\"label\":\"Liabilities\",\"values\":[\"$25,874,000\",\"-$10,174,000\",\"$21,572,000\",\"$1,142,000\"]},{\"label\":\"Net Cash Flow-Operating\",\"values\":[\"$145,097,000\",\"$111,482,000\",\"$118,254,000\",\"$110,543,000\"]},{\"label\":\"Cash Flows-Investing Activities\",\"values\":[\"\",\"\",\"\",\"\"]},{\"label\":\"Capital Expenditures\",\"values\":[\"-$9,041,000\",\"-$12,715,000\",\"-$9,447,000\",\"-$10,959,000\"]},{\"label\":\"Investments\",\"values\":[\"-$5,850,000\",\"$29,390,000\",\"$13,690,000\",\"$16,001,000\"]},{\"label\":\"Other Investing Activities\",\"values\":[\"-$2,389,000\",\"-$1,480,000\",\"-$1,308,000\",\"-$1,337,000\"]},{\"label\":\"Net Cash Flows-Investing\",\"values\":[\"-$17,280,000\",\"$15,195,000\",\"$2,935,000\",\"$3,705,000\"]},{\"label\":\"Cash Flows-Financing Activities\",\"values\":[\"\",\"\",\"\",\"\"]},{\"label\":\"Sale and Purchase of Stock\",\"values\":[\"-$86,390,000\",\"-$90,711,000\",\"-$94,949,000\",\"-$77,550,000\"]},{\"label\":\"Net Borrowings\",\"values\":[\"-$18,307,000\",\"-$8,483,000\",\"-$5,998,000\",\"-$9,901,000\"]},{\"label\":\"Other Financing Activities\",\"values\":[\"-$7,028,000\",\"-$6,071,000\",\"-$5,802,000\",\"-$6,012,000\"]},{\"label\":\"Net Cash Flows-Financing\",\"values\":[\"-$127,446,000\",\"-$120,686,000\",\"-$121,983,000\",\"-$108,488,000\"]},{\"label\":\"Effect of Exchange Rate\",\"values\":[\"--\",\"--\",\"--\",\"--\"]},{\"label\":\"Net Cash Flow\",\"values\":[\"$371,000\",\"$5,991,000\",\"-$794,000\",\"$5,760,000\"]}]},\"ratios\":{\"periods\":[\"9/26/2026\",\"9/27/2025\",\"9/28/2024\",\"9/30/2023\"],\"rows\":[{\"label\":\"Liquidity Ratios\",\"values\":[\"\",\"\",\"\",\"\"]},{\"label\":\"Current Ratio\",\"values\":[\"102.31998%\",\"89.32929%\",\"86.73126%\",\"98.80117%\"]},{\"label\":\"Quick Ratio\",\"values\":[\"93.76218%\",\"85.87704%\",\"82.60068%\",\"94.44422%\"]},{\"label\":\"Cash Ratio\",\"values\":[\"33.38257%\",\"33.02341%\",\"36.94669%\",\"42.36174%\"]},{\"label\":\"Profitability Ratios\",\"values\":[\"\",\"\",\"\",\"\"]},{\"label\":\"Gross Margin\",\"values\":[\"48.78559%\",\"46.90516%\",\"46.20635%\",\"44.13113%\"]},{\"label\":\"Operating Margin\",\"values\":[\"33.00998%\",\"31.9708%\",\"31.51022%\",\"29.82141%\"]},{\"label\":\"Pre-Tax Margin\",\"values\":[\"33.25516%\",\"31.89367%\",\"31.57901%\",\"29.674%\"]},{\"label\":\"Profit Margin\",\"values\":[\"27.60351%\",\"26.91506%\",\"23.97126%\",\"25.30623%\"]},{\"label\":\"Pre-Tax ROE\",\"values\":[\"142.05793%\",\"180.01302%\",\"216.83055%\",\"183.01419%\"]},{\"label\":\"After Tax ROE\",\"values\":[\"117.91548%\",\"151.91298%\",\"164.5935%\",\"156.07601%\"]}]},\"note\":\"Statement figures are in thousands of US dollars, as Nasdaq reports them.\",\"source\":\"Nasdaq\"}",
+   "requests": [
+    {
+     "url": "api.nasdaq.com/api/analyst/AAPL/earnings-date",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": "https://www.nasdaq.com",
+     "referer": "https://www.nasdaq.com/"
+    },
+    {
+     "url": "api.nasdaq.com/api/company/AAPL/financials?frequency=2",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": "https://www.nasdaq.com",
+     "referer": "https://www.nasdaq.com/"
+    },
+    {
+     "url": "api.nasdaq.com/api/quote/AAPL/summary?assetclass=stocks",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": "https://www.nasdaq.com",
+     "referer": "https://www.nasdaq.com/"
+    }
+   ]
+  },
+  {
+   "name": "financials: edge tables",
+   "resolved": {
+    "id": "US:EDGE",
+    "exchange": "US",
+    "ticker": "EDGE"
+   },
+   "result": "{\"symbol\":\"US:EDGE\",\"frequency\":\"\",\"stats\":[{\"label\":\"seven\",\"value\":7},{\"label\":\"a\",\"value\":\"1\"},{\"value\":\"no label\"}],\"nextEarnings\":\"Earnings on Jan 1\",\"income\":{\"periods\":[\"ten\",\"Q2\",\"Q1\"],\"rows\":[{\"label\":\"Revenue\",\"values\":[5,\"\",\"1,000\"]},{\"values\":[\"\",\"\",\"2\"]}]},\"balance\":null,\"cashflow\":{\"periods\":[],\"rows\":[]},\"ratios\":null,\"note\":\"Statement figures are in thousands of US dollars, as Nasdaq reports them.\",\"source\":\"Nasdaq\"}",
+   "requests": [
+    {
+     "url": "api.nasdaq.com/api/analyst/EDGE/earnings-date",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": "https://www.nasdaq.com",
+     "referer": "https://www.nasdaq.com/"
+    },
+    {
+     "url": "api.nasdaq.com/api/company/EDGE/financials?frequency=1",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": "https://www.nasdaq.com",
+     "referer": "https://www.nasdaq.com/"
+    },
+    {
+     "url": "api.nasdaq.com/api/quote/EDGE/summary?assetclass=stocks",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": "https://www.nasdaq.com",
+     "referer": "https://www.nasdaq.com/"
+    }
+   ]
+  },
+  {
+   "name": "financials: an ETF has none",
+   "resolved": {
+    "id": "US:SPY",
+    "exchange": "US",
+    "ticker": "SPY"
+   },
+   "error": {
+    "message": "Nasdaq has no financials for SPY (ETFs and funds don't file them).",
+    "status": 404,
+    "upstream": false
+   },
+   "requests": [
+    {
+     "url": "api.nasdaq.com/api/analyst/SPY/earnings-date",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": "https://www.nasdaq.com",
+     "referer": "https://www.nasdaq.com/"
+    },
+    {
+     "url": "api.nasdaq.com/api/company/SPY/financials?frequency=1",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": "https://www.nasdaq.com",
+     "referer": "https://www.nasdaq.com/"
+    },
+    {
+     "url": "api.nasdaq.com/api/quote/SPY/summary?assetclass=stocks",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": "https://www.nasdaq.com",
+     "referer": "https://www.nasdaq.com/"
+    }
+   ]
+  },
+  {
+   "name": "financials: rows is an object",
+   "resolved": {
+    "id": "US:ROWS",
+    "exchange": "US",
+    "ticker": "ROWS"
+   },
+   "error": {
+    "message": "t.rows.map is not a function",
+    "status": 0,
+    "upstream": false
+   },
+   "requests": [
+    {
+     "url": "api.nasdaq.com/api/analyst/ROWS/earnings-date",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": "https://www.nasdaq.com",
+     "referer": "https://www.nasdaq.com/"
+    },
+    {
+     "url": "api.nasdaq.com/api/company/ROWS/financials?frequency=1",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": "https://www.nasdaq.com",
+     "referer": "https://www.nasdaq.com/"
+    },
+    {
+     "url": "api.nasdaq.com/api/quote/ROWS/summary?assetclass=stocks",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": "https://www.nasdaq.com",
+     "referer": "https://www.nasdaq.com/"
+    }
+   ]
+  },
+  {
+   "name": "financials: SOL live sample",
+   "resolved": {
+    "id": "BINANCE:SOLUSDT",
+    "exchange": "BINANCE",
+    "ticker": "SOLUSDT"
+   },
+   "result": "{\"symbol\":\"BINANCE:SOLUSDT\",\"frequency\":\"annual\",\"kind\":\"crypto\",\"coin\":\"SOL\",\"stats\":[{\"label\":\"Name\",\"value\":\"Solana\"},{\"label\":\"Market cap rank\",\"value\":\"#7\"},{\"label\":\"Market cap\",\"value\":\"$40.54B\"},{\"label\":\"Fully diluted value\",\"value\":\"$43.67B\"},{\"label\":\"24h volume\",\"value\":\"$3.20B\"},{\"label\":\"Price\",\"value\":\"$68.37\"},{\"label\":\"24h change\",\"value\":\"-5.4%\"},{\"label\":\"Circulating supply\",\"value\":\"592,890,887\"},{\"label\":\"Total supply\",\"value\":\"638,589,222\"},{\"label\":\"Max supply\",\"value\":\"No cap\"},{\"label\":\"All-time high\",\"value\":\"$293.31 (2025-01-19)\"},{\"label\":\"From all-time high\",\"value\":\"-76.7%\"},{\"label\":\"All-time low\",\"value\":\"$0.500801 (2020-05-11)\"}],\"nextEarnings\":\"\",\"income\":null,\"balance\":null,\"cashflow\":null,\"ratios\":null,\"note\":\"Coins don't file income statements or balance sheets, so these are the coin's market stats in US dollars.\",\"source\":\"CoinGecko\"}",
+   "requests": [
+    {
+     "url": "api.coingecko.com/api/v3/coins/markets?vs_currency=usd&symbols=sol",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": null,
+     "referer": null
+    }
+   ]
+  },
+  {
+   "name": "financials: BTC big numbers",
+   "resolved": {
+    "id": "BINANCE:BTCUSDT",
+    "exchange": "BINANCE",
+    "ticker": "BTCUSDT"
+   },
+   "result": "{\"symbol\":\"BINANCE:BTCUSDT\",\"frequency\":\"quarterly\",\"kind\":\"crypto\",\"coin\":\"BTC\",\"stats\":[{\"label\":\"Name\",\"value\":\"Bitcoin\"},{\"label\":\"Market cap rank\",\"value\":\"#1\"},{\"label\":\"Market cap\",\"value\":\"$2.10T\"},{\"label\":\"Fully diluted value\",\"value\":\"$2.10T\"},{\"label\":\"24h volume\",\"value\":\"$45.00B\"},{\"label\":\"Price\",\"value\":\"$105,235\"},{\"label\":\"24h change\",\"value\":\"0.3%\"},{\"label\":\"Circulating supply\",\"value\":\"19,876,543\"},{\"label\":\"Total supply\",\"value\":\"21,000,000\"},{\"label\":\"Max supply\",\"value\":\"21,000,000\"},{\"label\":\"All-time high\",\"value\":\"$126,080 (2025-10-06)\"},{\"label\":\"From all-time high\",\"value\":\"-16.7%\"},{\"label\":\"All-time low\",\"value\":\"$67.81 (2013-07-06)\"}],\"nextEarnings\":\"\",\"income\":null,\"balance\":null,\"cashflow\":null,\"ratios\":null,\"note\":\"Coins don't file income statements or balance sheets, so these are the coin's market stats in US dollars.\",\"source\":\"CoinGecko\"}",
+   "requests": [
+    {
+     "url": "api.coingecko.com/api/v3/coins/markets?vs_currency=usd&symbols=btc",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": null,
+     "referer": null
+    }
+   ]
+  },
+  {
+   "name": "financials: PEPE tiny numbers",
+   "resolved": {
+    "id": "BINANCE:PEPEUSDT",
+    "exchange": "BINANCE",
+    "ticker": "PEPEUSDT"
+   },
+   "result": "{\"symbol\":\"BINANCE:PEPEUSDT\",\"frequency\":\"annual\",\"kind\":\"crypto\",\"coin\":\"PEPE\",\"stats\":[{\"label\":\"Name\",\"value\":\"Pepe\"},{\"label\":\"Market cap rank\",\"value\":\"#30\"},{\"label\":\"Market cap\",\"value\":\"$5.12B\"},{\"label\":\"24h volume\",\"value\":\"$1,000,000\"},{\"label\":\"Price\",\"value\":\"$0.0000123457\"},{\"label\":\"24h change\",\"value\":\"-0.1%\"},{\"label\":\"Circulating supply\",\"value\":\"420,689,899,653,543\"},{\"label\":\"Total supply\",\"value\":\"420,690,000,000,000\"},{\"label\":\"Max supply\",\"value\":\"420,690,000,000,000\"},{\"label\":\"All-time high\",\"value\":\"$0.00002803 (2024-12-09)\"},{\"label\":\"From all-time high\",\"value\":\"-55.5%\"},{\"label\":\"All-time low\",\"value\":\"$0.000000055142 ()\"}],\"nextEarnings\":\"\",\"income\":null,\"balance\":null,\"cashflow\":null,\"ratios\":null,\"note\":\"Coins don't file income statements or balance sheets, so these are the coin's market stats in US dollars.\",\"source\":\"CoinGecko\"}",
+   "requests": [
+    {
+     "url": "api.coingecko.com/api/v3/coins/markets?vs_currency=usd&symbols=pepe",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": null,
+     "referer": null
+    }
+   ]
+  },
+  {
+   "name": "financials: DOGE odd values",
+   "resolved": {
+    "id": "BINANCE:DOGEUSDT",
+    "exchange": "BINANCE",
+    "ticker": "DOGEUSDT"
+   },
+   "result": "{\"symbol\":\"BINANCE:DOGEUSDT\",\"frequency\":\"annual\",\"kind\":\"crypto\",\"coin\":\"DOGE\",\"stats\":[{\"label\":\"Market cap\",\"value\":\"$999\"},{\"label\":\"Fully diluted value\",\"value\":\"$1000.00B\"},{\"label\":\"24h volume\",\"value\":\"$13\"},{\"label\":\"Price\",\"value\":\"$1,234,570\"},{\"label\":\"24h change\",\"value\":\"1.0%\"},{\"label\":\"Circulating supply\",\"value\":\"-0\"},{\"label\":\"Total supply\",\"value\":\"1\"},{\"label\":\"Max supply\",\"value\":\"No cap\"},{\"label\":\"All-time high\",\"value\":\"$1.5 ()\"},{\"label\":\"From all-time high\",\"value\":\"1.3%\"}],\"nextEarnings\":\"\",\"income\":null,\"balance\":null,\"cashflow\":null,\"ratios\":null,\"note\":\"Coins don't file income statements or balance sheets, so these are the coin's market stats in US dollars.\",\"source\":\"CoinGecko\"}",
+   "requests": [
+    {
+     "url": "api.coingecko.com/api/v3/coins/markets?vs_currency=usd&symbols=doge",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": null,
+     "referer": null
+    }
+   ]
+  },
+  {
+   "name": "financials: percent as text",
+   "resolved": {
+    "id": "BINANCE:PCTUSDT",
+    "exchange": "BINANCE",
+    "ticker": "PCTUSDT"
+   },
+   "error": {
+    "message": "v.toFixed is not a function",
+    "status": 0,
+    "upstream": false
+   },
+   "requests": [
+    {
+     "url": "api.coingecko.com/api/v3/coins/markets?vs_currency=usd&symbols=pct",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": null,
+     "referer": null
+    }
+   ]
+  },
+  {
+   "name": "financials: coin unknown to CoinGecko",
+   "resolved": {
+    "id": "BINANCE:ZZZUSDT",
+    "exchange": "BINANCE",
+    "ticker": "ZZZUSDT"
+   },
+   "error": {
+    "message": "CoinGecko has no stats for ZZZ.",
+    "status": 404,
+    "upstream": false
+   },
+   "requests": [
+    {
+     "url": "api.coingecko.com/api/v3/coins/markets?vs_currency=usd&symbols=zzz",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": null,
+     "referer": null
+    }
+   ]
+  },
+  {
+   "name": "financials: CoinGecko down",
+   "resolved": {
+    "id": "BINANCE:XYZUSDT",
+    "exchange": "BINANCE",
+    "ticker": "XYZUSDT"
+   },
+   "error": {
+    "message": "api.coingecko.com returned HTTP 500",
+    "status": 500,
+    "upstream": true
+   },
+   "requests": [
+    {
+     "url": "api.coingecko.com/api/v3/coins/markets?vs_currency=usd&symbols=xyz",
+     "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+     "origin": null,
+     "referer": null
+    }
+   ]
+  },
+  {
+   "name": "financials: forex",
+   "resolved": {
+    "id": "FX:EURUSD",
+    "exchange": "FX",
+    "ticker": "EURUSD"
+   },
+   "error": {
+    "message": "Financial statements are for US-listed stocks.",
+    "status": 422,
+    "upstream": false
+   },
+   "requests": []
+  }
+ ]
+}

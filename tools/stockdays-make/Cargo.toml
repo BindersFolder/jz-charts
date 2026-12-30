@@ -1,0 +1,16 @@
+[package]
+name = "stockdays-make"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "Makes the stock day files of JZ Charts from Databento downloads on this Mac."
+
+# Its own workspace: the app never needs what this tool reads with.
+[workspace]
+
+[dependencies]
+stockdays = { path = "../../crates/stockdays" }
+dbn = "0.79"
+jiff = "0.2"
+time = "0.3"
+serde_json = "1"

@@ -1,0 +1,11 @@
+[package]
+name = "qt-spike"
+version = "0.0.0"
+edition = "2021"
+publish = false
+
+# Throwaway spike: can QuickJS (rquickjs) run the original lib/*.js files unchanged, and how fast?
+
+[dependencies]
+rquickjs = { version = "=0.15.0", features = ["loader"] }
+serde_json = { version = "1", features = ["raw_value"] }

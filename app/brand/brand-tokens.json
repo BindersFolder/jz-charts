@@ -1,0 +1,35 @@
+{
+  "name": "JZ Charts",
+  "family": "JZ (JZ Terminal, JZ Charts, AskJ)",
+  "color": {
+    "orange": "#F5821F",
+    "orangeGlow": "#FF8E2B",
+    "teal": "#2FC6D9",
+    "tealOnLight": "#0E9FB5",
+    "ink": "#FFFFFF",
+    "inkOnLight": "#0E1B2E",
+    "muted": "#93A4BD",
+    "groundNavy": "#0B1626",
+    "groundBlack": "#05070B",
+    "groundLight": "#F5F7FA",
+    "tileBlack": [
+      "#1B222E",
+      "#05070B"
+    ],
+    "tileNavy": [
+      "#24447C",
+      "#0F1F3D"
+    ]
+  },
+  "font": {
+    "brand": "Outfit (600 wordmark, 500 caps label, 400 tagline)",
+    "mono": "JetBrains Mono (500, 700)",
+    "license": "both SIL Open Font License 1.1"
+  },
+  "icon": {
+    "tileRadiusPct": 22.3,
+    "macosTilePx": 824,
+    "macosCanvasPx": 1024,
+    "smallIconMaxPx": 32
+  }
+}

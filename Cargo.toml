@@ -1,0 +1,11 @@
+[workspace]
+members = ["crates/*"]
+exclude = ["app"]
+resolver = "2"
+
+[profile.release]
+debug = false
+
+# QuickJS is C; at -O0 the maths runs several times slower and trips deadlines in `cargo test`.
+[profile.dev.package.rquickjs-sys]
+opt-level = 3

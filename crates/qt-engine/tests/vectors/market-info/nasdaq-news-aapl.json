@@ -1,0 +1,137 @@
+{
+ "data": {
+  "message": null,
+  "rows": [
+   {
+    "ago": "3 hours ago",
+    "created": "Dec 2, 2026",
+    "description": "Key PointsApple has done well because it isn't spending big on AI.",
+    "id": 28966321,
+    "image": "",
+    "imagedomain": "https://www.nasdaq.com/sites/acquia.prod/files",
+    "primarysymbol": "aapl",
+    "primarytopic": "Markets|4006",
+    "primarytopic_url": "/topic/markets",
+    "publisher": "The Motley Fool",
+    "publisher_logo": "/sites/acquia.prod/files/2022/09/28/Motley%20Fool.png",
+    "related_symbols": [
+     "aapl|stocks",
+     "nvda|stocks",
+     "msft|stocks",
+     "goog|stocks",
+     "googl|stocks",
+     "amzn|stocks",
+     "tsla|stocks",
+     "meta|stocks"
+    ],
+    "title": "Only Two \"Magnificent Seven\" Stocks Are Beating the S&P 500 This Year. Are the Losers Smart Buys Now?",
+    "url": "/articles/only-two-magnificent-seven-stocks-are-beating-sp-500-year-are-losers-smart-buys-now"
+   },
+   {
+    "ago": "10 hours ago",
+    "created": "Dec 2, 2026",
+    "description": "Key PointsIt took Warren Buffett decades to refine his investing skills.",
+    "id": 28963646,
+    "image": "",
+    "imagedomain": "https://www.nasdaq.com/sites/acquia.prod/files",
+    "primarysymbol": "",
+    "primarytopic": "Markets|4006",
+    "primarytopic_url": "/topic/markets",
+    "publisher": "The Motley Fool",
+    "publisher_logo": "/sites/acquia.prod/files/2022/09/28/Motley%20Fool.png",
+    "related_symbols": [
+     "ko|stocks",
+     "axp|stocks",
+     "aapl|stocks",
+     "goog|stocks",
+     "googl|stocks"
+    ],
+    "title": "Remembering Warren Buffett: Invaluable Lessons Every Investor Can Carry Into 2027",
+    "url": "/articles/remembering-warren-buffett-invaluable-lessons-every-investor-can-carry-2027"
+   },
+   {
+    "ago": "12 hours ago",
+    "created": "Dec 2, 2026",
+    "description": "Key PointsApple shares have produced an impressive price return of 1,190% since late November 2016.",
+    "id": 28963266,
+    "image": "",
+    "imagedomain": "https://www.nasdaq.com/sites/acquia.prod/files",
+    "primarysymbol": "aapl",
+    "primarytopic": "Markets|4006",
+    "primarytopic_url": "/topic/markets",
+    "publisher": "The Motley Fool",
+    "publisher_logo": "/sites/acquia.prod/files/2022/09/28/Motley%20Fool.png",
+    "related_symbols": [
+     "aapl|stocks"
+    ],
+    "title": "1 Stock That Turned $10,000 Into $129,000 in 10 Years",
+    "url": "/articles/1-stock-turned-10000-129000-10-years"
+   },
+   {
+    "ago": "13 hours ago",
+    "created": "Dec 2, 2026",
+    "description": "Key PointsBerkshire Hathaway made Apple its largest stock holding and kept a sizable stake even after trimming it in 2024.",
+    "id": 28962231,
+    "image": "",
+    "imagedomain": "https://www.nasdaq.com/sites/acquia.prod/files",
+    "primarysymbol": "aapl",
+    "primarytopic": "Markets|4006",
+    "primarytopic_url": "/topic/markets",
+    "publisher": "The Motley Fool",
+    "publisher_logo": "/sites/acquia.prod/files/2022/09/28/Motley%20Fool.png",
+    "related_symbols": [
+     "aapl|stocks"
+    ],
+    "title": "Warren Buffett's Lesson From Holding On as Apple's Stock Price Soared ",
+    "url": "/articles/warren-buffetts-lesson-holding-apples-stock-price-soared"
+   },
+   {
+    "ago": "15 hours ago",
+    "created": "Dec 2, 2026",
+    "description": "Apple (AAPL) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
+    "id": 28963171,
+    "image": "",
+    "imagedomain": "https://www.nasdaq.com/sites/acquia.prod/files",
+    "primarysymbol": "",
+    "primarytopic": "Technology|4001",
+    "primarytopic_url": "/topic/technology",
+    "publisher": "Zacks",
+    "publisher_logo": "/sites/acquia.prod/files/2022/09/22/Zacks.png",
+    "related_symbols": [
+     "aapl|stocks"
+    ],
+    "title": "Why Is Apple (AAPL) Up 5.8% Since Last Earnings Report?",
+    "url": "/articles/why-apple-aapl-58-last-earnings-report"
+   },
+   {
+    "ago": "17 hours ago",
+    "created": "Dec 2, 2026",
+    "description": "Key PointsPeople are not feeling good about the U.S. economy at the moment.",
+    "id": 28958766,
+    "image": "",
+    "imagedomain": "https://www.nasdaq.com/sites/acquia.prod/files",
+    "primarysymbol": "voo",
+    "primarytopic": "Markets|4006",
+    "primarytopic_url": "/topic/markets",
+    "publisher": "The Motley Fool",
+    "publisher_logo": "/sites/acquia.prod/files/2022/09/28/Motley%20Fool.png",
+    "related_symbols": [
+     "voo|etf",
+     "btc|crypto",
+     "gld|etf",
+     "aapl|stocks",
+     "cost|stocks"
+    ],
+    "title": "Recession Concerns Are Growing. Here's Why I'm Not Changing My Investing Strategy.",
+    "url": "/articles/recession-concerns-are-growing-heres-why-im-not-changing-my-investing-strategy"
+   }
+  ],
+  "totalrecords": 500
+ },
+ "message": null,
+ "status": {
+  "rCode": 200,
+  "bCodeMessage": null,
+  "developerMessage": null
+ }
+}

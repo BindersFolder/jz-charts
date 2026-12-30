@@ -1,0 +1,13 @@
+target/
+/data/
+node_modules/
+.DS_Store
+app/gen/
+app/src-tauri/gen/
+app/src-tauri/target/
+.claude/
+*.jzh
+*.jzs
+*.jzd
+scanner.json
+halts.json

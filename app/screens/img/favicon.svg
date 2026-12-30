@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="JZ Charts">
+<title>JZ Charts</title>
+<defs><linearGradient id="tile" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1B222E"/><stop offset="1" stop-color="#05070B"/></linearGradient></defs><rect width="512" height="512" rx="114" fill="url(#tile)"/><g transform="translate(23.04 56.8889) scale(0.995556)"><path d="M128 60 H340 V104 L232 296 H356 V340 H182 V296 L290 104 H128 Z" fill="#F5821F"/><path d="M84 136 H150 V255 A55 55 0 0 1 40 255 V236" fill="none" stroke="#F5821F" stroke-width="44" stroke-linecap="butt" stroke-linejoin="miter"/><rect x="412" y="60" width="16" height="280" fill="#2FC6D9"/><rect x="390" y="110" width="60" height="170" rx="4" fill="#2FC6D9"/></g>
+</svg>

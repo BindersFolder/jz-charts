@@ -1,0 +1,38 @@
+[package]
+name = "qt-engine"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "Quant Terminal engine: the local HTTP API of the original Node server, in Rust."
+
+[lib]
+path = "src/lib.rs"
+
+[[bin]]
+name = "qt-server"
+path = "src/bin/qt-server.rs"
+
+[dev-dependencies]
+sha2 = "0.10"
+
+[dependencies]
+jzhistory = { path = "../jzhistory" }
+stockdays = { path = "../stockdays" }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "fs", "sync", "time", "signal", "io-util"] }
+hyper = { version = "1", features = ["server", "http1"] }
+hyper-util = { version = "0.1", features = ["tokio"] }
+http-body-util = "0.1"
+bytes = "1"
+futures-util = "0.3"
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls", "json", "gzip", "stream"] }
+tokio-tungstenite = { version = "0.26", default-features = false, features = ["connect", "rustls-tls-webpki-roots"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order", "float_roundtrip", "raw_value"] }
+indexmap = { version = "2", features = ["serde"] }
+libm = "0.2"
+rquickjs = { version = "=0.15.0", features = ["loader"] }
+regex = "1"
+url = "2"
+uuid = { version = "1", features = ["v4"] }
+if-addrs = "0.13"
+jiff = "0.2"
